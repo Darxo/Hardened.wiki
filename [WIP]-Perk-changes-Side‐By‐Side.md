@@ -1,15 +1,15 @@
 | Name       | Reforged | Hardened (0.7.0) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
-| Axe Mastery |  | ![AxeMastery](https://github.com/user-attachments/assets/10b52a67-8333-4e6e-8df1-13990dbe10fd) |
-| Between The Ribs |  | ![BetweenTheRibs](https://github.com/user-attachments/assets/53c02258-211c-4b0f-acea-ed1e8f4825f1) |
-| Dagger Mastery |  | ![DaggerMastery](https://github.com/user-attachments/assets/dbec9f2d-0fb3-4008-a794-dbee0c3fe1e4) |
-| Dismantle |  | ![Dismantle](https://github.com/user-attachments/assets/d333ce06-a68e-4310-b476-f17cc539f4fd) |
-| Dodge |  | ![Dodge](https://github.com/user-attachments/assets/106feefc-7bdf-4acf-8013-d5797750f7bf) |
-| Duelist |  | ![Duelist](https://github.com/user-attachments/assets/6f0380a7-f1fa-43ff-8fbc-ce9c7ff27847) |
-| En Guard|  | ![EnGuard](https://github.com/user-attachments/assets/dce89bd8-f01b-4374-8cf6-6e8d5747c49c) |
-| Exploit Opening|  | ![ExploitOpening](https://github.com/user-attachments/assets/1d57708d-a950-4073-b199-81b86b0fed9b) |
-| Flail Spinner|  | ![FlailSpinner](https://github.com/user-attachments/assets/103a6288-026e-4179-ae6b-50f135ecb452) |
-| Poise (Flexible) |  | ![Flexible](https://github.com/user-attachments/assets/e45624bb-198a-4bfa-a7d5-52245309e22f) |
+| Axe Mastery | ![image](https://github.com/user-attachments/assets/b282a73d-1dce-4919-bcfc-88e81a95e0a2) | ![AxeMastery](https://github.com/user-attachments/assets/10b52a67-8333-4e6e-8df1-13990dbe10fd) |
+| Between The Ribs | ![image](https://github.com/user-attachments/assets/b3b703ed-a724-4941-bdc7-b61651b6132d) | ![BetweenTheRibs](https://github.com/user-attachments/assets/53c02258-211c-4b0f-acea-ed1e8f4825f1) |
+| Dagger Mastery | ![image](https://github.com/user-attachments/assets/5c671cf1-bb82-400c-ae66-dc44c93530e7) | ![DaggerMastery](https://github.com/user-attachments/assets/dbec9f2d-0fb3-4008-a794-dbee0c3fe1e4) |
+| Dismantle | ![image](https://github.com/user-attachments/assets/d4fd1fd2-80af-4f41-b026-6ae7aa8131e3) | ![Dismantle](https://github.com/user-attachments/assets/d333ce06-a68e-4310-b476-f17cc539f4fd) |
+| Dodge | ![image](https://github.com/user-attachments/assets/7dea308b-ec7d-4d77-89c5-5f2e60cfa793) | ![Dodge](https://github.com/user-attachments/assets/106feefc-7bdf-4acf-8013-d5797750f7bf) |
+| Duelist | ![image](https://github.com/user-attachments/assets/236701b3-6d18-4836-bfe6-23fd4d2ca68a) | ![Duelist](https://github.com/user-attachments/assets/6f0380a7-f1fa-43ff-8fbc-ce9c7ff27847) |
+| En Guard| ![image](https://github.com/user-attachments/assets/ae6f57a2-0c4b-441d-bed8-061103b93be0) | ![EnGuard](https://github.com/user-attachments/assets/dce89bd8-f01b-4374-8cf6-6e8d5747c49c) |
+| Exploit Opening| ![image](https://github.com/user-attachments/assets/dfef2764-429c-430a-8080-5db1666f2ea5) | ![ExploitOpening](https://github.com/user-attachments/assets/1d57708d-a950-4073-b199-81b86b0fed9b) |
+| Flail Spinner| ![image](https://github.com/user-attachments/assets/52e788f0-89ad-4913-adf7-5d3ca9cd1517) | ![FlailSpinner](https://github.com/user-attachments/assets/103a6288-026e-4179-ae6b-50f135ecb452) |
+| Poise (Flexible) | ![image](https://github.com/user-attachments/assets/df799e94-3283-4728-add8-bd6c0a4ed414) | ![Flexible](https://github.com/user-attachments/assets/e45624bb-198a-4bfa-a7d5-52245309e22f) |
 | Formidable Approach|  | ![FormidableApproach](https://github.com/user-attachments/assets/09caa3de-5742-4f94-9a6b-a551a42b4637) |
 | Fortified Mind|  | ![FortifiedMind](https://github.com/user-attachments/assets/6f0778db-e69e-47e4-ba79-c94fe271f66c) |
 | Swift Stabs (Hit And Run) |  | ![HitAndRun](https://github.com/user-attachments/assets/efe9ab39-1308-40e5-91f9-a6e91c2d5581) |
