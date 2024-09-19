@@ -17,12 +17,12 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Swift Stabs (Hit And Run) | ![image](https://github.com/user-attachments/assets/4598f6c9-9a26-4657-b45a-13234d9c01a5) | ![HitAndRun](https://github.com/user-attachments/assets/efe9ab39-1308-40e5-91f9-a6e91c2d5581) |
 | Hybridization | ![image](https://github.com/user-attachments/assets/c4a4742b-85ed-4749-9f22-648521a80e31) | ![Hybridization](https://github.com/user-attachments/assets/cb9afad5-44b1-4b25-9689-e03fec6d80e2) |
 | Inspiring Presence | ![image](https://github.com/user-attachments/assets/5ae78acc-7116-4e8a-8286-0d76ceabe330) | ![InspiringPresence](https://github.com/user-attachments/assets/ee1d58a6-b52e-4bd4-bd1b-5fc2c1c2ee94) |
-| Leverage |  | ![Leverage](https://github.com/user-attachments/assets/b86a706b-6ee9-47f1-bc2b-f461926ad703) |
-| Mastery Throwing |  | ![MasteryThrowing](https://github.com/user-attachments/assets/beb2ef3b-1804-43f0-8f89-7793088b90b5) |
-| Nimble |  | ![Nimble](https://github.com/user-attachments/assets/4ee934d8-ebf7-4c98-8158-10203c784da4) |
-| Offhand Training |  | ![OffhandTraining](https://github.com/user-attachments/assets/4e30a218-5840-4584-8c0c-934abcc78cb3) |
-| Phalanx |  | ![Phalanx](https://github.com/user-attachments/assets/4de5d6f6-87fd-4e4a-9d87-b518a8f3196a) |
-| Polearm Mastery | ![image](https://github.com/user-attachments/assets/916808d2-f9af-48b2-930f-48615113be5c) | ![PolearmMastery](https://github.com/user-attachments/assets/9a8b929f-1e28-4aa7-8879-62938c22b1cb) |
+| Leverage | ![image](https://github.com/user-attachments/assets/916808d2-f9af-48b2-930f-48615113be5c) | ![Leverage](https://github.com/user-attachments/assets/b86a706b-6ee9-47f1-bc2b-f461926ad703) |
+| Mastery Throwing | ![image](https://github.com/user-attachments/assets/a324cc9e-226c-4128-9606-36907e82b8f4) | ![MasteryThrowing](https://github.com/user-attachments/assets/beb2ef3b-1804-43f0-8f89-7793088b90b5) |
+| Nimble | ![image](https://github.com/user-attachments/assets/77a524b9-f8b0-4f3e-98d1-4e7f6f17596b) | ![Nimble](https://github.com/user-attachments/assets/4ee934d8-ebf7-4c98-8158-10203c784da4) |
+| Offhand Training | ![image](https://github.com/user-attachments/assets/f4203920-905c-4d8f-9fca-ce0b785b3201) | ![OffhandTraining](https://github.com/user-attachments/assets/4e30a218-5840-4584-8c0c-934abcc78cb3) |
+| Phalanx | ![image](https://github.com/user-attachments/assets/c731357a-5589-4792-b64b-a66899e8c9c0) | ![Phalanx](https://github.com/user-attachments/assets/4de5d6f6-87fd-4e4a-9d87-b518a8f3196a) |
+| Polearm Mastery | ![image](https://github.com/user-attachments/assets/5d7eb9db-e831-460d-a069-5c41c3408c57) | ![PolearmMastery](https://github.com/user-attachments/assets/9a8b929f-1e28-4aa7-8879-62938c22b1cb) |
 | Relentless | ![image](https://github.com/user-attachments/assets/04b3c1bf-31c8-4570-8260-6de76495a753) | ![Relentless](https://github.com/user-attachments/assets/ec5b746c-d1f3-4dd1-b85e-b3f438ed8070) |
 | Shield Expert | ![image](https://github.com/user-attachments/assets/bd1b2074-fab9-4659-8594-6ab6e7407269) | ![ShieldExpert](https://github.com/user-attachments/assets/b170f1bc-93c8-4285-968f-6866407851dd) |
 | Skirmisher | ![image](https://github.com/user-attachments/assets/4f0f292e-b041-4a71-b73b-6e59b307aa93) | ![Skirmisher](https://github.com/user-attachments/assets/a7d77d1b-1a14-4c9e-bc21-84bf751aef63) |
