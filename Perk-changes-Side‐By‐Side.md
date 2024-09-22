@@ -31,6 +31,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Shield Expert | ![image](https://github.com/user-attachments/assets/bd1b2074-fab9-4659-8594-6ab6e7407269) | ![image](https://github.com/user-attachments/assets/3052173a-d1aa-4e88-a2d6-71b04c0b1b75) |
 | Skirmisher | ![image](https://github.com/user-attachments/assets/4f0f292e-b041-4a71-b73b-6e59b307aa93) | ![Skirmisher](https://github.com/user-attachments/assets/a7d77d1b-1a14-4c9e-bc21-84bf751aef63) |
 | King of all Weapons (Spear Flurry) | ![image](https://github.com/user-attachments/assets/9dfd691a-fd9c-48b1-a7b6-8c8c1e16d908) | ![SpearFlurry](https://github.com/user-attachments/assets/97f64289-cbfe-49c6-8526-6a00f6d55bb8) |
+| Quick Hands | TODO | ![image](https://github.com/user-attachments/assets/982b28dc-7550-485a-bb03-031c7058be61) |
 | Spear Mastery | ![image](https://github.com/user-attachments/assets/c1f60802-7bfe-4578-a46f-2da9145a893b) | ![SpearMastery](https://github.com/user-attachments/assets/4c1f9196-4624-4322-bbf2-ee58f0f96c03) |
 | Student | ![image](https://github.com/user-attachments/assets/98bfdc4a-cb63-4cad-abea-84f00f0f7f35) | ![Student](https://github.com/user-attachments/assets/7effed73-800b-4348-bc93-20c117b6f115) |
 | Sweeping Strikes | ![image](https://github.com/user-attachments/assets/62e8afbf-b080-4a1a-8564-a9d0048efe91) | ![SweepingStrikes](https://github.com/user-attachments/assets/33e28fb7-09af-4fbd-81eb-60fdac334ae7) |
