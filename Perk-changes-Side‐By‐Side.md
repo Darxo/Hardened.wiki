@@ -17,7 +17,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Poise (Flexible) | ![image](https://github.com/user-attachments/assets/df799e94-3283-4728-add8-bd6c0a4ed414) | ![Flexible](https://github.com/user-attachments/assets/e45624bb-198a-4bfa-a7d5-52245309e22f) |
 | Formidable Approach | ![image](https://github.com/user-attachments/assets/f048a5c7-833a-411d-9dce-13457636d56d) | ![FormidableApproach](https://github.com/user-attachments/assets/09caa3de-5742-4f94-9a6b-a551a42b4637) |
 | Fortified Mind | ![image](https://github.com/user-attachments/assets/4b9566dd-05d9-4557-8d33-c2eb9cb03174) | ![FortifiedMind](https://github.com/user-attachments/assets/6f0778db-e69e-47e4-ba79-c94fe271f66c) |
-| Ghostlike | TODO | ![image](https://github.com/user-attachments/assets/82926eaa-33be-4d33-bb6b-cbefec616ff4) |
+| Ghostlike | ![image](https://github.com/user-attachments/assets/ba1a124d-9222-4626-8153-5c4f0ebf32b1) | ![image](https://github.com/user-attachments/assets/82926eaa-33be-4d33-bb6b-cbefec616ff4) |
 | Swift Stabs (Hit And Run) | ![image](https://github.com/user-attachments/assets/4598f6c9-9a26-4657-b45a-13234d9c01a5) | ![HitAndRun](https://github.com/user-attachments/assets/efe9ab39-1308-40e5-91f9-a6e91c2d5581) |
 | Hybridization | ![image](https://github.com/user-attachments/assets/c4a4742b-85ed-4749-9f22-648521a80e31) | ![Hybridization](https://github.com/user-attachments/assets/cb9afad5-44b1-4b25-9689-e03fec6d80e2) |
 | Inspiring Presence | ![image](https://github.com/user-attachments/assets/5ae78acc-7116-4e8a-8286-0d76ceabe330) | ![InspiringPresence](https://github.com/user-attachments/assets/ee1d58a6-b52e-4bd4-bd1b-5fc2c1c2ee94) |
