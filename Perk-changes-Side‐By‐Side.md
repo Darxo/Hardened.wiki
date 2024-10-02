@@ -9,7 +9,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Dismantle | ![image](https://github.com/user-attachments/assets/d4fd1fd2-80af-4f41-b026-6ae7aa8131e3) | ![Dismantle](https://github.com/user-attachments/assets/d333ce06-a68e-4310-b476-f17cc539f4fd) |
 | Dismemberment | ![image](https://github.com/user-attachments/assets/3b498216-687c-4734-bd6f-fd94513afef1) | ![image](https://github.com/user-attachments/assets/1e38ce7a-3201-464f-b741-921e03fac3f3) |
 | Dodge | ![image](https://github.com/user-attachments/assets/7dea308b-ec7d-4d77-89c5-5f2e60cfa793) | ![image](https://github.com/user-attachments/assets/9ee1990a-1880-48b5-9a47-316c959a142f) |
-| Duelist | ![image](https://github.com/user-attachments/assets/236701b3-6d18-4836-bfe6-23fd4d2ca68a) | ![Duelist](https://github.com/user-attachments/assets/6f0380a7-f1fa-43ff-8fbc-ce9c7ff27847) |
+| Duelist | ![image](https://github.com/user-attachments/assets/236701b3-6d18-4836-bfe6-23fd4d2ca68a) | ![image](https://github.com/user-attachments/assets/9f45c808-b73d-4aae-96d7-b26462e646c2) |
 | En Guard| ![image](https://github.com/user-attachments/assets/ae6f57a2-0c4b-441d-bed8-061103b93be0) | ![EnGuard](https://github.com/user-attachments/assets/dce89bd8-f01b-4374-8cf6-6e8d5747c49c) |
 | Entrenched | ![image](https://github.com/user-attachments/assets/13ae64ce-b0f9-4421-886e-88419bee1e17) | ![image](https://github.com/user-attachments/assets/4f942728-0ea7-415b-8138-0e0ab0e1f84e) |
 | Exploit Opening| ![image](https://github.com/user-attachments/assets/dfef2764-429c-430a-8080-5db1666f2ea5) | ![ExploitOpening](https://github.com/user-attachments/assets/1d57708d-a950-4073-b199-81b86b0fed9b) |
