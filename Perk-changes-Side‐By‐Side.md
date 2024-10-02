@@ -1,6 +1,6 @@
 This page showcases all perks reworked in Hardened by displaying them side-by-side with their original versions as images. Only the visuals of changed perks are shown, so some context or description changes may be missing. The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
 
-| Name       | Reforged (0.6.7) | Hardened (0.9.0) |
+| Name       | Reforged (0.6.7) | Hardened (0.9.3) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Axe Mastery | ![image](https://github.com/user-attachments/assets/b282a73d-1dce-4919-bcfc-88e81a95e0a2) | ![AxeMastery](https://github.com/user-attachments/assets/10b52a67-8333-4e6e-8df1-13990dbe10fd) |
 | Between The Ribs | ![image](https://github.com/user-attachments/assets/b3b703ed-a724-4941-bdc7-b61651b6132d) | ![BetweenTheRibs](https://github.com/user-attachments/assets/53c02258-211c-4b0f-acea-ed1e8f4825f1) |
@@ -8,34 +8,35 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Dagger Mastery | ![image](https://github.com/user-attachments/assets/5c671cf1-bb82-400c-ae66-dc44c93530e7) | ![DaggerMastery](https://github.com/user-attachments/assets/dbec9f2d-0fb3-4008-a794-dbee0c3fe1e4) |
 | Dismantle | ![image](https://github.com/user-attachments/assets/d4fd1fd2-80af-4f41-b026-6ae7aa8131e3) | ![Dismantle](https://github.com/user-attachments/assets/d333ce06-a68e-4310-b476-f17cc539f4fd) |
 | Dismemberment | ![image](https://github.com/user-attachments/assets/3b498216-687c-4734-bd6f-fd94513afef1) | ![image](https://github.com/user-attachments/assets/1e38ce7a-3201-464f-b741-921e03fac3f3) |
-| Dodge | ![image](https://github.com/user-attachments/assets/7dea308b-ec7d-4d77-89c5-5f2e60cfa793) | ![Dodge](https://github.com/user-attachments/assets/106feefc-7bdf-4acf-8013-d5797750f7bf) |
+| Dodge | ![image](https://github.com/user-attachments/assets/7dea308b-ec7d-4d77-89c5-5f2e60cfa793) | ![image](https://github.com/user-attachments/assets/9ee1990a-1880-48b5-9a47-316c959a142f) |
 | Duelist | ![image](https://github.com/user-attachments/assets/236701b3-6d18-4836-bfe6-23fd4d2ca68a) | ![Duelist](https://github.com/user-attachments/assets/6f0380a7-f1fa-43ff-8fbc-ce9c7ff27847) |
 | En Guard| ![image](https://github.com/user-attachments/assets/ae6f57a2-0c4b-441d-bed8-061103b93be0) | ![EnGuard](https://github.com/user-attachments/assets/dce89bd8-f01b-4374-8cf6-6e8d5747c49c) |
 | Entrenched | ![image](https://github.com/user-attachments/assets/13ae64ce-b0f9-4421-886e-88419bee1e17) | ![image](https://github.com/user-attachments/assets/4f942728-0ea7-415b-8138-0e0ab0e1f84e) |
 | Exploit Opening| ![image](https://github.com/user-attachments/assets/dfef2764-429c-430a-8080-5db1666f2ea5) | ![ExploitOpening](https://github.com/user-attachments/assets/1d57708d-a950-4073-b199-81b86b0fed9b) |
 | Flail Spinner| ![image](https://github.com/user-attachments/assets/52e788f0-89ad-4913-adf7-5d3ca9cd1517) | ![FlailSpinner](https://github.com/user-attachments/assets/103a6288-026e-4179-ae6b-50f135ecb452) |
-| Poise (Flexible) | ![image](https://github.com/user-attachments/assets/df799e94-3283-4728-add8-bd6c0a4ed414) | ![Flexible](https://github.com/user-attachments/assets/e45624bb-198a-4bfa-a7d5-52245309e22f) |
 | Formidable Approach | ![image](https://github.com/user-attachments/assets/f048a5c7-833a-411d-9dce-13457636d56d) | ![FormidableApproach](https://github.com/user-attachments/assets/09caa3de-5742-4f94-9a6b-a551a42b4637) |
 | Fortified Mind | ![image](https://github.com/user-attachments/assets/4b9566dd-05d9-4557-8d33-c2eb9cb03174) | ![FortifiedMind](https://github.com/user-attachments/assets/6f0778db-e69e-47e4-ba79-c94fe271f66c) |
 | Ghostlike | ![image](https://github.com/user-attachments/assets/ba1a124d-9222-4626-8153-5c4f0ebf32b1) | ![image](https://github.com/user-attachments/assets/82926eaa-33be-4d33-bb6b-cbefec616ff4) |
-| Swift Stabs (Hit And Run) | ![image](https://github.com/user-attachments/assets/4598f6c9-9a26-4657-b45a-13234d9c01a5) | ![HitAndRun](https://github.com/user-attachments/assets/efe9ab39-1308-40e5-91f9-a6e91c2d5581) |
 | Hybridization | ![image](https://github.com/user-attachments/assets/c4a4742b-85ed-4749-9f22-648521a80e31) | ![Hybridization](https://github.com/user-attachments/assets/cb9afad5-44b1-4b25-9689-e03fec6d80e2) |
-| Inspiring Presence | ![image](https://github.com/user-attachments/assets/5ae78acc-7116-4e8a-8286-0d76ceabe330) | ![InspiringPresence](https://github.com/user-attachments/assets/ee1d58a6-b52e-4bd4-bd1b-5fc2c1c2ee94) |
+| Inspiring Presence | ![image](https://github.com/user-attachments/assets/5ae78acc-7116-4e8a-8286-0d76ceabe330) | ![image](https://github.com/user-attachments/assets/b5d8d84c-1142-45f8-b41a-a9c3e3afa693) |
+| King of all Weapons (Spear Flurry) | ![image](https://github.com/user-attachments/assets/9dfd691a-fd9c-48b1-a7b6-8c8c1e16d908) | ![SpearFlurry](https://github.com/user-attachments/assets/97f64289-cbfe-49c6-8526-6a00f6d55bb8) |
 | Leverage | ![image](https://github.com/user-attachments/assets/916808d2-f9af-48b2-930f-48615113be5c) | ![Leverage](https://github.com/user-attachments/assets/b86a706b-6ee9-47f1-bc2b-f461926ad703) |
 | Mastery Throwing | ![image](https://github.com/user-attachments/assets/a324cc9e-226c-4128-9606-36907e82b8f4) | ![MasteryThrowing](https://github.com/user-attachments/assets/beb2ef3b-1804-43f0-8f89-7793088b90b5) |
 | Nimble | ![image](https://github.com/user-attachments/assets/77a524b9-f8b0-4f3e-98d1-4e7f6f17596b) | ![Nimble](https://github.com/user-attachments/assets/4ee934d8-ebf7-4c98-8158-10203c784da4) |
 | Offhand Training | ![image](https://github.com/user-attachments/assets/f4203920-905c-4d8f-9fca-ce0b785b3201) | ![OffhandTraining](https://github.com/user-attachments/assets/4e30a218-5840-4584-8c0c-934abcc78cb3) |
 | Phalanx | ![image](https://github.com/user-attachments/assets/c731357a-5589-4792-b64b-a66899e8c9c0) | ![Phalanx](https://github.com/user-attachments/assets/4de5d6f6-87fd-4e4a-9d87-b518a8f3196a) |
+| Poise (Flexible) | ![image](https://github.com/user-attachments/assets/df799e94-3283-4728-add8-bd6c0a4ed414) | ![Flexible](https://github.com/user-attachments/assets/e45624bb-198a-4bfa-a7d5-52245309e22f) |
 | Polearm Mastery | ![image](https://github.com/user-attachments/assets/5d7eb9db-e831-460d-a069-5c41c3408c57) | ![PolearmMastery](https://github.com/user-attachments/assets/9a8b929f-1e28-4aa7-8879-62938c22b1cb) |
+| Quick Hands | ![image](https://github.com/user-attachments/assets/33f72ac8-28d0-4868-8cc7-5691ba32838f) | ![image](https://github.com/user-attachments/assets/982b28dc-7550-485a-bb03-031c7058be61) |
 | Rattle (Full Force) | ![image](https://github.com/user-attachments/assets/9aa57eb4-3b5d-4fe1-b79a-830c21a7b01d) | ![image](https://github.com/user-attachments/assets/0e5d3ecd-ddf3-4e0c-ae82-69055b24c131) |
 | Relentless | ![image](https://github.com/user-attachments/assets/04b3c1bf-31c8-4570-8260-6de76495a753) | ![Relentless](https://github.com/user-attachments/assets/ec5b746c-d1f3-4dd1-b85e-b3f438ed8070) |
 | Shield Expert | ![image](https://github.com/user-attachments/assets/bd1b2074-fab9-4659-8594-6ab6e7407269) | ![image](https://github.com/user-attachments/assets/3052173a-d1aa-4e88-a2d6-71b04c0b1b75) |
+| Shield Sergeant | TODO | ![image](https://github.com/user-attachments/assets/33883c84-b010-43dc-9fab-26ed609e4112) |
 | Skirmisher | ![image](https://github.com/user-attachments/assets/4f0f292e-b041-4a71-b73b-6e59b307aa93) | ![Skirmisher](https://github.com/user-attachments/assets/a7d77d1b-1a14-4c9e-bc21-84bf751aef63) |
-| King of all Weapons (Spear Flurry) | ![image](https://github.com/user-attachments/assets/9dfd691a-fd9c-48b1-a7b6-8c8c1e16d908) | ![SpearFlurry](https://github.com/user-attachments/assets/97f64289-cbfe-49c6-8526-6a00f6d55bb8) |
-| Quick Hands | ![image](https://github.com/user-attachments/assets/33f72ac8-28d0-4868-8cc7-5691ba32838f) | ![image](https://github.com/user-attachments/assets/982b28dc-7550-485a-bb03-031c7058be61) |
 | Spear Mastery | ![image](https://github.com/user-attachments/assets/c1f60802-7bfe-4578-a46f-2da9145a893b) | ![SpearMastery](https://github.com/user-attachments/assets/4c1f9196-4624-4322-bbf2-ee58f0f96c03) |
-| Student | ![image](https://github.com/user-attachments/assets/98bfdc4a-cb63-4cad-abea-84f00f0f7f35) | ![Student](https://github.com/user-attachments/assets/7effed73-800b-4348-bc93-20c117b6f115) |
+| Student | ![image](https://github.com/user-attachments/assets/98bfdc4a-cb63-4cad-abea-84f00f0f7f35) | ![image](https://github.com/user-attachments/assets/ddedf3db-2f3a-4dd8-87d8-daeb9b2c91c7) |
 | Sweeping Strikes | ![image](https://github.com/user-attachments/assets/62e8afbf-b080-4a1a-8564-a9d0048efe91) | ![SweepingStrikes](https://github.com/user-attachments/assets/33e28fb7-09af-4fbd-81eb-60fdac334ae7) |
+| Swift Stabs (Hit And Run) | ![image](https://github.com/user-attachments/assets/4598f6c9-9a26-4657-b45a-13234d9c01a5) | ![HitAndRun](https://github.com/user-attachments/assets/efe9ab39-1308-40e5-91f9-a6e91c2d5581) |
 | Sword Mastery | ![image](https://github.com/user-attachments/assets/eaab5425-1ed0-4316-a712-afd82dea8334) | ![SwordMastery](https://github.com/user-attachments/assets/1013be04-87ed-4a6d-b750-5d5b744cd25a) |
 | Target Practice | ![image](https://github.com/user-attachments/assets/3c62193e-56e4-42c4-8bed-ceeb28020cce) | ![image](https://github.com/user-attachments/assets/6d72671e-b8a1-42ee-a0b4-866e120bec2a) |
 | Through The Gaps | ![image](https://github.com/user-attachments/assets/54807ffe-209a-4e97-ba08-4777ad94ccfa) | ![ThroughTheGaps](https://github.com/user-attachments/assets/46a65277-6a85-4c5d-b6fd-28b120cdf05d) |
