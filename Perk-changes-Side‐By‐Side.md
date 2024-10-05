@@ -30,7 +30,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Polearm Mastery | ![image](https://github.com/user-attachments/assets/5d7eb9db-e831-460d-a069-5c41c3408c57) | ![PolearmMastery](https://github.com/user-attachments/assets/9a8b929f-1e28-4aa7-8879-62938c22b1cb) |
 | Quick Hands | ![image](https://github.com/user-attachments/assets/33f72ac8-28d0-4868-8cc7-5691ba32838f) | ![image](https://github.com/user-attachments/assets/982b28dc-7550-485a-bb03-031c7058be61) |
 | Rattle (Full Force) | ![image](https://github.com/user-attachments/assets/9aa57eb4-3b5d-4fe1-b79a-830c21a7b01d) | ![image](https://github.com/user-attachments/assets/0e5d3ecd-ddf3-4e0c-ae82-69055b24c131) |
-| Relentless | ![image](https://github.com/user-attachments/assets/04b3c1bf-31c8-4570-8260-6de76495a753) | ![Relentless](https://github.com/user-attachments/assets/ec5b746c-d1f3-4dd1-b85e-b3f438ed8070) |
+| Relentless | ![image](https://github.com/user-attachments/assets/04b3c1bf-31c8-4570-8260-6de76495a753) | ![image](https://github.com/user-attachments/assets/0403dd06-5c03-4f63-a7d4-fea53d717a6f) |
 | Shield Expert | ![image](https://github.com/user-attachments/assets/bd1b2074-fab9-4659-8594-6ab6e7407269) | ![image](https://github.com/user-attachments/assets/3052173a-d1aa-4e88-a2d6-71b04c0b1b75) |
 | Shield Sergeant | ![image](https://github.com/user-attachments/assets/db630900-7491-48b2-b787-ef8f5f135551) | ![image](https://github.com/user-attachments/assets/33883c84-b010-43dc-9fab-26ed609e4112) |
 | Skirmisher | ![image](https://github.com/user-attachments/assets/4f0f292e-b041-4a71-b73b-6e59b307aa93) | ![Skirmisher](https://github.com/user-attachments/assets/a7d77d1b-1a14-4c9e-bc21-84bf751aef63) |
