@@ -24,12 +24,13 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Mastery Throwing | ![image](https://github.com/user-attachments/assets/a324cc9e-226c-4128-9606-36907e82b8f4) | ![MasteryThrowing](https://github.com/user-attachments/assets/beb2ef3b-1804-43f0-8f89-7793088b90b5) |
 | Nimble | ![image](https://github.com/user-attachments/assets/77a524b9-f8b0-4f3e-98d1-4e7f6f17596b) | ![Nimble](https://github.com/user-attachments/assets/4ee934d8-ebf7-4c98-8158-10203c784da4) |
 | Offhand Training | ![image](https://github.com/user-attachments/assets/f4203920-905c-4d8f-9fca-ce0b785b3201) | ![OffhandTraining](https://github.com/user-attachments/assets/4e30a218-5840-4584-8c0c-934abcc78cb3) |
-| Opportunist | ![image](https://github.com/user-attachments/assets/4de37c77-9356-4ded-b791-6e37cc49f92a) | ![image](https://github.com/user-attachments/assets/9eea66e4-a96e-4bd2-b7b5-0b164cafc183)|
+| Opportunist | ![image](https://github.com/user-attachments/assets/4de37c77-9356-4ded-b791-6e37cc49f92a) | ![image](https://github.com/user-attachments/assets/6585a053-b2f1-48f9-ad0f-2f24c3072156) |
 | Phalanx | ![image](https://github.com/user-attachments/assets/c731357a-5589-4792-b64b-a66899e8c9c0) | ![Phalanx](https://github.com/user-attachments/assets/4de5d6f6-87fd-4e4a-9d87-b518a8f3196a) |
 | Poise (Flexible) | ![image](https://github.com/user-attachments/assets/df799e94-3283-4728-add8-bd6c0a4ed414) | ![Flexible](https://github.com/user-attachments/assets/e45624bb-198a-4bfa-a7d5-52245309e22f) |
 | Polearm Mastery | ![image](https://github.com/user-attachments/assets/5d7eb9db-e831-460d-a069-5c41c3408c57) | ![PolearmMastery](https://github.com/user-attachments/assets/9a8b929f-1e28-4aa7-8879-62938c22b1cb) |
 | Quick Hands | ![image](https://github.com/user-attachments/assets/33f72ac8-28d0-4868-8cc7-5691ba32838f) | ![image](https://github.com/user-attachments/assets/982b28dc-7550-485a-bb03-031c7058be61) |
 | Rattle (Full Force) | ![image](https://github.com/user-attachments/assets/9aa57eb4-3b5d-4fe1-b79a-830c21a7b01d) | ![image](https://github.com/user-attachments/assets/0e5d3ecd-ddf3-4e0c-ae82-69055b24c131) |
+| Rebuke | ![image](https://github.com/user-attachments/assets/29dee4c8-5cdf-4360-a2d9-8983221e5b17) | ![image](https://github.com/user-attachments/assets/c2c6c462-fd01-4c58-8b89-dca68958b87a) |
 | Relentless | ![image](https://github.com/user-attachments/assets/04b3c1bf-31c8-4570-8260-6de76495a753) | ![image](https://github.com/user-attachments/assets/0403dd06-5c03-4f63-a7d4-fea53d717a6f) |
 | Shield Expert | ![image](https://github.com/user-attachments/assets/bd1b2074-fab9-4659-8594-6ab6e7407269) | ![image](https://github.com/user-attachments/assets/3052173a-d1aa-4e88-a2d6-71b04c0b1b75) |
 | Shield Sergeant | ![image](https://github.com/user-attachments/assets/db630900-7491-48b2-b787-ef8f5f135551) | ![image](https://github.com/user-attachments/assets/33883c84-b010-43dc-9fab-26ed609e4112) |
