@@ -1,6 +1,6 @@
 This page showcases all perks reworked in Hardened by displaying them side-by-side with their original versions as images. Only the visuals of changed perks are shown, so some context or description changes may be missing. The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
 
-| Name       | Reforged (0.6.7) | Hardened (0.9.3) |
+| Name       | Reforged (0.6.7) | Hardened (0.10.0) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Axe Mastery | ![image](https://github.com/user-attachments/assets/b282a73d-1dce-4919-bcfc-88e81a95e0a2) | ![AxeMastery](https://github.com/user-attachments/assets/10b52a67-8333-4e6e-8df1-13990dbe10fd) |
 | Between The Ribs | ![image](https://github.com/user-attachments/assets/b3b703ed-a724-4941-bdc7-b61651b6132d) | ![BetweenTheRibs](https://github.com/user-attachments/assets/53c02258-211c-4b0f-acea-ed1e8f4825f1) |
