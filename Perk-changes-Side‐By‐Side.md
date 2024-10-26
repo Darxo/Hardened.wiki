@@ -1,11 +1,16 @@
 This page showcases all perks reworked in Hardened by displaying them side-by-side with their original versions as images. Only the visuals of changed perks are shown, so some context or description changes may be missing. The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
 
-| Name       | Reforged (0.6.10) | Hardened (0.11.0) |
+| Name       | Reforged (0.6.10) | Hardened (0.12.1) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Anticipation | ![image](https://github.com/user-attachments/assets/b19b6bec-924f-486a-902d-22115981719f) | ![image](https://github.com/user-attachments/assets/c9c7d6ff-681c-4409-bcac-40f1b693158b) |
 | Axe Mastery | ![image](https://github.com/user-attachments/assets/b282a73d-1dce-4919-bcfc-88e81a95e0a2) | ![AxeMastery](https://github.com/user-attachments/assets/10b52a67-8333-4e6e-8df1-13990dbe10fd) |
+| Bags and Belts | TODO | ![image](https://github.com/user-attachments/assets/d67ae453-2aab-45fa-ac9c-b9a19eb02573) |
 | Between The Ribs | ![image](https://github.com/user-attachments/assets/b3b703ed-a724-4941-bdc7-b61651b6132d) | ![BetweenTheRibs](https://github.com/user-attachments/assets/53c02258-211c-4b0f-acea-ed1e8f4825f1) |
+| Bloodlust | TODO | ![image](https://github.com/user-attachments/assets/33867541-b33b-4672-9fc2-fe5517a517b0) |
+| Bolster | TODO | ![image](https://github.com/user-attachments/assets/ab0fc61e-a47c-4ba2-94c1-108676af4717) |
 | Bullseye | ![image](https://github.com/user-attachments/assets/7498ade6-5850-46eb-9498-4b3bddc46c4d) | ![image](https://github.com/user-attachments/assets/1ee28c42-01f3-44c4-8a39-d85b714d0803) |
+| Brawny | TODO | ![image](https://github.com/user-attachments/assets/1d4db1d2-22e7-4a64-8791-0fc138a0bbfa) |
+| Concussive Strikes (Shockwave) | TODO | ![image](https://github.com/user-attachments/assets/97392831-9a56-4bf7-af5a-0db78bc1bdc5) |
 | Dagger Mastery | ![image](https://github.com/user-attachments/assets/5c671cf1-bb82-400c-ae66-dc44c93530e7) | ![DaggerMastery](https://github.com/user-attachments/assets/dbec9f2d-0fb3-4008-a794-dbee0c3fe1e4) |
 | Dismantle | ![image](https://github.com/user-attachments/assets/d4fd1fd2-80af-4f41-b026-6ae7aa8131e3) | ![Dismantle](https://github.com/user-attachments/assets/d333ce06-a68e-4310-b476-f17cc539f4fd) |
 | Dismemberment | ![image](https://github.com/user-attachments/assets/3b498216-687c-4734-bd6f-fd94513afef1) | ![image](https://github.com/user-attachments/assets/1e38ce7a-3201-464f-b741-921e03fac3f3) |
@@ -47,7 +52,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Throwing Mastery | ![image](https://github.com/user-attachments/assets/310e71f0-3592-4924-9402-c0ee28dbf506) | ![ThrowingMastery](https://github.com/user-attachments/assets/bd72ee9a-d163-46ef-aaf1-9846a95fd0b5) |
 | Unstoppable | ![image](https://github.com/user-attachments/assets/a83ee151-7541-45be-8d0f-6470fe80153d) | ![Unstoppable](https://github.com/user-attachments/assets/328faa40-38a1-462e-a612-1827747004f5) |
 | Weapon Master | ![image](https://github.com/user-attachments/assets/1a0f597c-c3fc-43dd-9d68-22c82c97d77c) | ![image](https://github.com/user-attachments/assets/0ce296fb-1b0e-4b2e-857e-1a15eaaecd93) |
-| Wears It Well | ![image](https://github.com/user-attachments/assets/53b64b30-1508-42df-afcc-7b2cdc7f5423) | ![WearsItWell](https://github.com/user-attachments/assets/b1a5f4f2-f96e-44ef-96c2-5dd332de41cd) |
+| Wears It Well | ![image](https://github.com/user-attachments/assets/53b64b30-1508-42df-afcc-7b2cdc7f5423) | ![image](https://github.com/user-attachments/assets/d2a0efde-544a-44aa-bfe3-adaec84ee5d8) |
 | Whirling Death | ![image](https://github.com/user-attachments/assets/b8b4a1b0-9057-4278-afc6-6e66547b2704) | ![WhirlingDeath](https://github.com/user-attachments/assets/cf9d5d22-bc57-46a7-80dc-041ee4c90c37) ![image](https://github.com/user-attachments/assets/ab5e4423-67b3-4f16-9ac6-1efeefe9e0e2) |
 
 
