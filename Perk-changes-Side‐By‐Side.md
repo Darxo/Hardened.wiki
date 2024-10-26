@@ -19,7 +19,9 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | En Guard| ![image](https://github.com/user-attachments/assets/ae6f57a2-0c4b-441d-bed8-061103b93be0) | ![EnGuard](https://github.com/user-attachments/assets/dce89bd8-f01b-4374-8cf6-6e8d5747c49c) |
 | Entrenched | ![image](https://github.com/user-attachments/assets/13ae64ce-b0f9-4421-886e-88419bee1e17) | ![image](https://github.com/user-attachments/assets/4f942728-0ea7-415b-8138-0e0ab0e1f84e) |
 | Exploit Opening| ![image](https://github.com/user-attachments/assets/dfef2764-429c-430a-8080-5db1666f2ea5) | ![ExploitOpening](https://github.com/user-attachments/assets/1d57708d-a950-4073-b199-81b86b0fed9b) |
-| Flail Spinner| ![image](https://github.com/user-attachments/assets/52e788f0-89ad-4913-adf7-5d3ca9cd1517) | ![FlailSpinner](https://github.com/user-attachments/assets/103a6288-026e-4179-ae6b-50f135ecb452) |
+| Fencer | ![image](https://github.com/user-attachments/assets/0535b5e8-00a0-46d0-b3c8-718b1cb93b6c) | Todo |
+| Flail Spinner | ![image](https://github.com/user-attachments/assets/52e788f0-89ad-4913-adf7-5d3ca9cd1517) | ![FlailSpinner](https://github.com/user-attachments/assets/103a6288-026e-4179-ae6b-50f135ecb452) |
+| Flaming Arrows | ![image](https://github.com/user-attachments/assets/1f1beae8-0a80-4cb2-bc0a-11b5fa3c832c) | Todo |
 | Formidable Approach | ![image](https://github.com/user-attachments/assets/f048a5c7-833a-411d-9dce-13457636d56d) | ![FormidableApproach](https://github.com/user-attachments/assets/09caa3de-5742-4f94-9a6b-a551a42b4637) |
 | Fortified Mind | ![image](https://github.com/user-attachments/assets/4b9566dd-05d9-4557-8d33-c2eb9cb03174) | ![FortifiedMind](https://github.com/user-attachments/assets/6f0778db-e69e-47e4-ba79-c94fe271f66c) |
 | Fresh and Furious | ![image](https://github.com/user-attachments/assets/44d7a0af-ef4e-4ba4-bac5-973b7882c6a5) | ![image](https://github.com/user-attachments/assets/5047f948-0073-49fd-b37b-3fbbaf1f302d) |
@@ -54,31 +56,3 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Weapon Master | ![image](https://github.com/user-attachments/assets/1a0f597c-c3fc-43dd-9d68-22c82c97d77c) | ![image](https://github.com/user-attachments/assets/0ce296fb-1b0e-4b2e-857e-1a15eaaecd93) |
 | Wears It Well | ![image](https://github.com/user-attachments/assets/53b64b30-1508-42df-afcc-7b2cdc7f5423) | ![image](https://github.com/user-attachments/assets/d2a0efde-544a-44aa-bfe3-adaec84ee5d8) |
 | Whirling Death | ![image](https://github.com/user-attachments/assets/b8b4a1b0-9057-4278-afc6-6e66547b2704) | ![WhirlingDeath](https://github.com/user-attachments/assets/cf9d5d22-bc57-46a7-80dc-041ee4c90c37) ![image](https://github.com/user-attachments/assets/ab5e4423-67b3-4f16-9ac6-1efeefe9e0e2) |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
