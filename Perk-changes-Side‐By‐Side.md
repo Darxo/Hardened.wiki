@@ -48,7 +48,9 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Unstoppable | ![image](https://github.com/user-attachments/assets/a83ee151-7541-45be-8d0f-6470fe80153d) | ![Unstoppable](https://github.com/user-attachments/assets/328faa40-38a1-462e-a612-1827747004f5) |
 | Weapon Master | ![image](https://github.com/user-attachments/assets/1a0f597c-c3fc-43dd-9d68-22c82c97d77c) | ![image](https://github.com/user-attachments/assets/0ce296fb-1b0e-4b2e-857e-1a15eaaecd93) |
 | Wears It Well | ![image](https://github.com/user-attachments/assets/53b64b30-1508-42df-afcc-7b2cdc7f5423) | ![WearsItWell](https://github.com/user-attachments/assets/b1a5f4f2-f96e-44ef-96c2-5dd332de41cd) |
-| Whirling Death | ![image](https://github.com/user-attachments/assets/b8b4a1b0-9057-4278-afc6-6e66547b2704) | ![WhirlingDeath](https://github.com/user-attachments/assets/cf9d5d22-bc57-46a7-80dc-041ee4c90c37) |
+| Whirling Death | ![image](https://github.com/user-attachments/assets/b8b4a1b0-9057-4278-afc6-6e66547b2704) | ![WhirlingDeath](https://github.com/user-attachments/assets/cf9d5d22-bc57-46a7-80dc-041ee4c90c37) 
+![image](https://github.com/user-attachments/assets/ab5e4423-67b3-4f16-9ac6-1efeefe9e0e2) 
+![image](https://github.com/user-attachments/assets/1b86504c-5705-4773-9ab1-b724a71546d9) |
 
 
 
