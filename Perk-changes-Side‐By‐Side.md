@@ -6,6 +6,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Axe Mastery | ![image](https://github.com/user-attachments/assets/b282a73d-1dce-4919-bcfc-88e81a95e0a2) | ![AxeMastery](https://github.com/user-attachments/assets/10b52a67-8333-4e6e-8df1-13990dbe10fd) |
 | Bags and Belts | ![image](https://github.com/user-attachments/assets/ee732b22-4604-4608-8e29-f5f6e3d844b7) | ![image](https://github.com/user-attachments/assets/d67ae453-2aab-45fa-ac9c-b9a19eb02573) |
 | Battle Forged | ![image](https://github.com/user-attachments/assets/39bbc464-7895-4cf1-b6aa-ce0c428a862e) | ![image](https://github.com/user-attachments/assets/35206e40-9d6b-4c16-a0e5-f8ff06805aa2) |
+| Bestial Vigor (Backup Plan) | ![image](https://github.com/user-attachments/assets/9deb4fea-b350-4804-b5ae-3e4b704ef8db) | ![image](https://github.com/user-attachments/assets/39e96466-018d-4e9f-a5f0-c27860f1f5c8) |
 | Between The Ribs | ![image](https://github.com/user-attachments/assets/b3b703ed-a724-4941-bdc7-b61651b6132d) | ![BetweenTheRibs](https://github.com/user-attachments/assets/53c02258-211c-4b0f-acea-ed1e8f4825f1) |
 | Bloodlust | ![image](https://github.com/user-attachments/assets/aa270638-35e5-4771-8c94-4ca8215c3710) | ![image](https://github.com/user-attachments/assets/33867541-b33b-4672-9fc2-fe5517a517b0) |
 | Bolster | ![image](https://github.com/user-attachments/assets/351c71dc-978e-43bd-a209-fa9130aee3b1) | ![image](https://github.com/user-attachments/assets/ab0fc61e-a47c-4ba2-94c1-108676af4717) |
