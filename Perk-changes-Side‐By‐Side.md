@@ -13,6 +13,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Bolster | ![image](https://github.com/user-attachments/assets/351c71dc-978e-43bd-a209-fa9130aee3b1) | ![image](https://github.com/user-attachments/assets/ab0fc61e-a47c-4ba2-94c1-108676af4717) |
 | Bullseye | ![image](https://github.com/user-attachments/assets/7498ade6-5850-46eb-9498-4b3bddc46c4d) | ![image](https://github.com/user-attachments/assets/1ee28c42-01f3-44c4-8a39-d85b714d0803) |
 | Brawny | ![image](https://github.com/user-attachments/assets/6c35e590-64e0-43f8-818d-327e34926757) | ![image](https://github.com/user-attachments/assets/1d4db1d2-22e7-4a64-8791-0fc138a0bbfa) |
+| Colossus | TODO | ![image](https://github.com/user-attachments/assets/7f97c8bd-8128-48ff-814d-1beb791f50fc) |
 | Concussive Strikes -> Shockwave | ![image](https://github.com/user-attachments/assets/cbd8213c-63df-494d-ac74-2bb5d1ca865f) | ![image](https://github.com/user-attachments/assets/97392831-9a56-4bf7-af5a-0db78bc1bdc5) |
 | Dagger Mastery | ![image](https://github.com/user-attachments/assets/5c671cf1-bb82-400c-ae66-dc44c93530e7) | ![image](https://github.com/user-attachments/assets/0159684e-baa6-4197-b30a-30e4cf9274a5) |
 | Dismantle | ![image](https://github.com/user-attachments/assets/d4fd1fd2-80af-4f41-b026-6ae7aa8131e3) | ![Dismantle](https://github.com/user-attachments/assets/d333ce06-a68e-4310-b476-f17cc539f4fd) |
@@ -37,6 +38,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | King of all Weapons -> Spear Flurry | ![image](https://github.com/user-attachments/assets/9dfd691a-fd9c-48b1-a7b6-8c8c1e16d908) | ![SpearFlurry](https://github.com/user-attachments/assets/97f64289-cbfe-49c6-8526-6a00f6d55bb8) |
 | Leverage | ![image](https://github.com/user-attachments/assets/916808d2-f9af-48b2-930f-48615113be5c) | ![Leverage](https://github.com/user-attachments/assets/b86a706b-6ee9-47f1-bc2b-f461926ad703) |
 | Lone Wolf | ![image](https://github.com/user-attachments/assets/f5ab9c67-8e94-4e55-8370-51dc61137551) | ![image](https://github.com/user-attachments/assets/81c97fbd-8581-4dde-abd8-e0bbd43e9069) |
+| Marksmanship | TODO | ![image](https://github.com/user-attachments/assets/1bdf2671-1b94-4a53-9b4f-7fc2a5218610) |
 | Mastery Throwing | ![image](https://github.com/user-attachments/assets/a324cc9e-226c-4128-9606-36907e82b8f4) | ![MasteryThrowing](https://github.com/user-attachments/assets/beb2ef3b-1804-43f0-8f89-7793088b90b5) |
 | Nimble | ![image](https://github.com/user-attachments/assets/77a524b9-f8b0-4f3e-98d1-4e7f6f17596b) | ![Nimble](https://github.com/user-attachments/assets/4ee934d8-ebf7-4c98-8158-10203c784da4) |
 | Offhand Training | ![image](https://github.com/user-attachments/assets/f4203920-905c-4d8f-9fca-ce0b785b3201) | ![image](https://github.com/user-attachments/assets/a0467bd0-71cc-4e56-b019-af96e665f35f) |
@@ -54,7 +56,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Skirmisher | ![image](https://github.com/user-attachments/assets/4f0f292e-b041-4a71-b73b-6e59b307aa93) | ![Skirmisher](https://github.com/user-attachments/assets/a7d77d1b-1a14-4c9e-bc21-84bf751aef63) |
 | Spear Mastery | ![image](https://github.com/user-attachments/assets/c1f60802-7bfe-4578-a46f-2da9145a893b) | ![SpearMastery](https://github.com/user-attachments/assets/4c1f9196-4624-4322-bbf2-ee58f0f96c03) |
 | Student | ![image](https://github.com/user-attachments/assets/98bfdc4a-cb63-4cad-abea-84f00f0f7f35) | ![image](https://github.com/user-attachments/assets/ddedf3db-2f3a-4dd8-87d8-daeb9b2c91c7) |
-| Sweeping Strikes | ![image](https://github.com/user-attachments/assets/62e8afbf-b080-4a1a-8564-a9d0048efe91) | ![SweepingStrikes](https://github.com/user-attachments/assets/33e28fb7-09af-4fbd-81eb-60fdac334ae7) |
+| Sweeping Strikes | ![image](https://github.com/user-attachments/assets/62e8afbf-b080-4a1a-8564-a9d0048efe91) | ![image](https://github.com/user-attachments/assets/18fb8953-5b8d-4bd1-a1e6-fdbe298c4f09) |
 | Swift Stabs (Hit And Run) | ![image](https://github.com/user-attachments/assets/4598f6c9-9a26-4657-b45a-13234d9c01a5) | ![HitAndRun](https://github.com/user-attachments/assets/efe9ab39-1308-40e5-91f9-a6e91c2d5581) |
 | Sword Mastery | ![image](https://github.com/user-attachments/assets/eaab5425-1ed0-4316-a712-afd82dea8334) | ![SwordMastery](https://github.com/user-attachments/assets/1013be04-87ed-4a6d-b750-5d5b744cd25a) |
 | Target Practice | ![image](https://github.com/user-attachments/assets/3c62193e-56e4-42c4-8bed-ceeb28020cce) | ![image](https://github.com/user-attachments/assets/6d72671e-b8a1-42ee-a0b4-866e120bec2a) |
@@ -63,4 +65,6 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Unstoppable | ![image](https://github.com/user-attachments/assets/a83ee151-7541-45be-8d0f-6470fe80153d) | ![Unstoppable](https://github.com/user-attachments/assets/328faa40-38a1-462e-a612-1827747004f5) |
 | Weapon Master | ![image](https://github.com/user-attachments/assets/1a0f597c-c3fc-43dd-9d68-22c82c97d77c) | ![image](https://github.com/user-attachments/assets/0ce296fb-1b0e-4b2e-857e-1a15eaaecd93) |
 | Wears It Well | ![image](https://github.com/user-attachments/assets/53b64b30-1508-42df-afcc-7b2cdc7f5423) | ![image](https://github.com/user-attachments/assets/d2a0efde-544a-44aa-bfe3-adaec84ee5d8) |
-| Whirling Death | ![image](https://github.com/user-attachments/assets/b8b4a1b0-9057-4278-afc6-6e66547b2704) | ![WhirlingDeath](https://github.com/user-attachments/assets/cf9d5d22-bc57-46a7-80dc-041ee4c90c37) ![image](https://github.com/user-attachments/assets/ab5e4423-67b3-4f16-9ac6-1efeefe9e0e2) |
+| Whirling Death | ![image](https://github.com/user-attachments/assets/b8b4a1b0-9057-4278-afc6-6e66547b2704) | ![WhirlingDeath](https://github.com/user-attachments/assets/cf9d5d22-bc57-46a7-80dc-041ee4c90c37) |
+
+![image](https://github.com/user-attachments/assets/ab5e4423-67b3-4f16-9ac6-1efeefe9e0e2)
