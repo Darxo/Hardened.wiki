@@ -11,7 +11,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Between The Ribs | ![image](https://github.com/user-attachments/assets/b3b703ed-a724-4941-bdc7-b61651b6132d) | ![BetweenTheRibs](https://github.com/user-attachments/assets/53c02258-211c-4b0f-acea-ed1e8f4825f1) |
 | Bloodlust | ![image](https://github.com/user-attachments/assets/aa270638-35e5-4771-8c94-4ca8215c3710) | ![image](https://github.com/user-attachments/assets/33867541-b33b-4672-9fc2-fe5517a517b0) |
 | Bolster | ![image](https://github.com/user-attachments/assets/351c71dc-978e-43bd-a209-fa9130aee3b1) | ![image](https://github.com/user-attachments/assets/ab0fc61e-a47c-4ba2-94c1-108676af4717) |
-| Bullseye | ![image](https://github.com/user-attachments/assets/7498ade6-5850-46eb-9498-4b3bddc46c4d) | ![image](https://github.com/user-attachments/assets/1ee28c42-01f3-44c4-8a39-d85b714d0803) |
+| Bullseye | ![image](https://github.com/user-attachments/assets/e41dab43-e931-48c6-bff7-130f66f21b96) | ![image](https://github.com/user-attachments/assets/1ee28c42-01f3-44c4-8a39-d85b714d0803) |
 | Brawny | ![image](https://github.com/user-attachments/assets/6c35e590-64e0-43f8-818d-327e34926757) | ![image](https://github.com/user-attachments/assets/1d4db1d2-22e7-4a64-8791-0fc138a0bbfa) |
 | Colossus | ![image](https://github.com/user-attachments/assets/a11a90ce-e8c1-4963-80c0-3152e8acc515) | ![image](https://github.com/user-attachments/assets/7f97c8bd-8128-48ff-814d-1beb791f50fc) |
 | Concussive Strikes -> Shockwave | ![image](https://github.com/user-attachments/assets/cbd8213c-63df-494d-ac74-2bb5d1ca865f) | ![image](https://github.com/user-attachments/assets/97392831-9a56-4bf7-af5a-0db78bc1bdc5) |
