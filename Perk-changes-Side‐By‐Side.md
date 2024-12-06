@@ -13,7 +13,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Bolster | ![image](https://github.com/user-attachments/assets/351c71dc-978e-43bd-a209-fa9130aee3b1) | ![image](https://github.com/user-attachments/assets/ab0fc61e-a47c-4ba2-94c1-108676af4717) |
 | Bullseye | ![image](https://github.com/user-attachments/assets/7498ade6-5850-46eb-9498-4b3bddc46c4d) | ![image](https://github.com/user-attachments/assets/1ee28c42-01f3-44c4-8a39-d85b714d0803) |
 | Brawny | ![image](https://github.com/user-attachments/assets/6c35e590-64e0-43f8-818d-327e34926757) | ![image](https://github.com/user-attachments/assets/1d4db1d2-22e7-4a64-8791-0fc138a0bbfa) |
-| Colossus | TODO | ![image](https://github.com/user-attachments/assets/7f97c8bd-8128-48ff-814d-1beb791f50fc) |
+| Colossus | ![image](https://github.com/user-attachments/assets/a11a90ce-e8c1-4963-80c0-3152e8acc515) | ![image](https://github.com/user-attachments/assets/7f97c8bd-8128-48ff-814d-1beb791f50fc) |
 | Concussive Strikes -> Shockwave | ![image](https://github.com/user-attachments/assets/cbd8213c-63df-494d-ac74-2bb5d1ca865f) | ![image](https://github.com/user-attachments/assets/97392831-9a56-4bf7-af5a-0db78bc1bdc5) |
 | Dagger Mastery | ![image](https://github.com/user-attachments/assets/5c671cf1-bb82-400c-ae66-dc44c93530e7) | ![image](https://github.com/user-attachments/assets/0159684e-baa6-4197-b30a-30e4cf9274a5) |
 | Dismantle | ![image](https://github.com/user-attachments/assets/d4fd1fd2-80af-4f41-b026-6ae7aa8131e3) | ![Dismantle](https://github.com/user-attachments/assets/d333ce06-a68e-4310-b476-f17cc539f4fd) |
@@ -38,7 +38,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | King of all Weapons -> Spear Flurry | ![image](https://github.com/user-attachments/assets/9dfd691a-fd9c-48b1-a7b6-8c8c1e16d908) | ![SpearFlurry](https://github.com/user-attachments/assets/97f64289-cbfe-49c6-8526-6a00f6d55bb8) |
 | Leverage | ![image](https://github.com/user-attachments/assets/916808d2-f9af-48b2-930f-48615113be5c) | ![Leverage](https://github.com/user-attachments/assets/b86a706b-6ee9-47f1-bc2b-f461926ad703) |
 | Lone Wolf | ![image](https://github.com/user-attachments/assets/f5ab9c67-8e94-4e55-8370-51dc61137551) | ![image](https://github.com/user-attachments/assets/81c97fbd-8581-4dde-abd8-e0bbd43e9069) |
-| Marksmanship | TODO | ![image](https://github.com/user-attachments/assets/1bdf2671-1b94-4a53-9b4f-7fc2a5218610) |
+| Marksmanship | ![image](https://github.com/user-attachments/assets/13374e22-4a71-424d-80fb-3826dec1cee5) | ![image](https://github.com/user-attachments/assets/1bdf2671-1b94-4a53-9b4f-7fc2a5218610) |
 | Mastery Throwing | ![image](https://github.com/user-attachments/assets/a324cc9e-226c-4128-9606-36907e82b8f4) | ![MasteryThrowing](https://github.com/user-attachments/assets/beb2ef3b-1804-43f0-8f89-7793088b90b5) |
 | Nimble | ![image](https://github.com/user-attachments/assets/77a524b9-f8b0-4f3e-98d1-4e7f6f17596b) | ![Nimble](https://github.com/user-attachments/assets/4ee934d8-ebf7-4c98-8158-10203c784da4) |
 | Offhand Training | ![image](https://github.com/user-attachments/assets/f4203920-905c-4d8f-9fca-ce0b785b3201) | ![image](https://github.com/user-attachments/assets/a0467bd0-71cc-4e56-b019-af96e665f35f) |
