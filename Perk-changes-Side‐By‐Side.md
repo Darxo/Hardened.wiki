@@ -15,6 +15,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Brawny | ![image](https://github.com/user-attachments/assets/6c35e590-64e0-43f8-818d-327e34926757) | ![image](https://github.com/user-attachments/assets/1d4db1d2-22e7-4a64-8791-0fc138a0bbfa) |
 | Colossus | ![image](https://github.com/user-attachments/assets/a11a90ce-e8c1-4963-80c0-3152e8acc515) | ![image](https://github.com/user-attachments/assets/7f97c8bd-8128-48ff-814d-1beb791f50fc) |
 | Concussive Strikes -> Shockwave | ![image](https://github.com/user-attachments/assets/cbd8213c-63df-494d-ac74-2bb5d1ca865f) | ![image](https://github.com/user-attachments/assets/97392831-9a56-4bf7-af5a-0db78bc1bdc5) |
+| Crossbow and Firearm Mastery | TODO | ![image](https://github.com/user-attachments/assets/0576931d-8c6b-43b1-a439-46599bd13bbb) |
 | Dagger Mastery | ![image](https://github.com/user-attachments/assets/5c671cf1-bb82-400c-ae66-dc44c93530e7) | ![image](https://github.com/user-attachments/assets/0159684e-baa6-4197-b30a-30e4cf9274a5) |
 | Dismantle | ![image](https://github.com/user-attachments/assets/d4fd1fd2-80af-4f41-b026-6ae7aa8131e3) | ![Dismantle](https://github.com/user-attachments/assets/d333ce06-a68e-4310-b476-f17cc539f4fd) |
 | Dismemberment | ![image](https://github.com/user-attachments/assets/3b498216-687c-4734-bd6f-fd94513afef1) | ![image](https://github.com/user-attachments/assets/1e38ce7a-3201-464f-b741-921e03fac3f3) |
@@ -29,7 +30,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Flail Spinner | ![image](https://github.com/user-attachments/assets/52e788f0-89ad-4913-adf7-5d3ca9cd1517) | ![FlailSpinner](https://github.com/user-attachments/assets/103a6288-026e-4179-ae6b-50f135ecb452) |
 | Flaming Arrows | ![image](https://github.com/user-attachments/assets/1f1beae8-0a80-4cb2-bc0a-11b5fa3c832c) | ![image](https://github.com/user-attachments/assets/f43ef21d-207c-4fc9-91a6-83f25b9886c1) |
 | Formidable Approach | ![image](https://github.com/user-attachments/assets/f048a5c7-833a-411d-9dce-13457636d56d) | ![image](https://github.com/user-attachments/assets/f95f30c5-2d02-45f6-9be9-e28cd3e79d9a) |
-| Fortified Mind | ![image](https://github.com/user-attachments/assets/4b9566dd-05d9-4557-8d33-c2eb9cb03174) | ![image](https://github.com/user-attachments/assets/9746cdca-0d1b-4d37-8bd2-b52e9ceeeb7e) |
+| Fortified Mind | ![image](https://github.com/user-attachments/assets/4b9566dd-05d9-4557-8d33-c2eb9cb03174) | ![image](https://github.com/user-attachments/assets/ab50cba4-94b6-4aaf-9b39-e9122a8059ca) |
 | Fresh and Furious | ![image](https://github.com/user-attachments/assets/44d7a0af-ef4e-4ba4-bac5-973b7882c6a5) | ![image](https://github.com/user-attachments/assets/5047f948-0073-49fd-b37b-3fbbaf1f302d) |
 | Ghostlike | ![image](https://github.com/user-attachments/assets/ba1a124d-9222-4626-8153-5c4f0ebf32b1) | ![image](https://github.com/user-attachments/assets/23bdcdec-d458-4303-b9a3-397736fd0c6c) |
 | Hammer Mastery | ![image](https://github.com/user-attachments/assets/6690c99f-3fd7-4a12-9a90-2ff40dc54ac4) | ![image](https://github.com/user-attachments/assets/18d72660-d5bb-43a0-84a0-b3a6d7b4a811) |
