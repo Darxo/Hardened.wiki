@@ -1,6 +1,6 @@
 This page showcases all perks reworked in Hardened by displaying them side-by-side with their original versions as images. Only the visuals of changed perks are shown, so some context or description changes may be missing. The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
 
-| Name       | Reforged (0.6.13) | Hardened (0.20.1) |
+| Name       | Reforged (0.6.13) | Hardened (0.21.0) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Angler | ![image](https://github.com/user-attachments/assets/cf7fed3c-08b8-49b5-a358-3821feffd09e) | ![image](https://github.com/user-attachments/assets/f7c574f2-5437-4337-ae0a-65a8681a16d5) |
 | Anticipation | ![image](https://github.com/user-attachments/assets/b19b6bec-924f-486a-902d-22115981719f) | ![image](https://github.com/user-attachments/assets/c9c7d6ff-681c-4409-bcac-40f1b693158b) |
@@ -57,7 +57,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Skirmisher | ![image](https://github.com/user-attachments/assets/4f0f292e-b041-4a71-b73b-6e59b307aa93) | ![image](https://github.com/user-attachments/assets/83ac25ef-c540-413b-841d-dc87e1b35a7b) |
 | Spear Mastery | ![image](https://github.com/user-attachments/assets/c1f60802-7bfe-4578-a46f-2da9145a893b) | ![SpearMastery](https://github.com/user-attachments/assets/4c1f9196-4624-4322-bbf2-ee58f0f96c03) |
 | Student | ![image](https://github.com/user-attachments/assets/98bfdc4a-cb63-4cad-abea-84f00f0f7f35) | ![image](https://github.com/user-attachments/assets/ddedf3db-2f3a-4dd8-87d8-daeb9b2c91c7) |
-| Survival Instinct | TODO | ![image](https://github.com/user-attachments/assets/fa366cca-36ed-479c-ae40-349d657daa6f) |
+| Survival Instinct | ![image](https://github.com/user-attachments/assets/6e9d0c56-feb7-46d3-b8cb-517712c87f35) | ![image](https://github.com/user-attachments/assets/fa366cca-36ed-479c-ae40-349d657daa6f) |
 | Sweeping Strikes | ![image](https://github.com/user-attachments/assets/62e8afbf-b080-4a1a-8564-a9d0048efe91) | ![image](https://github.com/user-attachments/assets/18fb8953-5b8d-4bd1-a1e6-fdbe298c4f09) |
 | Swift Stabs (Hit And Run) | ![image](https://github.com/user-attachments/assets/4598f6c9-9a26-4657-b45a-13234d9c01a5) | ![image](https://github.com/user-attachments/assets/85c4c2d0-b51e-4cd3-ab47-284e0f64c4a0) |
 | Sword Mastery | ![image](https://github.com/user-attachments/assets/eaab5425-1ed0-4316-a712-afd82dea8334) | ![image](https://github.com/user-attachments/assets/d41295a9-63c9-49be-a318-cb7d7b97a69d) |
@@ -65,10 +65,10 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Through The Gaps | ![image](https://github.com/user-attachments/assets/54807ffe-209a-4e97-ba08-4777ad94ccfa) | ![ThroughTheGaps](https://github.com/user-attachments/assets/46a65277-6a85-4c5d-b6fd-28b120cdf05d) |
 | Throwing Mastery | ![image](https://github.com/user-attachments/assets/310e71f0-3592-4924-9402-c0ee28dbf506) | ![image](https://github.com/user-attachments/assets/b1a2be4a-f5ea-44c7-aa50-da77fc770845) |
 | Unstoppable | ![image](https://github.com/user-attachments/assets/a83ee151-7541-45be-8d0f-6470fe80153d) | ![image](https://github.com/user-attachments/assets/d7fe64dc-d741-4d96-9683-db040f930d3e) |
-| Vigorous Assault | TODO | ![image](https://github.com/user-attachments/assets/fdf5ce9a-92c4-4045-afa4-d3e24faf6d84) |
+| Vigorous Assault | ![image](https://github.com/user-attachments/assets/2ba22b9d-9278-4fa4-b255-b9ff64e74f4e) | ![image](https://github.com/user-attachments/assets/fdf5ce9a-92c4-4045-afa4-d3e24faf6d84) |
 | Weapon Master | ![image](https://github.com/user-attachments/assets/1a0f597c-c3fc-43dd-9d68-22c82c97d77c) | ![image](https://github.com/user-attachments/assets/0ce296fb-1b0e-4b2e-857e-1a15eaaecd93) |
 | Wears It Well | ![image](https://github.com/user-attachments/assets/53b64b30-1508-42df-afcc-7b2cdc7f5423) | ![image](https://github.com/user-attachments/assets/d2a0efde-544a-44aa-bfe3-adaec84ee5d8) |
-| Wears Them Down (Enemy Only) | TODO | ![image](https://github.com/user-attachments/assets/f9555dce-2039-4e39-bd94-55d1ae222b31) |
+| Wears Them Down (Enemy Only) | ![image](https://github.com/user-attachments/assets/2086c2ff-8b73-4323-adb4-4388b4012083) | ![image](https://github.com/user-attachments/assets/f9555dce-2039-4e39-bd94-55d1ae222b31) |
 | Whirling Death | ![image](https://github.com/user-attachments/assets/b8b4a1b0-9057-4278-afc6-6e66547b2704) | ![WhirlingDeath](https://github.com/user-attachments/assets/cf9d5d22-bc57-46a7-80dc-041ee4c90c37) |
 
 ![image](https://github.com/user-attachments/assets/ab5e4423-67b3-4f16-9ac6-1efeefe9e0e2)
