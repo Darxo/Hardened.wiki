@@ -28,7 +28,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Entrenched | ![image](https://github.com/user-attachments/assets/13ae64ce-b0f9-4421-886e-88419bee1e17) | ![image](https://github.com/user-attachments/assets/4f942728-0ea7-415b-8138-0e0ab0e1f84e) |
 | Exploit Opening| ![image](https://github.com/user-attachments/assets/dfef2764-429c-430a-8080-5db1666f2ea5) | ![image](https://github.com/user-attachments/assets/ab6ba625-80a7-473c-98bf-a3e55c5198e3) |
 | Fencer | ![image](https://github.com/user-attachments/assets/0535b5e8-00a0-46d0-b3c8-718b1cb93b6c) | ![image](https://github.com/user-attachments/assets/46217d68-d68c-4091-929b-c22bd55215d5) |
-| Flail Spinner | ![image](https://github.com/user-attachments/assets/52e788f0-89ad-4913-adf7-5d3ca9cd1517) | ![FlailSpinner](https://github.com/user-attachments/assets/103a6288-026e-4179-ae6b-50f135ecb452) |
+| Flail Spinner | ![image](https://github.com/user-attachments/assets/52e788f0-89ad-4913-adf7-5d3ca9cd1517) | ![image](https://github.com/user-attachments/assets/6a83b656-40bb-4b57-8bb2-80d55d9781f4) |
 | Flaming Arrows | ![image](https://github.com/user-attachments/assets/1f1beae8-0a80-4cb2-bc0a-11b5fa3c832c) | ![image](https://github.com/user-attachments/assets/f43ef21d-207c-4fc9-91a6-83f25b9886c1) |
 | Formidable Approach | ![image](https://github.com/user-attachments/assets/f048a5c7-833a-411d-9dce-13457636d56d) | ![image](https://github.com/user-attachments/assets/f95f30c5-2d02-45f6-9be9-e28cd3e79d9a) |
 | Fortified Mind | ![image](https://github.com/user-attachments/assets/4b9566dd-05d9-4557-8d33-c2eb9cb03174) | ![image](https://github.com/user-attachments/assets/ab50cba4-94b6-4aaf-9b39-e9122a8059ca) |
