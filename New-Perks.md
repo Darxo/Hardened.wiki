@@ -1,4 +1,4 @@
-This page showcases all new perks introduced in Hardened. Only the visuals of changed perks are shown, so some context or description changes may be missing. The version number in the first column indicates the last update, and you can search for perks by their name.
+This page showcases all new perks introduced in Hardened. The version number in the first column indicates the last update, and you can search for perks by their name.
 
 | Name       | Hardened (0.21.0) |
 |------------|----------------------------------------------------------------------------------------|
