@@ -22,7 +22,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Dismemberment | ![image](https://github.com/user-attachments/assets/3b498216-687c-4734-bd6f-fd94513afef1) | ![image](https://github.com/user-attachments/assets/1e38ce7a-3201-464f-b741-921e03fac3f3) |
 | Deep Impact -> Breakthrough | ![image](https://github.com/user-attachments/assets/34e42dd5-59ba-4f7d-adc6-ad673726196e) | ![image](https://github.com/user-attachments/assets/49338179-162d-49b0-be72-492d71a00d38) |
 | Dodge | ![image](https://github.com/user-attachments/assets/7dea308b-ec7d-4d77-89c5-5f2e60cfa793) | ![image](https://github.com/user-attachments/assets/c2c8a83a-727d-4feb-93c6-d3e29edebc15) |
-| Double Strike | TODO | ![image](https://github.com/user-attachments/assets/0f03715b-1fd4-4b39-ac39-5d91fe466731) |
+| Double Strike | ![image](https://github.com/user-attachments/assets/d25013a3-b438-4f43-8d7b-74662aef970c) | ![image](https://github.com/user-attachments/assets/0f03715b-1fd4-4b39-ac39-5d91fe466731) |
 | Duelist | ![image](https://github.com/user-attachments/assets/4502590f-8e2d-4540-8f73-45cb382ad950) | ![image](https://github.com/user-attachments/assets/d01436f8-97e5-4048-b1ac-82e9978b885e) |
 | Dynamic Duo | ![image](https://github.com/user-attachments/assets/80fbd434-6571-4498-b0a7-eeb04305b9fc) | ![image](https://github.com/user-attachments/assets/90091a7e-444a-406c-b6db-abd6a429f76f) |
 | En Garde | ![image](https://github.com/user-attachments/assets/ae6f57a2-0c4b-441d-bed8-061103b93be0) | ![image](https://github.com/user-attachments/assets/04b2d0ba-088b-41ec-bf22-1698f8e1a8da) |
