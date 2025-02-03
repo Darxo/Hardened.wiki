@@ -25,9 +25,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Double Strike | ![image](https://github.com/user-attachments/assets/d25013a3-b438-4f43-8d7b-74662aef970c) | ![image](https://github.com/user-attachments/assets/0f03715b-1fd4-4b39-ac39-5d91fe466731) |
 | Duelist | ![image](https://github.com/user-attachments/assets/4502590f-8e2d-4540-8f73-45cb382ad950) | ![image](https://github.com/user-attachments/assets/d01436f8-97e5-4048-b1ac-82e9978b885e) |
 | Dynamic Duo | ![image](https://github.com/user-attachments/assets/80fbd434-6571-4498-b0a7-eeb04305b9fc) | ![image](https://github.com/user-attachments/assets/90091a7e-444a-406c-b6db-abd6a429f76f) |
-
 | En Garde | ![image](https://github.com/user-attachments/assets/ae6f57a2-0c4b-441d-bed8-061103b93be0) | ![image](https://github.com/user-attachments/assets/757d43a9-7465-41b3-888d-d051b618cfdf) |
-
 | Entrenched | ![image](https://github.com/user-attachments/assets/13ae64ce-b0f9-4421-886e-88419bee1e17) | ![image](https://github.com/user-attachments/assets/4f942728-0ea7-415b-8138-0e0ab0e1f84e) |
 | Exploit Opening| ![image](https://github.com/user-attachments/assets/dfef2764-429c-430a-8080-5db1666f2ea5) | ![image](https://github.com/user-attachments/assets/ab6ba625-80a7-473c-98bf-a3e55c5198e3) |
 | Fencer | ![image](https://github.com/user-attachments/assets/0535b5e8-00a0-46d0-b3c8-718b1cb93b6c) | ![image](https://github.com/user-attachments/assets/46217d68-d68c-4091-929b-c22bd55215d5) |
