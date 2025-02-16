@@ -1,6 +1,6 @@
 This page showcases all perks reworked in Hardened by displaying them side-by-side with their original versions as images. Only the visuals of changed perks are shown, so some context or description changes may be missing. The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
 
-| Name       | Reforged (0.6.13) | Hardened (0.24.0) |
+| Name       | Reforged (0.6.13) | Hardened (0.27.0) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Angler | ![image](https://github.com/user-attachments/assets/cf7fed3c-08b8-49b5-a358-3821feffd09e) | ![image](https://github.com/user-attachments/assets/f7c574f2-5437-4337-ae0a-65a8681a16d5) |
 | Anticipation | ![image](https://github.com/user-attachments/assets/b19b6bec-924f-486a-902d-22115981719f) | ![image](https://github.com/user-attachments/assets/c9c7d6ff-681c-4409-bcac-40f1b693158b) |
@@ -23,7 +23,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Dismantle | ![image](https://github.com/user-attachments/assets/d4fd1fd2-80af-4f41-b026-6ae7aa8131e3) | ![Dismantle](https://github.com/user-attachments/assets/d333ce06-a68e-4310-b476-f17cc539f4fd) |
 | Dismemberment | ![image](https://github.com/user-attachments/assets/3b498216-687c-4734-bd6f-fd94513afef1) | ![image](https://github.com/user-attachments/assets/1e38ce7a-3201-464f-b741-921e03fac3f3) |
 | Deep Impact -> Breakthrough | ![image](https://github.com/user-attachments/assets/34e42dd5-59ba-4f7d-adc6-ad673726196e) | ![image](https://github.com/user-attachments/assets/49338179-162d-49b0-be72-492d71a00d38) |
-| Dodge | ![image](https://github.com/user-attachments/assets/7dea308b-ec7d-4d77-89c5-5f2e60cfa793) | ![image](https://github.com/user-attachments/assets/c2c8a83a-727d-4feb-93c6-d3e29edebc15) |
+| Dodge | ![image](https://github.com/user-attachments/assets/7dea308b-ec7d-4d77-89c5-5f2e60cfa793) | ![image](https://github.com/user-attachments/assets/4e9b0e46-916a-44d5-a52e-dfc3dc02a31c) |
 | Double Strike | ![image](https://github.com/user-attachments/assets/d25013a3-b438-4f43-8d7b-74662aef970c) | ![image](https://github.com/user-attachments/assets/0f03715b-1fd4-4b39-ac39-5d91fe466731) |
 | Duelist | ![image](https://github.com/user-attachments/assets/4502590f-8e2d-4540-8f73-45cb382ad950) | ![image](https://github.com/user-attachments/assets/d01436f8-97e5-4048-b1ac-82e9978b885e) |
 | Dynamic Duo | ![image](https://github.com/user-attachments/assets/80fbd434-6571-4498-b0a7-eeb04305b9fc) | ![image](https://github.com/user-attachments/assets/90091a7e-444a-406c-b6db-abd6a429f76f) |
@@ -35,7 +35,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Flaming Arrows | ![image](https://github.com/user-attachments/assets/1f1beae8-0a80-4cb2-bc0a-11b5fa3c832c) | ![image](https://github.com/user-attachments/assets/f43ef21d-207c-4fc9-91a6-83f25b9886c1) |
 | Formidable Approach | ![image](https://github.com/user-attachments/assets/f048a5c7-833a-411d-9dce-13457636d56d) | ![image](https://github.com/user-attachments/assets/f95f30c5-2d02-45f6-9be9-e28cd3e79d9a) |
 | Fortified Mind | ![image](https://github.com/user-attachments/assets/4b9566dd-05d9-4557-8d33-c2eb9cb03174) | ![image](https://github.com/user-attachments/assets/ab50cba4-94b6-4aaf-9b39-e9122a8059ca) |
-| Fresh and Furious | ![image](https://github.com/user-attachments/assets/44d7a0af-ef4e-4ba4-bac5-973b7882c6a5) | ![image](https://github.com/user-attachments/assets/5047f948-0073-49fd-b37b-3fbbaf1f302d) |
+| Fresh and Furious | ![image](https://github.com/user-attachments/assets/44d7a0af-ef4e-4ba4-bac5-973b7882c6a5) | ![image](https://github.com/user-attachments/assets/b4987d63-d148-42e3-a818-ea666178c099) |
 | Ghostlike | ![image](https://github.com/user-attachments/assets/ba1a124d-9222-4626-8153-5c4f0ebf32b1) | ![image](https://github.com/user-attachments/assets/23bdcdec-d458-4303-b9a3-397736fd0c6c) |
 | Hammer Mastery | ![image](https://github.com/user-attachments/assets/6690c99f-3fd7-4a12-9a90-2ff40dc54ac4) | ![image](https://github.com/user-attachments/assets/18d72660-d5bb-43a0-84a0-b3a6d7b4a811) |
 | Hybridization | ![image](https://github.com/user-attachments/assets/c4a4742b-85ed-4749-9f22-648521a80e31) | ![image](https://github.com/user-attachments/assets/de9ff87a-8b5c-44a8-afdf-d83b7c902cb5) |
@@ -56,7 +56,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Rebuke | ![image](https://github.com/user-attachments/assets/29dee4c8-5cdf-4360-a2d9-8983221e5b17) | ![image](https://github.com/user-attachments/assets/c2c6c462-fd01-4c58-8b89-dca68958b87a) |
 | Relentless | ![image](https://github.com/user-attachments/assets/04b3c1bf-31c8-4570-8260-6de76495a753) | ![image](https://github.com/user-attachments/assets/0403dd06-5c03-4f63-a7d4-fea53d717a6f) |
 | Shield Expert | ![image](https://github.com/user-attachments/assets/bd1b2074-fab9-4659-8594-6ab6e7407269) | ![image](https://github.com/user-attachments/assets/8488e810-70a6-44d4-acb2-cf9afc2b557b) |
-| Shield Sergeant | ![image](https://github.com/user-attachments/assets/db630900-7491-48b2-b787-ef8f5f135551) | ![image](https://github.com/user-attachments/assets/33883c84-b010-43dc-9fab-26ed609e4112) |
+| Shield Sergeant | ![image](https://github.com/user-attachments/assets/db630900-7491-48b2-b787-ef8f5f135551) | ![image](https://github.com/user-attachments/assets/ed8d1062-acdb-418b-96d6-28dd88d3b2e3) |
 | Skirmisher | ![image](https://github.com/user-attachments/assets/4f0f292e-b041-4a71-b73b-6e59b307aa93) | ![image](https://github.com/user-attachments/assets/83ac25ef-c540-413b-841d-dc87e1b35a7b) |
 | Spear Mastery | ![image](https://github.com/user-attachments/assets/c1f60802-7bfe-4578-a46f-2da9145a893b) | ![SpearMastery](https://github.com/user-attachments/assets/4c1f9196-4624-4322-bbf2-ee58f0f96c03) |
 | Student | ![image](https://github.com/user-attachments/assets/98bfdc4a-cb63-4cad-abea-84f00f0f7f35) | ![image](https://github.com/user-attachments/assets/ddedf3db-2f3a-4dd8-87d8-daeb9b2c91c7) |
