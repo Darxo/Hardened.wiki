@@ -42,6 +42,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Hybridization | ![image](https://github.com/user-attachments/assets/c4a4742b-85ed-4749-9f22-648521a80e31) | ![image](https://github.com/user-attachments/assets/de9ff87a-8b5c-44a8-afdf-d83b7c902cb5) |
 | Inspiring Presence | ![image](https://github.com/user-attachments/assets/5ae78acc-7116-4e8a-8286-0d76ceabe330) | ![image](https://github.com/user-attachments/assets/b5d8d84c-1142-45f8-b41a-a9c3e3afa693) |
 | King of all Weapons -> Spear Flurry | ![image](https://github.com/user-attachments/assets/9dfd691a-fd9c-48b1-a7b6-8c8c1e16d908) | ![image](https://github.com/user-attachments/assets/b861d10e-da62-40f1-8daa-06f69293a20d) |
+| Kingfisher | TODO | ![image](https://github.com/user-attachments/assets/86b47e63-1ed5-4964-8e44-4c26f92c66f0) |
 | Leverage | ![image](https://github.com/user-attachments/assets/916808d2-f9af-48b2-930f-48615113be5c) | ![image](https://github.com/user-attachments/assets/7e168102-9798-4e11-94de-f51efece1d8c) |
 | Lone Wolf | ![image](https://github.com/user-attachments/assets/f5ab9c67-8e94-4e55-8370-51dc61137551) | ![image](https://github.com/user-attachments/assets/81c97fbd-8581-4dde-abd8-e0bbd43e9069) |
 | Marksmanship | ![image](https://github.com/user-attachments/assets/13374e22-4a71-424d-80fb-3826dec1cee5) | ![image](https://github.com/user-attachments/assets/1bdf2671-1b94-4a53-9b4f-7fc2a5218610) |
