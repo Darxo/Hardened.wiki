@@ -76,5 +76,4 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Wears It Well | ![image](https://github.com/user-attachments/assets/53b64b30-1508-42df-afcc-7b2cdc7f5423) | ![image](https://github.com/user-attachments/assets/d2a0efde-544a-44aa-bfe3-adaec84ee5d8) |
 | Wears Them Down (Enemy Only) | ![image](https://github.com/user-attachments/assets/2086c2ff-8b73-4323-adb4-4388b4012083) | ![image](https://github.com/user-attachments/assets/f9555dce-2039-4e39-bd94-55d1ae222b31) |
 | Whirling Death | ![image](https://github.com/user-attachments/assets/b8b4a1b0-9057-4278-afc6-6e66547b2704) | ![WhirlingDeath](https://github.com/user-attachments/assets/cf9d5d22-bc57-46a7-80dc-041ee4c90c37) |
-
-![image](https://github.com/user-attachments/assets/ab5e4423-67b3-4f16-9ac6-1efeefe9e0e2)
+| Whirling Death Skill |  | ![image](https://github.com/user-attachments/assets/17eb27db-fc4d-407f-b93a-7a18536de2b0) |
