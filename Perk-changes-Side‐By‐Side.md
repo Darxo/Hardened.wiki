@@ -39,7 +39,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Flail Mastery | ![image](https://github.com/user-attachments/assets/7f85bd75-c451-43b9-a964-8bb67d628b1e) | ![image](https://github.com/user-attachments/assets/bc81b459-d8d6-4507-a6aa-ef5bafed29b8) |
 | Flail Spinner | ![image](https://github.com/user-attachments/assets/52e788f0-89ad-4913-adf7-5d3ca9cd1517) | ![image](https://github.com/user-attachments/assets/6a83b656-40bb-4b57-8bb2-80d55d9781f4) |
 | Formidable Approach | ![image](https://github.com/user-attachments/assets/f048a5c7-833a-411d-9dce-13457636d56d) | ![image](https://github.com/user-attachments/assets/f95f30c5-2d02-45f6-9be9-e28cd3e79d9a) |
-| Fortified Mind | ![image](https://github.com/user-attachments/assets/4b9566dd-05d9-4557-8d33-c2eb9cb03174) | ![image](https://github.com/user-attachments/assets/ab50cba4-94b6-4aaf-9b39-e9122a8059ca) |
+| Fortified Mind | ![image](https://github.com/user-attachments/assets/4b9566dd-05d9-4557-8d33-c2eb9cb03174) | ![image](https://github.com/user-attachments/assets/49202938-86d8-4577-b64b-da47a64fc5f6) |
 | Fresh and Furious | ![image](https://github.com/user-attachments/assets/44d7a0af-ef4e-4ba4-bac5-973b7882c6a5) | ![image](https://github.com/user-attachments/assets/b4987d63-d148-42e3-a818-ea666178c099) |
 | From all Sides (enemy-only) | ![image](https://github.com/user-attachments/assets/45cf0ecb-0a57-43a9-a4e5-0c3e1874992d) | ![image](https://github.com/user-attachments/assets/300f1fa7-4748-4fd5-90e4-afafe472d2a9) |
 | Fruits of Labor | ![image](https://github.com/user-attachments/assets/2e492457-359e-44b7-945c-1746ba685e21) | ![image](https://github.com/user-attachments/assets/1e9e0680-1f8c-4844-9ff7-b7f49d79eaf4) |
