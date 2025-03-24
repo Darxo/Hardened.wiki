@@ -1,4 +1,6 @@
-This page showcases all perks reworked in Hardened by displaying them side-by-side with their original versions as images. Only the visuals of changed perks are shown, so some context or description changes may be missing. The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
+This page showcases all perks reworked in Hardened by displaying them side-by-side with their original versions as images. 
+- Only the visuals of changed perks are shown, so some context or description changes may be missing. 
+- The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
 
 | Name       | Reforged (0.6.16) | Hardened (0.33.0) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
