@@ -10,7 +10,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Battle Fervor | ![image](https://github.com/user-attachments/assets/8b0b0102-fb64-49af-8164-1ef647ae496e) | ![image](https://github.com/user-attachments/assets/dc7062dc-b5d4-4599-aab9-afa00c404053) |
 | Backstabber | ![image](https://github.com/user-attachments/assets/a928fc0a-6859-4a53-b303-2f721594b442) | ![image](https://github.com/user-attachments/assets/5b6f9003-dae2-4408-ac9f-a25d63506878) |
 | Bags and Belts | ![image](https://github.com/user-attachments/assets/ee732b22-4604-4608-8e29-f5f6e3d844b7) | ![image](https://github.com/user-attachments/assets/d67ae453-2aab-45fa-ac9c-b9a19eb02573) |
-| Battle Forged | ![image](https://github.com/user-attachments/assets/39bbc464-7895-4cf1-b6aa-ce0c428a862e) | ![image](https://github.com/user-attachments/assets/35206e40-9d6b-4c16-a0e5-f8ff06805aa2) |
+| Battle Forged | ![image](https://github.com/user-attachments/assets/39bbc464-7895-4cf1-b6aa-ce0c428a862e) | ![image](https://github.com/user-attachments/assets/89677a0c-532b-48ce-b77e-d821558eabf2) |
 | Bear Down | ![image](https://github.com/user-attachments/assets/0f4cc29a-1ef5-4e80-85ec-ac86298a26fa) | ![image](https://github.com/user-attachments/assets/d3f3558d-958d-48d7-8d20-19350a5fdb5a) |
 | Bestial Vigor -> Backup Plan | ![image](https://github.com/user-attachments/assets/9deb4fea-b350-4804-b5ae-3e4b704ef8db) | ![image](https://github.com/user-attachments/assets/39e96466-018d-4e9f-a5f0-c27860f1f5c8) |
 | Between The Ribs | ![image](https://github.com/user-attachments/assets/2f0b2f1d-669d-4797-b763-6456011eed14) | ![image](https://github.com/user-attachments/assets/a747f930-5584-461b-8ca4-045860ca215a) |
