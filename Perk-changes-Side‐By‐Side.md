@@ -59,7 +59,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Opportunist | ![image](https://github.com/user-attachments/assets/d5ccc0cb-ba72-4b1a-828f-aa5edaadc3b7) | ![image](https://github.com/user-attachments/assets/25475fbe-d556-4d8a-99fb-06006aa09982) |
 | Phalanx | ![image](https://github.com/user-attachments/assets/a7bcdcae-88ce-4271-a974-ba4ec74e8dfa) | ![image](https://github.com/user-attachments/assets/3c22b0dd-37f9-4f82-b39c-e067f0957400) |
 | Poise -> Flexible | ![image](https://github.com/user-attachments/assets/c1787784-12a3-417b-9a62-be353d285130) | ![image](https://github.com/user-attachments/assets/6675c200-b495-470d-863c-0d5cccd291b8) |
-| Polearm Mastery | ![image](https://github.com/user-attachments/assets/5d7eb9db-e831-460d-a069-5c41c3408c57) | ![image](https://github.com/user-attachments/assets/d6bc685b-6549-4457-970c-88bf9d37bace) |
+| Polearm Mastery | ![image](https://github.com/user-attachments/assets/5d7eb9db-e831-460d-a069-5c41c3408c57) | ![image](https://github.com/user-attachments/assets/27b6f66f-373d-4dac-9bb8-bb2b342488ce) |
 | Professional | ![image](https://github.com/user-attachments/assets/0802c738-01cc-4273-877c-2bc1af55b0aa) | ![image](https://github.com/user-attachments/assets/059c0a7e-27ea-4625-94a4-8ba122fb253f) |
 | Quick Hands | ![image](https://github.com/user-attachments/assets/33f72ac8-28d0-4868-8cc7-5691ba32838f) | ![image](https://github.com/user-attachments/assets/982b28dc-7550-485a-bb03-031c7058be61) |
 | Rattle -> Full Force | ![image](https://github.com/user-attachments/assets/6380de2b-8a10-499b-b585-62e32712f0e0) | ![image](https://github.com/user-attachments/assets/0e5d3ecd-ddf3-4e0c-ae82-69055b24c131) |
