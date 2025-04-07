@@ -54,7 +54,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Leverage | ![image](https://github.com/user-attachments/assets/916808d2-f9af-48b2-930f-48615113be5c) | ![image](https://github.com/user-attachments/assets/7e168102-9798-4e11-94de-f51efece1d8c) |
 | Lone Wolf | ![image](https://github.com/user-attachments/assets/f5ab9c67-8e94-4e55-8370-51dc61137551) | ![image](https://github.com/user-attachments/assets/81c97fbd-8581-4dde-abd8-e0bbd43e9069) |
 | Marksmanship | ![image](https://github.com/user-attachments/assets/13374e22-4a71-424d-80fb-3826dec1cee5) | ![image](https://github.com/user-attachments/assets/1bdf2671-1b94-4a53-9b4f-7fc2a5218610) |
-| Nimble | ![image](https://github.com/user-attachments/assets/75b2cf2d-7a10-41b2-823f-f1d91d5777de) | ![Nimble](https://github.com/user-attachments/assets/4ee934d8-ebf7-4c98-8158-10203c784da4) |
+| Nimble | ![image](https://github.com/user-attachments/assets/75b2cf2d-7a10-41b2-823f-f1d91d5777de) | ![image](https://github.com/user-attachments/assets/dc37de2f-ad44-438b-bfa6-0d939bb276ae) |
 | Offhand Training | ![image](https://github.com/user-attachments/assets/f4203920-905c-4d8f-9fca-ce0b785b3201) | ![image](https://github.com/user-attachments/assets/a0467bd0-71cc-4e56-b019-af96e665f35f) |
 | Opportunist | ![image](https://github.com/user-attachments/assets/d5ccc0cb-ba72-4b1a-828f-aa5edaadc3b7) | ![image](https://github.com/user-attachments/assets/25475fbe-d556-4d8a-99fb-06006aa09982) |
 | Phalanx | ![image](https://github.com/user-attachments/assets/a7bcdcae-88ce-4271-a974-ba4ec74e8dfa) | ![image](https://github.com/user-attachments/assets/3c22b0dd-37f9-4f82-b39c-e067f0957400) |
