@@ -13,7 +13,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Battle Forged | ![image](https://github.com/user-attachments/assets/39bbc464-7895-4cf1-b6aa-ce0c428a862e) | ![image](https://github.com/user-attachments/assets/35206e40-9d6b-4c16-a0e5-f8ff06805aa2) |
 | Bear Down | ![image](https://github.com/user-attachments/assets/0f4cc29a-1ef5-4e80-85ec-ac86298a26fa) | ![image](https://github.com/user-attachments/assets/d3f3558d-958d-48d7-8d20-19350a5fdb5a) |
 | Bestial Vigor -> Backup Plan | ![image](https://github.com/user-attachments/assets/9deb4fea-b350-4804-b5ae-3e4b704ef8db) | ![image](https://github.com/user-attachments/assets/39e96466-018d-4e9f-a5f0-c27860f1f5c8) |
-| Between The Ribs | ![image](https://github.com/user-attachments/assets/2f0b2f1d-669d-4797-b763-6456011eed14) | ![BetweenTheRibs](https://github.com/user-attachments/assets/53c02258-211c-4b0f-acea-ed1e8f4825f1) |
+| Between The Ribs | ![image](https://github.com/user-attachments/assets/2f0b2f1d-669d-4797-b763-6456011eed14) | ![image](https://github.com/user-attachments/assets/a747f930-5584-461b-8ca4-045860ca215a) |
 | Bloodlust | ![image](https://github.com/user-attachments/assets/d2aaf096-e865-4022-8fb0-a7066ca07f31) | ![image](https://github.com/user-attachments/assets/33867541-b33b-4672-9fc2-fe5517a517b0) |
 | Bolster | ![image](https://github.com/user-attachments/assets/351c71dc-978e-43bd-a209-fa9130aee3b1) | ![image](https://github.com/user-attachments/assets/ab0fc61e-a47c-4ba2-94c1-108676af4717) |
 | Bone Breaker | ![image](https://github.com/user-attachments/assets/977b2eca-e462-4b19-97fd-fce14655bfc0) | ![image](https://github.com/user-attachments/assets/bccb6c28-8478-469c-bd9d-1656c2ef90fb) |
