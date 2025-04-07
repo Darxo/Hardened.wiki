@@ -24,7 +24,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Colossus | ![image](https://github.com/user-attachments/assets/a11a90ce-e8c1-4963-80c0-3152e8acc515) | ![image](https://github.com/user-attachments/assets/7f97c8bd-8128-48ff-814d-1beb791f50fc) |
 | Combo | ![image](https://github.com/user-attachments/assets/8d46d424-75af-4d10-b7fe-6c3b4205d23e) | ![image](https://github.com/user-attachments/assets/70398830-83f2-4671-b7ff-d6270c2f8a6b) |
 | Concussive Strikes -> Shockwave | ![image](https://github.com/user-attachments/assets/21b15b45-e9fc-458d-b1e7-19a29f9ca4c4) | ![image](https://github.com/user-attachments/assets/97392831-9a56-4bf7-af5a-0db78bc1bdc5) |
-| Crossbow and Firearm Mastery | ![image](https://github.com/user-attachments/assets/9ce1cc76-9e11-4625-9013-a389d273014f) | ![image](https://github.com/user-attachments/assets/0576931d-8c6b-43b1-a439-46599bd13bbb) |
+| Crossbow and Firearm Mastery | ![image](https://github.com/user-attachments/assets/9ce1cc76-9e11-4625-9013-a389d273014f) | ![image](https://github.com/user-attachments/assets/6c470adc-9bb7-4bc3-8d28-4e05db012a04) |
 | Dagger Mastery | ![image](https://github.com/user-attachments/assets/5c671cf1-bb82-400c-ae66-dc44c93530e7) | ![image](https://github.com/user-attachments/assets/0159684e-baa6-4197-b30a-30e4cf9274a5) |
 | Death Dealer | ![image](https://github.com/user-attachments/assets/537cb4f4-6f1d-4099-80ce-99dda7c9bdc2) | ![image](https://github.com/user-attachments/assets/bd8eb360-a5c0-4d47-9204-2be064f19f43) |
 | Dismantle | ![image](https://github.com/user-attachments/assets/d4fd1fd2-80af-4f41-b026-6ae7aa8131e3) | ![image](https://github.com/user-attachments/assets/654cbab7-50b5-4319-aedd-064c471b801e) |
@@ -44,7 +44,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Fortified Mind | ![image](https://github.com/user-attachments/assets/4b9566dd-05d9-4557-8d33-c2eb9cb03174) | ![image](https://github.com/user-attachments/assets/49202938-86d8-4577-b64b-da47a64fc5f6) |
 | Fresh and Furious | ![image](https://github.com/user-attachments/assets/44d7a0af-ef4e-4ba4-bac5-973b7882c6a5) | ![image](https://github.com/user-attachments/assets/b4987d63-d148-42e3-a818-ea666178c099) |
 | From all Sides (enemy-only) | ![image](https://github.com/user-attachments/assets/45cf0ecb-0a57-43a9-a4e5-0c3e1874992d) | ![image](https://github.com/user-attachments/assets/300f1fa7-4748-4fd5-90e4-afafe472d2a9) |
-| Fruits of Labor | ![image](https://github.com/user-attachments/assets/2e492457-359e-44b7-945c-1746ba685e21) | ![image](https://github.com/user-attachments/assets/1e9e0680-1f8c-4844-9ff7-b7f49d79eaf4) |
+| Fruits of Labor | TODO | ![image](https://github.com/user-attachments/assets/ca95632e-94c4-4dbf-ab9c-acc434b98a45) |
 | Ghostlike | ![image](https://github.com/user-attachments/assets/ba1a124d-9222-4626-8153-5c4f0ebf32b1) | ![image](https://github.com/user-attachments/assets/23bdcdec-d458-4303-b9a3-397736fd0c6c) |
 | Hammer Mastery | ![image](https://github.com/user-attachments/assets/6690c99f-3fd7-4a12-9a90-2ff40dc54ac4) | ![image](https://github.com/user-attachments/assets/18d72660-d5bb-43a0-84a0-b3a6d7b4a811) |
 | Hybridization -> Toolbox | ![image](https://github.com/user-attachments/assets/c4a4742b-85ed-4749-9f22-648521a80e31) | ![image](https://github.com/user-attachments/assets/da77548a-bd86-4511-a6cb-cf53f7498df6) |
@@ -76,10 +76,11 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Sword Mastery | ![image](https://github.com/user-attachments/assets/40903855-34c6-4967-9507-6ee4ad93789f) | ![image](https://github.com/user-attachments/assets/2656a84b-4940-4500-a046-7612cbc97c87) |
 | Tempo | ![image](https://github.com/user-attachments/assets/6f8ae07e-80f1-4986-96eb-f17b2f253c88) | ![image](https://github.com/user-attachments/assets/12f3e00f-9595-472e-843f-c7f9894d6e46) |
 | Target Practice | ![image](https://github.com/user-attachments/assets/3c62193e-56e4-42c4-8bed-ceeb28020cce) | ![image](https://github.com/user-attachments/assets/6d72671e-b8a1-42ee-a0b4-866e120bec2a) |
-| Through The Gaps | ![image](https://github.com/user-attachments/assets/3a790284-1055-43dd-b4fc-dd9f65a1cf9f) | ![image](https://github.com/user-attachments/assets/04056589-65b9-478d-8660-d35a0bdf2f7d) |
+| Through The Gaps | ![image](https://github.com/user-attachments/assets/3a790284-1055-43dd-b4fc-dd9f65a1cf9f) | ![image](https://github.com/user-attachments/assets/5fd3245b-7a5d-4903-9f79-f4e48594f6e6) |
 | Throwing Mastery | ![image](https://github.com/user-attachments/assets/310e71f0-3592-4924-9402-c0ee28dbf506) | ![image](https://github.com/user-attachments/assets/b1a2be4a-f5ea-44c7-aa50-da77fc770845) |
 | Underdog | ![image](https://github.com/user-attachments/assets/335655cf-cfa3-43ac-8b6b-57cc74268d95) | ![image](https://github.com/user-attachments/assets/0a7b8e7d-78c2-4144-9bc1-8b8c96336fe1) |
 | Unstoppable | ![image](https://github.com/user-attachments/assets/a83ee151-7541-45be-8d0f-6470fe80153d) | ![image](https://github.com/user-attachments/assets/d7fe64dc-d741-4d96-9683-db040f930d3e) |
+| Vanquisher | TODO | ![image](https://github.com/user-attachments/assets/cc98e50b-5465-4082-ac04-fdec281a312f) |
 | Vigorous Assault | ![image](https://github.com/user-attachments/assets/2ba22b9d-9278-4fa4-b255-b9ff64e74f4e) | ![image](https://github.com/user-attachments/assets/fdf5ce9a-92c4-4045-afa4-d3e24faf6d84) |
 | Weapon Master | ![image](https://github.com/user-attachments/assets/242eaa8b-fc3a-4070-b5d0-e2337815d831) | ![image](https://github.com/user-attachments/assets/0ce296fb-1b0e-4b2e-857e-1a15eaaecd93) |
 | Wears It Well | ![image](https://github.com/user-attachments/assets/53b64b30-1508-42df-afcc-7b2cdc7f5423) | ![image](https://github.com/user-attachments/assets/d2a0efde-544a-44aa-bfe3-adaec84ee5d8) |
