@@ -1,6 +1,6 @@
 This page showcases all new perks introduced in Hardened. The version number in the first column indicates the last update, and you can search for perks by their name.
 
-| Name       |Icon| Hardened (0.21.0) |
+| Name       |Icon| Hardened (0.36.0) |
 |------------|----|----------------------------------------------------------------------------------------|
 | **Anchor** (Unstoppable - Tier 3) | ![perk_hd_anchor](https://github.com/user-attachments/assets/ea5a4336-d1af-4c1c-b733-e833057b48d3) | ![image](https://github.com/user-attachments/assets/df0e0d18-3d5d-46e9-8897-758050d07f25) |
 | **Elusive** (Swift - Tier 2) | ![perk_rf_trip_artist](https://github.com/user-attachments/assets/fd7ed574-285f-4046-9546-7c419f5c09b6) | ![image](https://github.com/user-attachments/assets/d3dc9cec-db05-4b38-934f-c58515645114) |
