@@ -6,7 +6,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Angler | ![image](https://github.com/user-attachments/assets/cf7fed3c-08b8-49b5-a358-3821feffd09e) | ![image](https://github.com/user-attachments/assets/f7c574f2-5437-4337-ae0a-65a8681a16d5) |
 | Anticipation | ![image](https://github.com/user-attachments/assets/b19b6bec-924f-486a-902d-22115981719f) | ![image](https://github.com/user-attachments/assets/c9c7d6ff-681c-4409-bcac-40f1b693158b) |
-| Axe Mastery | ![image](https://github.com/user-attachments/assets/b282a73d-1dce-4919-bcfc-88e81a95e0a2) | ![AxeMastery](https://github.com/user-attachments/assets/10b52a67-8333-4e6e-8df1-13990dbe10fd) |
+| Axe Mastery | ![image](https://github.com/user-attachments/assets/b282a73d-1dce-4919-bcfc-88e81a95e0a2) | ![image](https://github.com/user-attachments/assets/3c28944c-b719-447f-bf7d-e9b9ee1c0365) |
 | Battle Fervor | ![image](https://github.com/user-attachments/assets/8b0b0102-fb64-49af-8164-1ef647ae496e) | ![image](https://github.com/user-attachments/assets/dc7062dc-b5d4-4599-aab9-afa00c404053) |
 | Backstabber | ![image](https://github.com/user-attachments/assets/a928fc0a-6859-4a53-b303-2f721594b442) | ![image](https://github.com/user-attachments/assets/5b6f9003-dae2-4408-ac9f-a25d63506878) |
 | Bags and Belts | ![image](https://github.com/user-attachments/assets/ee732b22-4604-4608-8e29-f5f6e3d844b7) | ![image](https://github.com/user-attachments/assets/d67ae453-2aab-45fa-ac9c-b9a19eb02573) |
