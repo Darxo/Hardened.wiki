@@ -52,7 +52,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | King of all Weapons -> Spear Flurry | ![image](https://github.com/user-attachments/assets/0439a3e3-25ee-45a2-aa78-2f75d7711b3c) | ![image](https://github.com/user-attachments/assets/b861d10e-da62-40f1-8daa-06f69293a20d) |
 | Kingfisher | ![image](https://github.com/user-attachments/assets/fc2e1a3f-0d10-4e37-b013-93550464345d) | ![image](https://github.com/user-attachments/assets/86b47e63-1ed5-4964-8e44-4c26f92c66f0) |
 | Leverage | ![image](https://github.com/user-attachments/assets/916808d2-f9af-48b2-930f-48615113be5c) | ![image](https://github.com/user-attachments/assets/7e168102-9798-4e11-94de-f51efece1d8c) |
-| Line Breaker | TODO | ![image](https://github.com/user-attachments/assets/27a64e02-1158-4163-a2d0-823ca38b60e6) |
+| Line Breaker | ![image](https://github.com/user-attachments/assets/e191425b-333f-4206-959c-46b5524d1768) | ![image](https://github.com/user-attachments/assets/27a64e02-1158-4163-a2d0-823ca38b60e6) |
 | Lone Wolf | ![image](https://github.com/user-attachments/assets/f5ab9c67-8e94-4e55-8370-51dc61137551) | ![image](https://github.com/user-attachments/assets/81c97fbd-8581-4dde-abd8-e0bbd43e9069) |
 | Marksmanship | ![image](https://github.com/user-attachments/assets/13374e22-4a71-424d-80fb-3826dec1cee5) | ![image](https://github.com/user-attachments/assets/1bdf2671-1b94-4a53-9b4f-7fc2a5218610) |
 | Nimble | ![image](https://github.com/user-attachments/assets/75b2cf2d-7a10-41b2-823f-f1d91d5777de) | ![image](https://github.com/user-attachments/assets/dc37de2f-ad44-438b-bfa6-0d939bb276ae) |
@@ -66,8 +66,8 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Rattle -> Full Force | ![image](https://github.com/user-attachments/assets/6380de2b-8a10-499b-b585-62e32712f0e0) | ![image](https://github.com/user-attachments/assets/0e5d3ecd-ddf3-4e0c-ae82-69055b24c131) |
 | Rebuke | ![image](https://github.com/user-attachments/assets/29dee4c8-5cdf-4360-a2d9-8983221e5b17) | ![image](https://github.com/user-attachments/assets/c2c6c462-fd01-4c58-8b89-dca68958b87a) |
 | Relentless | ![image](https://github.com/user-attachments/assets/04b3c1bf-31c8-4570-8260-6de76495a753) | ![image](https://github.com/user-attachments/assets/0403dd06-5c03-4f63-a7d4-fea53d717a6f) |
-| Rush of Battle | TODO | ![image](https://github.com/user-attachments/assets/5470e879-4cc4-4024-adde-c7ce6494b752) |
-| Sanguinary | TODO | ![image](https://github.com/user-attachments/assets/30811c01-16fa-4b8c-aaf7-81839493d4b7) |
+| Rush of Battle | ![image](https://github.com/user-attachments/assets/e900b835-4236-4e30-82c1-631d866db4f0) | ![image](https://github.com/user-attachments/assets/5470e879-4cc4-4024-adde-c7ce6494b752) |
+| Sanguinary | ![image](https://github.com/user-attachments/assets/fd1d135f-7f64-49e6-971a-4eadfcc64ca2) | ![image](https://github.com/user-attachments/assets/30811c01-16fa-4b8c-aaf7-81839493d4b7) |
 | Shield Expert | ![image](https://github.com/user-attachments/assets/bd1b2074-fab9-4659-8594-6ab6e7407269) | ![image](https://github.com/user-attachments/assets/8488e810-70a6-44d4-acb2-cf9afc2b557b) |
 | Shield Sergeant | ![image](https://github.com/user-attachments/assets/db630900-7491-48b2-b787-ef8f5f135551) | ![image](https://github.com/user-attachments/assets/ed8d1062-acdb-418b-96d6-28dd88d3b2e3) |
 | Skirmisher | ![image](https://github.com/user-attachments/assets/4f0f292e-b041-4a71-b73b-6e59b307aa93) | ![image](https://github.com/user-attachments/assets/83ac25ef-c540-413b-841d-dc87e1b35a7b) |
