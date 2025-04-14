@@ -2,7 +2,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 - Only the visuals of changed perks are shown, so some context or description changes may be missing. 
 - The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
 
-| Name       | Reforged (0.7.1) | Hardened (0.36.0) |
+| Name       | Reforged (0.7.1) | Hardened (0.37.0) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Angler | ![image](https://github.com/user-attachments/assets/cf7fed3c-08b8-49b5-a358-3821feffd09e) | ![image](https://github.com/user-attachments/assets/f7c574f2-5437-4337-ae0a-65a8681a16d5) |
 | Anticipation | ![image](https://github.com/user-attachments/assets/b19b6bec-924f-486a-902d-22115981719f) | ![image](https://github.com/user-attachments/assets/c9c7d6ff-681c-4409-bcac-40f1b693158b) |
@@ -52,7 +52,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | King of all Weapons -> Spear Flurry | ![image](https://github.com/user-attachments/assets/0439a3e3-25ee-45a2-aa78-2f75d7711b3c) | ![image](https://github.com/user-attachments/assets/b861d10e-da62-40f1-8daa-06f69293a20d) |
 | Kingfisher | ![image](https://github.com/user-attachments/assets/fc2e1a3f-0d10-4e37-b013-93550464345d) | ![image](https://github.com/user-attachments/assets/86b47e63-1ed5-4964-8e44-4c26f92c66f0) |
 | Leverage | ![image](https://github.com/user-attachments/assets/916808d2-f9af-48b2-930f-48615113be5c) | ![image](https://github.com/user-attachments/assets/7e168102-9798-4e11-94de-f51efece1d8c) |
-| Leverage | TODO | ![image](https://github.com/user-attachments/assets/27a64e02-1158-4163-a2d0-823ca38b60e6) |
+| Line Breaker | TODO | ![image](https://github.com/user-attachments/assets/27a64e02-1158-4163-a2d0-823ca38b60e6) |
 | Lone Wolf | ![image](https://github.com/user-attachments/assets/f5ab9c67-8e94-4e55-8370-51dc61137551) | ![image](https://github.com/user-attachments/assets/81c97fbd-8581-4dde-abd8-e0bbd43e9069) |
 | Marksmanship | ![image](https://github.com/user-attachments/assets/13374e22-4a71-424d-80fb-3826dec1cee5) | ![image](https://github.com/user-attachments/assets/1bdf2671-1b94-4a53-9b4f-7fc2a5218610) |
 | Nimble | ![image](https://github.com/user-attachments/assets/75b2cf2d-7a10-41b2-823f-f1d91d5777de) | ![image](https://github.com/user-attachments/assets/dc37de2f-ad44-438b-bfa6-0d939bb276ae) |
