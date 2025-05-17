@@ -57,7 +57,7 @@ Noble Mail | 160 | 15 | 2500 |   |   |  
 Light Scale Armor | 170 | 21 | 1300 | 170 | 19 | 1300
 Heavy Iron Armor | 170 | 24 | 700 | 170 | 24 | 1000
 Decayed Reinforced Mail Hauberk | 170 | 26 | 1000 |   |   |  
-Ancient Plated Mail Hauberk | 180 | 22 |   |   |   |  
+Ancient Plated Mail Hauberk | 180 | 22 | 2000 |   |   |  
 Footman's Armor | 190 | 24 | 1600 |   |   |  
 Ancient Scale Coat | 190 | 25 | 2400 |   |   |  
 Adorned Warrior's Armor | 200 | 22 | 1600 |   |   |  
