@@ -1,6 +1,6 @@
 This page provides a comparison of the **Condition**, **Weight** and **Value** of all Vanilla Body Armors against the adjustments made in Hardened.
-If a stat remains unchanged, the corresponding field in the Hardened column will still show its value for completeness.  
-However, if all three stats remains unchanged, then all three fields in the Hardened columns will stay empty.  
+- If a stat remains unchanged, the corresponding field in the Hardened column will still show its value for completeness.  
+- If all three stats remains unchanged, then all three fields in the Hardened columns will stay empty.  
 
 **Vanilla Version:** 1.5.1.7
 
