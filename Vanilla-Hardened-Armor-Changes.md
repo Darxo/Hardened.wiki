@@ -54,6 +54,7 @@ Basic Mail Shirt | 115 | 12 | 450 | 130 | 15 | 600
 Assassins Robe | 120 | 9 | 1400 | 80 | 4 | 1400
 Ancient Double Layer Mail | 120 | 16 | 450 |   |   |  
 Ancient Scale Harness | 125 | 20 | 750 |   |   |  
+Robes of Divination | 125 | 9 | 1200 | 135 | 9 | 1200
 Mail Shirt | 130 | 14 | 650 | 150 | 18 | 800
 Mail with Lamellar Plating | 135 | 15 | 750 | 160 | 18 | 850
 Ancient Beastplate | 135 | 22 | 900 |   |   |  
