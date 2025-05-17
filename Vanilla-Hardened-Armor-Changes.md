@@ -61,7 +61,7 @@ Leather Scale Armor | 140 | 16 | 800 | 140 | 15 | 800
 Rugged Scale Armor | 140 | 18 | 550 |   |   |  
 Adorned Mail Shirt | 150 | 16 | 1050 |   |   |  
 Mail Hauberk | 150 | 18 | 1000 | 170 | 21 | 1000
-Noble Mail | 160 | 15 | 2500 |   |   |  
+Noble Mail | 160 | 15 | 2500 | 135 | 12 | 2000
 Light Scale Armor | 170 | 21 | 1300 | 170 | 19 | 1300
 Heavy Iron Armor | 170 | 24 | 700 | 170 | 24 | 1000
 Decayed Reinforced Mail Hauberk | 170 | 26 | 1000 |   |   |  
