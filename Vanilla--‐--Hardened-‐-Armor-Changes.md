@@ -1,3 +1,9 @@
+This page provides a comparison of the **Condition**, **Weight** and **Value** of all Vanilla Body Armors against the adjustments made in Hardened.
+If a stat remains unchanged, the corresponding field in the Hardened column will still show its value for completeness.  
+However, if all three stats remains unchanged, then all three fields in the Hardened columns will stay empty.  
+**Vanilla Version:** 1.5.1.7
+**Hardened Version:** 0.43.0
+
 | Name              | Vanilla Condition | Vanilla Weight | Vanilla Value | Hardened Condition | Hardened Weight | Hardened Value |
 |-------------------|-------------------:|----------------:|----------------:|---------------------:|------------------:|-----------------:|
 Tattered Sackcloth | 5 | 0 | 0 | 10 | 4 | 0
