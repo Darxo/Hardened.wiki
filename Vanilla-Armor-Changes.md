@@ -12,4 +12,4 @@
 | Butcher's Apron | 25 | 0 | 55 | 50 | 8 | 70 |
 | Undertaker's Apron | 30 | 0 | 65 | 40 | 5 | 80 |
 | Leather Tunic | 30 | 0 | 65 | 30 | 5 | 50 |
-| Thick Furs | 30 | -1 | 40 | 40 | 7 | 40 |
+| Thick Furs | 30 | 1 | 40 | 40 (+10) | 7 (+6) | 40 (+0) |
