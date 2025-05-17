@@ -4,7 +4,7 @@ This page provides a comparison of the **Condition**, **Weight** and **Value** o
 
 **Vanilla Version:** 1.5.1.7
 
-**Hardened Version:** 0.43.0
+**Hardened Version:** 0.44.0
 
 | Name              | Vanilla Condition | Vanilla Weight | Vanilla Value | Hardened Condition | Hardened Weight | Hardened Value |
 |-------------------|-------------------:|----------------:|----------------:|---------------------:|------------------:|-----------------:|
