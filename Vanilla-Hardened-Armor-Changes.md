@@ -26,9 +26,9 @@ Dark Thick Tunic | 35 | 2 | 75 | 40 | 5 | 80
 Thick Tunic | 35 | 3 | 75 | 40 | 6 | 70
 Gladiator Harness | 40 | 4 | 150 |   |   |  
 Animal Hide Armor | 45 | 3 | 80 | 50 | 8 | 80
-Padded Surcoat | 50 | 4 | 90 | 50 | 7 | 90
+Padded Surcoat | 50 | 4 | 90 | 60 | 8 | 100
 Thick Nomad Robe | 50 | 5 | 100 | 50 | 6 | 100
-Rugged Surcoat | 60 | 6 | 100 | 60 | 8 | 100
+Rugged Surcoat | 60 | 6 | 100 | 50 | 7 | 90
 Dark Rugged Surcoat | 60 | 4 | 100 | 60 | 7 | 120
 Padded Vest | 60 | 5 | 140 | 60 | 7 | 120
 Wanderer's Coat | 65 | 5 | 180 | 60 | 7 | 120
