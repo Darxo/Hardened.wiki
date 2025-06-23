@@ -18,14 +18,14 @@ Hunter's Hat | 30 | 0 | 0 | 70 | 30 | 2 | 0 | 70
 Engineer's Hat | 30 | 0 | 0 | 50 | 60 | 4 | 0 | 500
 Gunner's Hat | 30 | 0 | 0 | 50 | 70 | 4 | -1 | 500
 Wizard's Hat | 30 | 0 | 0 | 30 | 50 | 2 | -1 | 300
-Feathered Hat | 30 | 0 | 0 | 80 | 260 | 18 | 0 | 2500
+Feathered Hat | 30 | 0 | 0 | 80 | 40 | 5 | 0 | 50
 Southern Head Wrap | 30 | 0 | 0 | 50 | 30 | 3 | -1 | 30
 Nomad Head Wrap | 30 | 0 | 0 | 40 | 30 | 3 | -1 | 30
 Leather Head Wrap | 40 | 2 | 0 | 60 | 50 | 5 | -1 | 80
 Witchhunter's Hat | 40 | 0 | 0 | 100 | 50 | 3 | -1 | 120
 Open Leather Cap | 40 | 2 | 0 | 60 | 50 | 5 | -1 | 80
 Aketon Cap | 40 | 1 | 0 | 70 | 40 | 4 | 0 | 80
-Dark Cowl | 40 | 0 | 0 | 100 | 260 | 18 | -2 | 2500
+Dark Cowl | 40 | 0 | 0 | 100 | 30 | 3 | -1 | 30
 Assassin's Head Wrap | 40 | 0 | 0 | 60 | 60 | 1 | -2 | 900
 Undertaker's Hat | 40 | 0 | 0 | 120 | 50 | 3 | -1 | 120
 Full Leather Cap | 45 | 3 | 0 | 80 | 60 | 6 | 0 | 100
@@ -54,7 +54,7 @@ Masked Kettle Helmet | 120 | 6 | -2 | 550 | 140 | 8 | -3 | 500
 Flat Top Helmet | 125 | 7 | -1 | 500 | 160 | 10 | -2 | 800
 Nomad Reinforced Helmet | 125 | 8 | -1 | 450 | 125 | 8 | -1 | 450
 Spiked Skull Cap with Mail | 125 | 7 | -1 | 500 | 130 | 8 | -1 | 500
-Nordic Helmet | 125 | 7 | -1 | 500 | 260 | 18 | -1 | 2500
+Nordic Helmet | 125 | 7 | -1 | 500 | 170 | 8 | -3 | 1500
 Padded Nasal Helmet | 130 | 7 | -1 | 550 | 120 | 7 | -2 | 500
 Ancient Legionary Helmet | 130 | 10 | -2 | 600 | 130 | 10 | -2 | 400
 Beastmaster's Headpiece | 130 | 8 | -1 | 350 | 130 | 8 | -1 | 500
@@ -79,9 +79,9 @@ Gladiator Helmet | 225 | 13 | -3 | 2200 | 230 | 13 | -4 | 2500
 Flat Top with Mail | 230 | 15 | -2 | 1800 | 240 | 16 | -2 | 1800
 Decayed Closed Flat Top with Mail | 230 | 19 | -3 | 1250 | 220 | 18 | -3 | 1200
 Covered Decayed Closed Flat Top with Mail | 230 | 19 | -3 | 1250 | 220 | 18 | -3 | 1200
-Nasal Helmet with Closed Mail | 240 | 16 | -2 | 2000 | 260 | 18 | -2 | 2200
+Nasal Helmet with Closed Mail | 240 | 16 | -2 | 2000 | 250 | 18 | -2 | 2200
 Decayed Full Helm | 240 | 20 | -3 | 1500 | 240 | 20 | -3 | 1500
-Kettle Hat with Closed Mail | 250 | 17 | -2 | 2200 | 260 | 18 | -2 | 2200
+Kettle Hat with Closed Mail | 250 | 17 | -2 | 2200 | 250 | 18 | -2 | 2200
 Heavy Horned Plate Helmet | 250 | 23 | -3 | 1300 | 250 | 23 | -3 | 1500
 Adorned Closed Flat Top | 250 | 15 | -3 | 2000 | 40 | 6 | -1 | 40
 Heavy Lamellar Helmet | 255 | 17 | -2 | 2500 | 260 | 18 | -2 | 2500
@@ -94,4 +94,4 @@ Conic Helmet with Faceguard | 280 | 19 | -3 | 3000 | 290 | 19 | -3 | 3000
 Turban Helmet | 290 | 20 | -3 | 3200 | 280 | 19 | -3 | 3000
 Full Helm | 300 | 20 | -3 | 3500 | 300 | 20 | -3 | 3500
 Adorned Full Helm | 300 | 18 | -3 | 3700 | 300 | 20 | -3 | 3500
-Decorated Full Helm | 320 | 21 | -3 | 4000 | 300 | 23 | -3 | 4000
+Decorated Full Helm | 320 | 21 | -3 | 4000 | 300 | 23 | -3 | 5000
