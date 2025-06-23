@@ -4,8 +4,8 @@ This page provides a comparison of the **Condition**, **Weight**, **Vision** and
 - If all three stats remains unchanged, then all three fields in the Hardened columns will stay empty.  
 
 # Comparison of Vanilla Helmet Stats
-**Vanilla Version:** 1.5.1.7
-**Hardened Version:** 0.49.0
+- **Vanilla Version:** 1.5.1.7
+- **Hardened Version:** 0.49.0
 
 | Name  | Old Condition | Old Weight | Old Vision | Old Value | New Condition | New Weight | New Vision | New Value |
 |-------|----------:|-------:|-------:|------:|----------:|-------:|-------:|------:|
