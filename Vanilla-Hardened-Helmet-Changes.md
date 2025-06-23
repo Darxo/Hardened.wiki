@@ -41,7 +41,7 @@ Duelist's Hat | 70 | 3 | 0 | 200 | 50 | 1 | -1 | 900
 Physician's Mask | 70 | 3 | -1 | 170 | 75 | 5 | -3 | 120
 Mail Coif | 80 | 4 | 0 | 200 | 80 | 6 | 0 | 350
 Closed Mail Coif | 90 | 4 | 0 | 250 | 100 | 6 | -1 | 450
-Ancient Household Helmet | 95 | 8 | -1 | 250 | 95 | 8 | -1 | 250
+Ancient Household Helmet | 95 | 8 | -1 | 250 | | | |
 Reinforced Mail Coif | 100 | 5 | -1 | 300 | 120 | 6 | -2 | 600
 Wrapped Southern Helmet | 105 | 5 | -1 | 350 | 100 | 6 | -1 | 350
 Nasal Helmet | 105 | 5 | -1 | 350 | 120 | 7 | -2 | 350
@@ -63,7 +63,7 @@ Nasal Helmet With Rusty Mail | 140 | 9 | -2 | 600 | 130 | 10 | -2 | 400
 Assassin's Face Mask | 140 | 6 | -1 | 1800 | 130 | 6 | -3 | 500
 Crude Metal Helmet | 145 | 11 | -1 | 550 | 130 | 11 | -1 | 400
 Padded Flat Top Helmet | 150 | 9 | -1 | 800 | 160 | 10 | -2 | 800
-Crude Faceguard Helmet | 160 | 15 | -2 | 650 | 160 | 15 | -2 | 650
+Crude Faceguard Helmet | 160 | 15 | -2 | 650 | | | | 
 Zweihander's Helmet | 160 | 7 | -1 | 850 | 160 | 8 | -1 | 1500
 Closed Flat Top Helmet | 170 | 10 | -3 | 1000 | 180 | 12 | -3 | 1100
 Closed and Padded Flat Top | 180 | 11 | -3 | 1100 | 180 | 12 | -3 | 1100
@@ -80,7 +80,7 @@ Flat Top with Mail | 230 | 15 | -2 | 1800 | 240 | 16 | -2 | 1800
 Decayed Closed Flat Top with Mail | 230 | 19 | -3 | 1250 | 220 | 18 | -3 | 1200
 Covered Decayed Closed Flat Top with Mail | 230 | 19 | -3 | 1250 | 220 | 18 | -3 | 1200
 Nasal Helmet with Closed Mail | 240 | 16 | -2 | 2000 | 250 | 18 | -2 | 2200
-Decayed Full Helm | 240 | 20 | -3 | 1500 | 240 | 20 | -3 | 1500
+Decayed Full Helm | 240 | 20 | -3 | 1500 | | | |
 Kettle Hat with Closed Mail | 250 | 17 | -2 | 2200 | 250 | 18 | -2 | 2200
 Heavy Horned Plate Helmet | 250 | 23 | -3 | 1300 | 250 | 23 | -3 | 1500
 Adorned Closed Flat Top | 250 | 15 | -3 | 2000 | 40 | 6 | -1 | 40
@@ -89,9 +89,9 @@ Decayed Great Helm | 255 | 22 | -3 | 2000 | 240 | 23 | -3 | 2000
 Flat Top with Closed Mail | 265 | 18 | -2 | 2600 | 260 | 18 | -2 | 2500
 Conic Helmet with Closed Mail | 265 | 18 | -2 | 2600 | 260 | 17 | -3 | 2800
 Nordic Helmet with Closed Mail | 265 | 18 | -2 | 2600 | 260 | 17 | -3 | 2700
-Closed Flat Top with Mail | 280 | 19 | -3 | 3000 | 280 | 19 | -3 | 3000
-Conic Helmet with Faceguard | 280 | 19 | -3 | 3000 | 290 | 19 | -3 | 3000
+Closed Flat Top with Mail | 280 | 19 | -3 | 3000 | | | | 
+Conic Helmet with Faceguard | 280 | 19 | -3 | 3000 | | | | 
 Turban Helmet | 290 | 20 | -3 | 3200 | 280 | 19 | -3 | 3000
-Full Helm | 300 | 20 | -3 | 3500 | 300 | 20 | -3 | 3500
+Full Helm | 300 | 20 | -3 | 3500 | | | | 
 Adorned Full Helm | 300 | 18 | -3 | 3700 | 300 | 20 | -3 | 3500
 Decorated Full Helm | 320 | 21 | -3 | 4000 | 300 | 23 | -3 | 5000
