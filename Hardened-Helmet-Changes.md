@@ -1,7 +1,6 @@
 This page provides a comparison of the **Condition**, **Weight**, **Vision** and **Value** of all Vanilla and Reforged Helmets against the adjustments made in Hardened.
 - The Name column uses the name of the old Helmet. New Helmet names of those which changed are not listed here
-- If a stat remains unchanged, the corresponding field in the Hardened column will still show its value for completeness.  
-- If all three stats remains unchanged, then all three fields in the Hardened columns will stay empty.  
+- If a stat remains unchanged, the corresponding field in the Hardened column will still show its value for completeness.
 
 # Comparison of Vanilla Helmet Stats
 - **Vanilla Version:** 1.5.1.7
