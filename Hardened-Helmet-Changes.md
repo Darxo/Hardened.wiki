@@ -104,25 +104,25 @@ Decorated Full Helm | 320 | 21 | -3 | 4000 | 300 | 23 | -3 | 5000
 
 | Name  | Old Condition | Old Weight | Old Vision | Old Value | New Condition | New Weight | New Vision | New Value |
 |-------|----------:|-------:|-------:|------:|----------:|-------:|-------:|------:|
-Scale Helmet | 90 | 5 | -1 | 300 | **110** | **7** | **-1** | **350** | 350
-Skull Cap | 115 | 5 | -1 | 800 | **140** | **8** | **-1** | **800** | 800
-Padded Scale Helmet | 115 | 7 | -1 | 375 | **110** | **7** | **-1** | **350** | 350
-Skull Cap with Rondels | 130 | 6 | -1 | 1000 | **150** | **8** | **-1** | **1250** | 1250
-Padded Skull Cap | 140 | 7 | -1 | 1200 | **140** | **8** | **-1** | **800** | 800
-Sallet Helmet | 150 | 7 | -1 | 1500 | **150** | **8** | **-1** | **1250** | 1250
-Padded Skull Cap with Rondels | 160 | 8 | -1 | 1500 | **150** | **8** | **-1** | **1250** | 1250
-Duelist's Helmet | 160 | 7 | -1 | 2000 | **160** | **8** | **-1** | **1500** | 1500
-Padded Sallet Helmet | 180 | 9 | -1 | 2000 | **150** | **8** | **-1** | **1250** | 1250
-Half Closed Sallet | 200 | 10 | -2 | 2400 | **200** | **10** | **-3** | **3000** | 3000
-Skull Cap with Mail | 210 | 12 | -2 | 2000 | **190** | **14** | **-1** | **1250** | 1250
-Conical Billed Helmet | 220 | 12 | -2 | 2500 | **140** | **6** | **-2** | **2000** | 2000
-Sallet Helmet with Mail | 240 | 14 | -2 | 2500 | **180** | **11** | **-1** | **2000** | 2000
-Padded Conical Billed Helmet | 245 | 14 | -2 | 2900 | **140** | **6** | **-2** | **2000** | 2000
-Closed Bascinet with Mail | 260 | 17 | -3 | 2400 | **260** | **17** | **-3** | **2400** | 2400
-Sallet Helmet with Bevor | 275 | 17 | -2 | 3500 | **270** | **16** | **-2** | **4500** | 4500
-Half Closed Sallet with Mail | 290 | 18 | -2 | 4000 | **280** | **16** | **-3** | **4500** | 4500
-Visored Bascinet | 300 | 19 | -3 | 4500 | **350** | **25** | **-3** | **5000** | 5000
-Half Closed Sallet with Bevor | 315 | 20 | -3 | 5000 | **330** | **23** | **-3** | **4800** | 4800
-Snubnose Bascinet with Mail | 330 | 21 | -3 | 5500 | **350** | **25** | **-3** | **5000** | 5000
-Hounskull Bascinet with Mail | 340 | 22 | -3 | 6000 | **350** | **25** | **-3** | **5000** | 5000
-Great Helm | 360 | 26 | -4 | 4500 | **370** | **27** | **-4** | **5200** | 5200
+Scale Helmet | 90 | 5 | -1 | 300 | 110 | 7 | -1 | 350
+Skull Cap | 115 | 5 | -1 | 800 | 140 | 8 | -1 | 800
+Padded Scale Helmet | 115 | 7 | -1 | 375 | 110 | 7 | -1 | 350
+Skull Cap with Rondels | 130 | 6 | -1 | 1000 | 150 | 8 | -1 | 1250
+Padded Skull Cap | 140 | 7 | -1 | 1200 | 140 | 8 | -1 | 800
+Sallet Helmet | 150 | 7 | -1 | 1500 | 150 | 8 | -1 | 1250
+Padded Skull Cap with Rondels | 160 | 8 | -1 | 1500 | 150 | 8 | -1 | 1250
+Duelist's Helmet | 160 | 7 | -1 | 2000 | 160 | 8 | -1 | 1500
+Padded Sallet Helmet | 180 | 9 | -1 | 2000 | 150 | 8 | -1 | 1250
+Half Closed Sallet | 200 | 10 | -2 | 2400 | 200 | 10 | -3 | 3000
+Skull Cap with Mail | 210 | 12 | -2 | 2000 | 190 | 14 | -1 | 1250
+Conical Billed Helmet | 220 | 12 | -2 | 2500 | 140 | 6 | -2 | 2000
+Sallet Helmet with Mail | 240 | 14 | -2 | 2500 | 180 | 11 | -1 | 2000
+Padded Conical Billed Helmet | 245 | 14 | -2 | 2900 | 140 | 6 | -2 | 2000
+Closed Bascinet with Mail | 260 | 17 | -3 | 2400 | 260 | 17 | -3 | 2400
+Sallet Helmet with Bevor | 275 | 17 | -2 | 3500 | 270 | 16 | -2 | 4500
+Half Closed Sallet with Mail | 290 | 18 | -2 | 4000 | 280 | 16 | -3 | 4500
+Visored Bascinet | 300 | 19 | -3 | 4500 | 350 | 25 | -3 | 5000
+Half Closed Sallet with Bevor | 315 | 20 | -3 | 5000 | 330 | 23 | -3 | 4800
+Snubnose Bascinet with Mail | 330 | 21 | -3 | 5500 | 350 | 25 | -3 | 5000
+Hounskull Bascinet with Mail | 340 | 22 | -3 | 6000 | 350 | 25 | -3 | 5000
+Great Helm | 360 | 26 | -4 | 4500 | 370 | 27 | -4 | 5200
