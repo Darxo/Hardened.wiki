@@ -118,7 +118,7 @@ Skull Cap with Mail | 210 | 12 | -2 | 2000 | 190 | 14 | -1 | 1250
 Conical Billed Helmet | 220 | 12 | -2 | 2500 | 140 | 6 | -2 | 2000
 Sallet Helmet with Mail | 240 | 14 | -2 | 2500 | 180 | 11 | -1 | 2000
 Padded Conical Billed Helmet | 245 | 14 | -2 | 2900 | 140 | 6 | -2 | 2000
-Closed Bascinet with Mail | 260 | 17 | -3 | 2400 | 260 | 17 | -3 | 2400
+Closed Bascinet with Mail | 260 | 17 | -3 | 2400 | 230| 14| -2 | 2500
 Sallet Helmet with Bevor | 275 | 17 | -2 | 3500 | 270 | 16 | -2 | 4500
 Half Closed Sallet with Mail | 290 | 18 | -2 | 4000 | 280 | 16 | -3 | 4500
 Visored Bascinet | 300 | 19 | -3 | 4500 | 350 | 25 | -3 | 5000
