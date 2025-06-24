@@ -41,7 +41,7 @@ Duelist's Hat | 70 | 3 | 0 | 200 | 50 | 1 | -1 | 900
 Physician's Mask | 70 | 3 | -1 | 170 | 75 | 5 | -3 | 120
 Mail Coif | 80 | 4 | 0 | 200 | 80 | 6 | 0 | 350
 Closed Mail Coif | 90 | 4 | 0 | 250 | 100 | 6 | -1 | 450
-Ancient Household Helmet | 95 | 8 | -1 | 250 | | | |
+Ancient Household Helmet | 95 | 8 | -1 | 250 | 95 | 8 | -1 | 250
 Reinforced Mail Coif | 100 | 5 | -1 | 300 | 120 | 6 | -2 | 600
 Wrapped Southern Helmet | 105 | 5 | -1 | 350 | 100 | 6 | -1 | 350
 Nasal Helmet | 105 | 5 | -1 | 350 | 120 | 7 | -2 | 350
