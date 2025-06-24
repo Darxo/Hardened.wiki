@@ -1,5 +1,6 @@
 This page provides a comparison of the **Condition**, **Weight**, **Vision** and **Value** of all Vanilla and Reforged Helmets against the adjustments made in Hardened.
 - The Name column uses the name of the old Helmet. New Helmet names of those which changed are not listed here
+- The Table is sorted by **Old Condition** in ascending order
 
 # Comparison of Vanilla Helmet Stats
 - **Vanilla Version:** 1.5.1.7
@@ -13,7 +14,7 @@ Hood | 30 | 0 | 0 | 40 | 30 | 3 | -1 | 30
 Straw Hat | 30 | 0 | 0 | 60 | 30 | 3 | -1 | 30
 Leather Headband | 30 | 0 | 0 | 30 | 20 | 2 | 0 | 20
 Cultist Hood | 30 | 0 | -1 | 20 | 50 | 4 | -3 | 50
-Jester's Hat | 30 | 0 | 0 | 70 | 30 | 0 | 0 | 70
+Jester's Hat | 30 | 0 | 0 | 70 | 40 | 6 | -1 | 40
 Hunter's Hat | 30 | 0 | 0 | 70 | 30 | 2 | 0 | 70
 Engineer's Hat | 30 | 0 | 0 | 50 | 60 | 4 | 0 | 500
 Gunner's Hat | 30 | 0 | 0 | 50 | 70 | 4 | -1 | 500
@@ -28,7 +29,7 @@ Aketon Cap | 40 | 1 | 0 | 70 | 40 | 4 | 0 | 80
 Dark Cowl | 40 | 0 | 0 | 100 | 30 | 3 | -1 | 30
 Assassin's Head Wrap | 40 | 0 | 0 | 60 | 60 | 1 | -2 | 900
 Undertaker's Hat | 40 | 0 | 0 | 120 | 50 | 3 | -1 | 120
-Full Leather Cap | 45 | 3 | 0 | 80 | 60 | 6 | 0 | 100
+Full Leather Cap | 45 | 3 | 0 | 80 | 60 | 6 | -1 | 100
 Desert Stalker's Head Wrap | 45 | 0 | 0 | 120 | 40 | 1 | 0 | 900
 Full Aketon Cap | 50 | 2 | 0 | 100 | 60 | 6 | -1 | 100
 Bear Headpiece | 50 | 3 | 0 | 100 | 60 | 7 | -1 | 80
@@ -38,7 +39,7 @@ Blade Dancer's Head Wrap | 60 | 1 | 0 | 150 | 60 | 1 | -2 | 900
 Nomad Light Helmet | 70 | 3 | 0 | 140 | 60 | 5 | -1 | 120
 Rusty Mail Coif | 70 | 4 | 0 | 150 | 80 | 9 | 0 | 200
 Duelist's Hat | 70 | 3 | 0 | 200 | 50 | 1 | -1 | 900
-Physician's Mask | 70 | 3 | -1 | 170 | 75 | 5 | -3 | 120
+Physician's Mask | 70 | 3 | -1 | 170 | 70 | 5 | -3 | 150
 Mail Coif | 80 | 4 | 0 | 200 | 80 | 6 | 0 | 350
 Closed Mail Coif | 90 | 4 | 0 | 250 | 100 | 6 | -1 | 450
 Ancient Household Helmet | 95 | 8 | -1 | 250 | 95 | 8 | -1 | 250
@@ -49,10 +50,10 @@ Leather Helmet | 105 | 6 | -1 | 320 | 100 | 7 | -1 | 200
 Heavy Mail Coif | 110 | 5 | 0 | 375 | 120 | 7 | -1 | 600
 Padded Dented Nasal Helmet | 110 | 7 | -1 | 350 | 120 | 7 | -2 | 350
 Kettle hat | 115 | 6 | -1 | 450 | 130 | 8 | -1 | 500
-Sallet Helmet | 120 | 5 | 0 | 1200 | 125 | 7 | 0 | 1500
+Sallet Helmet | 120 | 5 | 0 | 1200 | 120 | 7 | 0 | 1200
 Masked Kettle Helmet | 120 | 6 | -2 | 550 | 140 | 8 | -3 | 500
 Flat Top Helmet | 125 | 7 | -1 | 500 | 160 | 10 | -2 | 800
-Nomad Reinforced Helmet | 125 | 8 | -1 | 450 | 125 | 8 | -1 | 450
+Nomad Reinforced Helmet | 125 | 8 | -1 | 450 | 130 | 8 | -1 | 500
 Spiked Skull Cap with Mail | 125 | 7 | -1 | 500 | 130 | 8 | -1 | 500
 Nordic Helmet | 125 | 7 | -1 | 500 | 170 | 8 | -3 | 1500
 Padded Nasal Helmet | 130 | 7 | -1 | 550 | 120 | 7 | -2 | 500
@@ -60,10 +61,10 @@ Ancient Legionary Helmet | 130 | 10 | -2 | 600 | 130 | 10 | -2 | 400
 Beastmaster's Headpiece | 130 | 8 | -1 | 350 | 130 | 8 | -1 | 500
 Padded Kettle hat | 140 | 8 | -1 | 650 | 130 | 8 | -1 | 500
 Nasal Helmet With Rusty Mail | 140 | 9 | -2 | 600 | 130 | 10 | -2 | 400
-Assassin's Face Mask | 140 | 6 | -1 | 1800 | 130 | 6 | -3 | 500
+Assassin's Face Mask | 140 | 6 | -1 | 1800 | 150 | 6 | -3 | 1800
 Crude Metal Helmet | 145 | 11 | -1 | 550 | 130 | 11 | -1 | 400
 Padded Flat Top Helmet | 150 | 9 | -1 | 800 | 160 | 10 | -2 | 800
-Crude Faceguard Helmet | 160 | 15 | -2 | 650 | 160 | 15 | -2 | 650
+Crude Faceguard Helmet | 160 | 15 | -2 | 650 | 160 | 15 | -3 | 650
 Zweihander's Helmet | 160 | 7 | -1 | 850 | 160 | 8 | -1 | 1500
 Closed Flat Top Helmet | 170 | 10 | -3 | 1000 | 180 | 12 | -3 | 1100
 Closed and Padded Flat Top | 180 | 11 | -3 | 1100 | 180 | 12 | -3 | 1100
@@ -71,7 +72,7 @@ Ancient Honor Guard Helmet | 180 | 13 | -3 | 1000 | 180 | 15 | -3 | 900
 Closed Scrap Metal Helmet | 190 | 18 | -2 | 800 | 200 | 17 | -3 | 800
 Barbute Helmet | 190 | 9 | -2 | 2600 | 180 | 9 | -2 | 2500
 Southern Helmet with Coif | 200 | 12 | -2 | 1250 | 190 | 12 | -1 | 1250
-Steppe Helmet with Mail | 200 | 12 | -2 | 1250 | 200 | 14 | -2 | 1500
+Steppe Helmet with Mail | 200 | 12 | -2 | 1250 | 200 | 14 | -2 | 1250
 Nasal Helmet with Mail | 200 | 12 | -2 | 1250 | 200 | 14 | -2 | 1250
 Bascinet with Mail | 210 | 13 | -2 | 1400 | 230 | 16 | -2 | 1400
 Kettle Hat with Mail | 215 | 14 | -2 | 1500 | 230 | 16 | -1 | 1700
@@ -83,13 +84,13 @@ Nasal Helmet with Closed Mail | 240 | 16 | -2 | 2000 | 250 | 18 | -2 | 2200
 Decayed Full Helm | 240 | 20 | -3 | 1500 | 240 | 20 | -3 | 1500
 Kettle Hat with Closed Mail | 250 | 17 | -2 | 2200 | 250 | 18 | -2 | 2200
 Heavy Horned Plate Helmet | 250 | 23 | -3 | 1300 | 250 | 23 | -3 | 1500
-Adorned Closed Flat Top | 250 | 15 | -3 | 2000 | 40 | 6 | -1 | 40
+Adorned Closed Flat Top | 250 | 15 | -3 | 2000 | 260 | 17 | -3 | 2200
 Heavy Lamellar Helmet | 255 | 17 | -2 | 2500 | 260 | 18 | -2 | 2500
 Decayed Great Helm | 255 | 22 | -3 | 2000 | 240 | 23 | -3 | 2000
 Flat Top with Closed Mail | 265 | 18 | -2 | 2600 | 260 | 18 | -2 | 2500
-Conic Helmet with Closed Mail | 265 | 18 | -2 | 2600 | 260 | 17 | -3 | 2800
-Nordic Helmet with Closed Mail | 265 | 18 | -2 | 2600 | 260 | 17 | -3 | 2700
-Closed Flat Top with Mail | 280 | 19 | -3 | 3000 | 280 | 19 | -3 | 3000
+Conic Helmet with Closed Mail | 265 | 18 | -2 | 2600 | 260 | 17 | -3 | 2600
+Nordic Helmet with Closed Mail | 265 | 18 | -2 | 2600 | 260 | 17 | -3 | 2600
+Closed Flat Top with Mail | 280 | 19 | -3 | 3000 | 280 | 19 | -3 | 300
 Conic Helmet with Faceguard | 280 | 19 | -3 | 3000 | 280 | 19 | -3 | 3000
 Turban Helmet | 290 | 20 | -3 | 3200 | 280 | 19 | -3 | 3000
 Full Helm | 300 | 20 | -3 | 3500 | 300 | 20 | -3 | 3500
