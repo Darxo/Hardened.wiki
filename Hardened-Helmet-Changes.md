@@ -56,7 +56,7 @@ Flat Top Helmet | 125 | 7 | -1 | 500 | 160 | 10 | -2 | 800
 Nomad Reinforced Helmet | 125 | 8 | -1 | 450 | 130 | 8 | -1 | 500
 Spiked Skull Cap with Mail | 125 | 7 | -1 | 500 | 130 | 8 | -1 | 500
 Nordic Helmet | 125 | 7 | -1 | 500 | 170 | 8 | -3 | 1500
-Padded Nasal Helmet | 130 | 7 | -1 | 550 | 120 | 7 | -2 | 500
+Padded Nasal Helmet | 130 | 7 | -1 | 550 | 120 | 7 | -2 | 350
 Ancient Legionary Helmet | 130 | 10 | -2 | 600 | 130 | 10 | -2 | 400
 Beastmaster's Headpiece | 130 | 8 | -1 | 350 | 130 | 8 | -1 | 500
 Padded Kettle hat | 140 | 8 | -1 | 650 | 130 | 8 | -1 | 500
