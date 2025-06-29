@@ -4,7 +4,7 @@ This page provides a comparison of the **Condition**, **Weight**, **Vision** and
 
 # Comparison of Vanilla Helmet Stats
 - **Vanilla Version:** 1.5.1.7
-- **Hardened Version:** 0.49.0
+- **Hardened Version:** 0.50.0
 
 | Name  | Old Condition | Old Weight | Old Vision | Old Value | New Condition | New Weight | New Vision | New Value |
 |-------|----------:|-------:|-------:|------:|----------:|-------:|-------:|------:|
@@ -33,7 +33,7 @@ Full Leather Cap | 45 | 3 | 0 | 80 | 60 | 6 | -1 | 100
 Desert Stalker's Head Wrap | 45 | 0 | 0 | 120 | 40 | 1 | 0 | 900
 Full Aketon Cap | 50 | 2 | 0 | 100 | 60 | 6 | -1 | 100
 Bear Headpiece | 50 | 3 | 0 | 100 | 60 | 7 | -1 | 80
-Nomad Leather Cap | 50 | 2 | 0 | 110 | 60 | 6 | -1 | 110
+Nomad Leather Cap | 50 | 2 | 0 | 110 | 60 | 6 | -1 | 100
 Cultist Leather Hood | 60 | 3 | -1 | 140 | 80 | 7 | -3 | 90
 Blade Dancer's Head Wrap | 60 | 1 | 0 | 150 | 60 | 1 | -2 | 900
 Nomad Light Helmet | 70 | 3 | 0 | 140 | 60 | 5 | -1 | 120
@@ -42,9 +42,9 @@ Duelist's Hat | 70 | 3 | 0 | 200 | 50 | 1 | -1 | 900
 Physician's Mask | 70 | 3 | -1 | 170 | 70 | 5 | -3 | 150
 Mail Coif | 80 | 4 | 0 | 200 | 80 | 6 | 0 | 350
 Closed Mail Coif | 90 | 4 | 0 | 250 | 100 | 6 | -1 | 450
-Ancient Household Helmet | 95 | 8 | -1 | 250 | 95 | 8 | -1 | 250
+Ancient Household Helmet | 95 | 8 | -1 | 250 | 100 | 8 | -1 | 250
 Reinforced Mail Coif | 100 | 5 | -1 | 300 | 120 | 6 | -2 | 600
-Wrapped Southern Helmet | 105 | 5 | -1 | 350 | 100 | 6 | -1 | 350
+Wrapped Southern Helmet | 105 | 5 | -1 | 350 | 100 | 6 | -1 | 450
 Nasal Helmet | 105 | 5 | -1 | 350 | 120 | 7 | -2 | 350
 Leather Helmet | 105 | 6 | -1 | 320 | 100 | 7 | -1 | 200
 Heavy Mail Coif | 110 | 5 | 0 | 375 | 120 | 7 | -1 | 600
@@ -71,15 +71,15 @@ Closed and Padded Flat Top | 180 | 11 | -3 | 1100 | 180 | 12 | -3 | 1100
 Ancient Honor Guard Helmet | 180 | 13 | -3 | 1000 | 180 | 15 | -3 | 900
 Closed Scrap Metal Helmet | 190 | 18 | -2 | 800 | 200 | 17 | -3 | 800
 Barbute Helmet | 190 | 9 | -2 | 2600 | 180 | 9 | -2 | 2500
-Southern Helmet with Coif | 200 | 12 | -2 | 1250 | 190 | 12 | -1 | 1250
+Southern Helmet with Coif | 200 | 12 | -2 | 1250 | 180 | 12 | -1 | 1250
 Steppe Helmet with Mail | 200 | 12 | -2 | 1250 | 200 | 14 | -2 | 1250
 Nasal Helmet with Mail | 200 | 12 | -2 | 1250 | 200 | 14 | -2 | 1250
 Bascinet with Mail | 210 | 13 | -2 | 1400 | 230 | 16 | -2 | 1400
 Kettle Hat with Mail | 215 | 14 | -2 | 1500 | 230 | 16 | -1 | 1700
 Gladiator Helmet | 225 | 13 | -3 | 2200 | 230 | 13 | -4 | 2500
 Flat Top with Mail | 230 | 15 | -2 | 1800 | 240 | 16 | -2 | 1800
-Decayed Closed Flat Top with Mail | 230 | 19 | -3 | 1250 | 220 | 18 | -3 | 1200
-Covered Decayed Closed Flat Top with Mail | 230 | 19 | -3 | 1250 | 220 | 18 | -3 | 1200
+Decayed Closed Flat Top with Mail | 230 | 19 | -3 | 1250 | 220 | 18 | -3 | 1250
+Covered Decayed Closed Flat Top with Mail | 230 | 19 | -3 | 1250 | 220 | 18 | -3 | 1250
 Nasal Helmet with Closed Mail | 240 | 16 | -2 | 2000 | 250 | 18 | -2 | 2200
 Decayed Full Helm | 240 | 20 | -3 | 1500 | 240 | 20 | -3 | 1500
 Kettle Hat with Closed Mail | 250 | 17 | -2 | 2200 | 250 | 18 | -2 | 2200
@@ -100,7 +100,7 @@ Decorated Full Helm | 320 | 21 | -3 | 4000 | 300 | 23 | -3 | 5000
 # Comparison Reforged Helmet Stats
 
 - **Reforged Version:** 0.7.15
-- **Hardened Version:** 0.49.0
+- **Hardened Version:** 0.50.0
 
 | Name  | Old Condition | Old Weight | Old Vision | Old Value | New Condition | New Weight | New Vision | New Value |
 |-------|----------:|-------:|-------:|------:|----------:|-------:|-------:|------:|
