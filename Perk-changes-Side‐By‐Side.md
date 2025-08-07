@@ -2,7 +2,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 - Only the visuals of changed perks are shown, so some context or description changes may be missing. 
 - The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
 
-| Name       | Reforged (0.7.15) | Hardened (0.51.0) |
+| Name       | Reforged (0.7.15) | Hardened (0.52.0) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Angler | ![image](https://github.com/user-attachments/assets/54dca92a-0c7f-42c9-b3e7-61b30a6d5412) | ![image](https://github.com/user-attachments/assets/f7c574f2-5437-4337-ae0a-65a8681a16d5) |
 | Anticipation | ![image](https://github.com/user-attachments/assets/b19b6bec-924f-486a-902d-22115981719f) | ![image](https://github.com/user-attachments/assets/c9c7d6ff-681c-4409-bcac-40f1b693158b) |
