@@ -2,7 +2,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 - Only the visuals of changed perks are shown, so some context or description changes may be missing. 
 - The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
 
-| Name       | Reforged (0.7.6) | Hardened (0.48.0) |
+| Name       | Reforged (0.7.6) | Hardened (0.51.0) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Angler | ![image](https://github.com/user-attachments/assets/54dca92a-0c7f-42c9-b3e7-61b30a6d5412) | ![image](https://github.com/user-attachments/assets/f7c574f2-5437-4337-ae0a-65a8681a16d5) |
 | Anticipation | ![image](https://github.com/user-attachments/assets/b19b6bec-924f-486a-902d-22115981719f) | ![image](https://github.com/user-attachments/assets/c9c7d6ff-681c-4409-bcac-40f1b693158b) |
@@ -77,6 +77,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Shield Sergeant | ![image](https://github.com/user-attachments/assets/db630900-7491-48b2-b787-ef8f5f135551) | ![image](https://github.com/user-attachments/assets/8fc47c30-c509-4b0c-a4bb-6a686a1aa84e) |
 | Skirmisher | ![image](https://github.com/user-attachments/assets/4f0f292e-b041-4a71-b73b-6e59b307aa93) | ![image](https://github.com/user-attachments/assets/83ac25ef-c540-413b-841d-dc87e1b35a7b) |
 | Spear Mastery | ![image](https://github.com/user-attachments/assets/9e5950eb-3e3c-41b6-8e2d-d35dc19fb3c5) | ![SpearMastery](https://github.com/user-attachments/assets/4c1f9196-4624-4322-bbf2-ee58f0f96c03) |
+| Steady Brace -> Ready to Go |  | <img width="258" height="222" alt="image" src="https://github.com/user-attachments/assets/4a442ff7-838b-42bb-a2bb-1647ddd0d4fd" /> |
 | Student | ![image](https://github.com/user-attachments/assets/98bfdc4a-cb63-4cad-abea-84f00f0f7f35) | ![image](https://github.com/user-attachments/assets/ddedf3db-2f3a-4dd8-87d8-daeb9b2c91c7) |
 | Survival Instinct | ![image](https://github.com/user-attachments/assets/6e9d0c56-feb7-46d3-b8cb-517712c87f35) | ![image](https://github.com/user-attachments/assets/fa366cca-36ed-479c-ae40-349d657daa6f) |
 | Sweeping Strikes | ![image](https://github.com/user-attachments/assets/62e8afbf-b080-4a1a-8564-a9d0048efe91) | ![image](https://github.com/user-attachments/assets/18fb8953-5b8d-4bd1-a1e6-fdbe298c4f09) |
@@ -86,7 +87,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Target Practice | ![image](https://github.com/user-attachments/assets/3c62193e-56e4-42c4-8bed-ceeb28020cce) | ![image](https://github.com/user-attachments/assets/6d72671e-b8a1-42ee-a0b4-866e120bec2a) |
 | Through The Gaps | ![image](https://github.com/user-attachments/assets/3a790284-1055-43dd-b4fc-dd9f65a1cf9f) | ![image](https://github.com/user-attachments/assets/5fd3245b-7a5d-4903-9f79-f4e48594f6e6) |
 | Throwing Mastery | ![image](https://github.com/user-attachments/assets/310e71f0-3592-4924-9402-c0ee28dbf506) | ![image](https://github.com/user-attachments/assets/b1a2be4a-f5ea-44c7-aa50-da77fc770845) |
-| Trick Shooter | TODO | ![image](https://github.com/user-attachments/assets/3bc86728-0721-45d5-a5b2-cf68a730e7b6) |
+| Trick Shooter | TODO | <img width="252" height="257" alt="image" src="https://github.com/user-attachments/assets/5e372063-0ce9-4558-9690-cf7c1a319634" /> |
 | Underdog | ![image](https://github.com/user-attachments/assets/335655cf-cfa3-43ac-8b6b-57cc74268d95) | ![image](https://github.com/user-attachments/assets/0a7b8e7d-78c2-4144-9bc1-8b8c96336fe1) |
 | Unstoppable | ![image](https://github.com/user-attachments/assets/a83ee151-7541-45be-8d0f-6470fe80153d) | ![image](https://github.com/user-attachments/assets/48b3f4c5-195e-4a9a-8c41-7faa10120a28) |
 | Vanquisher | ![image](https://github.com/user-attachments/assets/d848243d-31f1-458f-bb55-7677686ef58f) | ![image](https://github.com/user-attachments/assets/cc98e50b-5465-4082-ac04-fdec281a312f) |
