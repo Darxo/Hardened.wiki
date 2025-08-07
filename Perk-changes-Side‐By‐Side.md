@@ -21,7 +21,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Bullseye | ![image](https://github.com/user-attachments/assets/5f2ed637-3033-4121-b9d5-ee9e7d85d947) | ![image](https://github.com/user-attachments/assets/1ee28c42-01f3-44c4-8a39-d85b714d0803) |
 | Brawny | ![image](https://github.com/user-attachments/assets/6c35e590-64e0-43f8-818d-327e34926757) | ![image](https://github.com/user-attachments/assets/1d4db1d2-22e7-4a64-8791-0fc138a0bbfa) |
 | Bulwark | ![image](https://github.com/user-attachments/assets/fcd3e4cf-ff74-4146-8005-97cded50db07) | ![image](https://github.com/user-attachments/assets/e0b4e1a4-2f76-445a-a9b2-8e2d79df5f11) |
-| Cleaver Mastery | TODO | ![image](https://github.com/user-attachments/assets/8801762d-345c-4863-a19e-e66298ac6759) |
+| Cleaver Mastery | <img width="253" height="366" alt="image" src="https://github.com/user-attachments/assets/1c0bef60-ce1e-4b14-8a2c-c72a074aa277" /> | ![image](https://github.com/user-attachments/assets/8801762d-345c-4863-a19e-e66298ac6759) |
 | Colossus | ![image](https://github.com/user-attachments/assets/a11a90ce-e8c1-4963-80c0-3152e8acc515) | ![image](https://github.com/user-attachments/assets/7f97c8bd-8128-48ff-814d-1beb791f50fc) |
 | Combo | ![image](https://github.com/user-attachments/assets/8d46d424-75af-4d10-b7fe-6c3b4205d23e) | ![image](https://github.com/user-attachments/assets/db161656-4755-4c36-8f06-312c5095c057) |
 | Concussive Strikes -> Shockwave | ![image](https://github.com/user-attachments/assets/21b15b45-e9fc-458d-b1e7-19a29f9ca4c4) | ![image](https://github.com/user-attachments/assets/97392831-9a56-4bf7-af5a-0db78bc1bdc5) |
@@ -77,7 +77,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Shield Sergeant | ![image](https://github.com/user-attachments/assets/db630900-7491-48b2-b787-ef8f5f135551) | ![image](https://github.com/user-attachments/assets/8fc47c30-c509-4b0c-a4bb-6a686a1aa84e) |
 | Skirmisher | ![image](https://github.com/user-attachments/assets/4f0f292e-b041-4a71-b73b-6e59b307aa93) | ![image](https://github.com/user-attachments/assets/83ac25ef-c540-413b-841d-dc87e1b35a7b) |
 | Spear Mastery | ![image](https://github.com/user-attachments/assets/9e5950eb-3e3c-41b6-8e2d-d35dc19fb3c5) | ![SpearMastery](https://github.com/user-attachments/assets/4c1f9196-4624-4322-bbf2-ee58f0f96c03) |
-| Steady Brace -> Ready to Go |  | <img width="258" height="222" alt="image" src="https://github.com/user-attachments/assets/4a442ff7-838b-42bb-a2bb-1647ddd0d4fd" /> |
+| Steady Brace -> Ready to Go | <img width="252" height="258" alt="image" src="https://github.com/user-attachments/assets/c5df457e-963e-4c1e-850a-c73f7a23ef7a" /> | <img width="258" height="222" alt="image" src="https://github.com/user-attachments/assets/4a442ff7-838b-42bb-a2bb-1647ddd0d4fd" /> |
 | Student | ![image](https://github.com/user-attachments/assets/98bfdc4a-cb63-4cad-abea-84f00f0f7f35) | ![image](https://github.com/user-attachments/assets/ddedf3db-2f3a-4dd8-87d8-daeb9b2c91c7) |
 | Survival Instinct | ![image](https://github.com/user-attachments/assets/6e9d0c56-feb7-46d3-b8cb-517712c87f35) | ![image](https://github.com/user-attachments/assets/fa366cca-36ed-479c-ae40-349d657daa6f) |
 | Sweeping Strikes | ![image](https://github.com/user-attachments/assets/62e8afbf-b080-4a1a-8564-a9d0048efe91) | ![image](https://github.com/user-attachments/assets/18fb8953-5b8d-4bd1-a1e6-fdbe298c4f09) |
@@ -87,7 +87,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Target Practice | ![image](https://github.com/user-attachments/assets/3c62193e-56e4-42c4-8bed-ceeb28020cce) | ![image](https://github.com/user-attachments/assets/6d72671e-b8a1-42ee-a0b4-866e120bec2a) |
 | Through The Gaps | ![image](https://github.com/user-attachments/assets/3a790284-1055-43dd-b4fc-dd9f65a1cf9f) | ![image](https://github.com/user-attachments/assets/5fd3245b-7a5d-4903-9f79-f4e48594f6e6) |
 | Throwing Mastery | ![image](https://github.com/user-attachments/assets/310e71f0-3592-4924-9402-c0ee28dbf506) | ![image](https://github.com/user-attachments/assets/b1a2be4a-f5ea-44c7-aa50-da77fc770845) |
-| Trick Shooter | TODO | <img width="252" height="257" alt="image" src="https://github.com/user-attachments/assets/5e372063-0ce9-4558-9690-cf7c1a319634" /> |
+| Trick Shooter | <img width="254" height="165" alt="image" src="https://github.com/user-attachments/assets/3e7e4b01-1b43-4309-aef4-96830c069894" /> | <img width="252" height="257" alt="image" src="https://github.com/user-attachments/assets/5e372063-0ce9-4558-9690-cf7c1a319634" /> |
 | Underdog | ![image](https://github.com/user-attachments/assets/335655cf-cfa3-43ac-8b6b-57cc74268d95) | ![image](https://github.com/user-attachments/assets/0a7b8e7d-78c2-4144-9bc1-8b8c96336fe1) |
 | Unstoppable | ![image](https://github.com/user-attachments/assets/a83ee151-7541-45be-8d0f-6470fe80153d) | ![image](https://github.com/user-attachments/assets/48b3f4c5-195e-4a9a-8c41-7faa10120a28) |
 | Vanquisher | ![image](https://github.com/user-attachments/assets/d848243d-31f1-458f-bb55-7677686ef58f) | ![image](https://github.com/user-attachments/assets/cc98e50b-5465-4082-ac04-fdec281a312f) |
