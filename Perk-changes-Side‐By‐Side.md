@@ -2,7 +2,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 - Only the visuals of changed perks are shown, so some context or description changes may be missing. 
 - The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
 
-| Name       | Reforged (0.7.6) | Hardened (0.51.0) |
+| Name       | Reforged (0.7.15) | Hardened (0.51.0) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Angler | ![image](https://github.com/user-attachments/assets/54dca92a-0c7f-42c9-b3e7-61b30a6d5412) | ![image](https://github.com/user-attachments/assets/f7c574f2-5437-4337-ae0a-65a8681a16d5) |
 | Anticipation | ![image](https://github.com/user-attachments/assets/b19b6bec-924f-486a-902d-22115981719f) | ![image](https://github.com/user-attachments/assets/c9c7d6ff-681c-4409-bcac-40f1b693158b) |
@@ -50,7 +50,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Ghostlike | ![image](https://github.com/user-attachments/assets/663cb401-d14b-47e9-a398-7b239a23810f) | ![image](https://github.com/user-attachments/assets/23bdcdec-d458-4303-b9a3-397736fd0c6c) |
 | Hammer Mastery | ![image](https://github.com/user-attachments/assets/6690c99f-3fd7-4a12-9a90-2ff40dc54ac4) | ![image](https://github.com/user-attachments/assets/6831f5ca-6058-4dee-bae6-1f28c9728adb) |
 | Hold Steady | ![image](https://github.com/user-attachments/assets/036649a1-009f-4085-b855-e9930dbf4975) | ![image](https://github.com/user-attachments/assets/b6e5036f-33fd-4fc5-bf83-3062fff69113) |
-| Hybridization -> Toolbox | ![image](https://github.com/user-attachments/assets/c4a4742b-85ed-4749-9f22-648521a80e31) | ![image](https://github.com/user-attachments/assets/6c82025e-4ce9-4f0f-bbfc-4f0a589a15ea) |
+| Hybridization -> Toolbox | <img width="254" height="310" alt="image" src="https://github.com/user-attachments/assets/5383ca7e-9926-4305-ac67-81f1ec848457" /> | ![image](https://github.com/user-attachments/assets/6c82025e-4ce9-4f0f-bbfc-4f0a589a15ea) |
 | Inspiring Presence | ![image](https://github.com/user-attachments/assets/262fd131-d17a-490e-9cfd-b2aa293ab2f5) | ![image](https://github.com/user-attachments/assets/b5d8d84c-1142-45f8-b41a-a9c3e3afa693) |
 | King of all Weapons -> Spear Flurry | ![image](https://github.com/user-attachments/assets/0439a3e3-25ee-45a2-aa78-2f75d7711b3c) | ![image](https://github.com/user-attachments/assets/b861d10e-da62-40f1-8daa-06f69293a20d) |
 | Kingfisher | ![image](https://github.com/user-attachments/assets/fc2e1a3f-0d10-4e37-b013-93550464345d) | ![image](https://github.com/user-attachments/assets/86b47e63-1ed5-4964-8e44-4c26f92c66f0) |
@@ -67,7 +67,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Poise -> Flexible | ![image](https://github.com/user-attachments/assets/c1787784-12a3-417b-9a62-be353d285130) | ![image](https://github.com/user-attachments/assets/4294f98d-e620-439c-9dae-0101a3ccc77d) |
 | Polearm Mastery | ![image](https://github.com/user-attachments/assets/5d7eb9db-e831-460d-a069-5c41c3408c57) | ![image](https://github.com/user-attachments/assets/27b6f66f-373d-4dac-9bb8-bb2b342488ce) |
 | Professional | ![image](https://github.com/user-attachments/assets/0802c738-01cc-4273-877c-2bc1af55b0aa) | ![image](https://github.com/user-attachments/assets/059c0a7e-27ea-4625-94a4-8ba122fb253f) |
-| Quick Hands | ![image](https://github.com/user-attachments/assets/33f72ac8-28d0-4868-8cc7-5691ba32838f) | ![image](https://github.com/user-attachments/assets/982b28dc-7550-485a-bb03-031c7058be61) |
+| Quick Hands | <img width="252" height="319" alt="image" src="https://github.com/user-attachments/assets/b03bb971-c128-4907-8704-22546451b451" /> | ![image](https://github.com/user-attachments/assets/982b28dc-7550-485a-bb03-031c7058be61) |
 | Rattle -> Full Force | ![image](https://github.com/user-attachments/assets/6380de2b-8a10-499b-b585-62e32712f0e0) | ![image](https://github.com/user-attachments/assets/0e5d3ecd-ddf3-4e0c-ae82-69055b24c131) |
 | Rebuke | ![image](https://github.com/user-attachments/assets/29dee4c8-5cdf-4360-a2d9-8983221e5b17) | ![image](https://github.com/user-attachments/assets/c2c6c462-fd01-4c58-8b89-dca68958b87a) |
 | Relentless | ![image](https://github.com/user-attachments/assets/04b3c1bf-31c8-4570-8260-6de76495a753) | ![image](https://github.com/user-attachments/assets/0403dd06-5c03-4f63-a7d4-fea53d717a6f) |
