@@ -4,15 +4,15 @@ This page provides a comparison of the **Condition**, **Weight** and **Value** o
 
 **Vanilla Version:** 1.5.1.7
 
-**Hardened Version:** 0.45.0
+**Hardened Version:** 0.53.0
 
 | Name              | Vanilla Condition | Vanilla Weight | Vanilla Value | Hardened Condition | Hardened Weight | Hardened Value |
 |-------------------|-------------------:|----------------:|----------------:|---------------------:|------------------:|-----------------:|
 Tattered Sackcloth | 5 | 0 | 0 | 10 | 4 | 0
-Sackcloth | 10 | 0 | 20 | 20 | 4 | 30
+Sackcloth | 10 | 0 | 20 | 20 | 3 | 30
 Leather Wraps | 20 | 0 | 40 | 20 | 4 | 30
 Linen Tunic | 20 | 0 | 45 | 20 | 3 | 45
-Cloth Sash | 20 | 0 | 40 | 20 | 2 | 40
+Cloth Sash | 20 | 0 | 40 | 20 | 3 | 40
 Monk's Robe | 20 | 0 | 45 | 30 | 5 | 50
 Noble Tunic | 20 | 0 | 100 | 30 | 2 | 100
 Wizard's Robe | 20 | 0 | 60 | 30 | 1 | 150
