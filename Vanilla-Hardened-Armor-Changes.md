@@ -9,7 +9,7 @@ This page provides a comparison of the **Condition**, **Weight** and **Value** o
 | Name              | Vanilla Condition | Vanilla Weight | Vanilla Value | Hardened Condition | Hardened Weight | Hardened Value |
 |-------------------|-------------------:|----------------:|----------------:|---------------------:|------------------:|-----------------:|
 Tattered Sackcloth | 5 | 0 | 0 | 10 | 4 | 0
-Sackcloth | 10 | 0 | 20 | 20 | 3 | 30
+Sackcloth | 10 | 0 | 20 | 20 | 4 | 30
 Leather Wraps | 20 | 0 | 40 | 20 | 4 | 30
 Linen Tunic | 20 | 0 | 45 | 20 | 3 | 45
 Cloth Sash | 20 | 0 | 40 | 20 | 3 | 40
