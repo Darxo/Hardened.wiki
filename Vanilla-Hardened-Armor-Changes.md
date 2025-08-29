@@ -37,7 +37,7 @@ Leather Nomad Robe | 65 | 7 | 140 | 70 | 8 | 150
 Reinforced Animal Hide Armor | 65 | 7 | 120 | 70 | 11 | 120
 Blotched Gambedson | 70 | 8 | 160 | 70 | 10 | 130
 Linothorax | 75 | 7 | 180 | 80 | 9 | 200
-Occult Robes | 75 | 7 | 190 | 70 | 7 | 300
+Occult Robes | 75 | 7 | 190 | 80 | 7 | 400
 Scrap Metal Armor | 75 | 8 | 130 | 80 | 12 | 150
 Padded Leather | 80 | 8 | 200 | 80 | 10 | 180
 Stiched Nomad Armor | 80 | 8 | 200 | 80 | 9 | 200
@@ -58,12 +58,12 @@ Robes of Divination | 125 | 9 | 1200 | 135 | 9 | 1200
 Mail Shirt | 130 | 14 | 650 | 150 | 18 | 800
 Mail with Lamellar Plating | 135 | 15 | 750 | 160 | 18 | 850
 Ancient Beastplate | 135 | 22 | 900 |   |   |  
-Leather Scale Armor | 140 | 16 | 800 | 140 | 15 | 800
+Leather Scale Armor | 140 | 16 | 800 | 140 | 17 | 650
 Rugged Scale Armor | 140 | 18 | 550 |   |   |  
 Adorned Mail Shirt | 150 | 16 | 1050 |   |   |  
-Mail Hauberk | 150 | 18 | 1000 | 170 | 21 | 1000
+Mail Hauberk | 150 | 18 | 1000 | 170 | 19 | 1300
 Noble Mail | 160 | 15 | 2500 | 135 | 12 | 2000
-Light Scale Armor | 170 | 21 | 1300 | 170 | 19 | 1300
+Light Scale Armor | 170 | 21 | 1300 | 170 | 21 | 1000
 Heavy Iron Armor | 170 | 24 | 700 | 170 | 24 | 1000
 Decayed Reinforced Mail Hauberk | 170 | 26 | 1000 |   |   |  
 Ancient Plated Mail Hauberk | 180 | 22 | 2000 |   |   |  
