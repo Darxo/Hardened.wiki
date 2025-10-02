@@ -19,6 +19,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Bone Breaker | ![image](https://github.com/user-attachments/assets/977b2eca-e462-4b19-97fd-fce14655bfc0) | ![image](https://github.com/user-attachments/assets/bccb6c28-8478-469c-bd9d-1656c2ef90fb) |
 | Bow Mastery | ![image](https://github.com/user-attachments/assets/02afaceb-1ccb-4abc-a59a-313733bf65eb) | ![image](https://github.com/user-attachments/assets/08c97dc9-5d57-4278-a218-c1931ccaf573) |
 | Bullseye | ![image](https://github.com/user-attachments/assets/5f2ed637-3033-4121-b9d5-ee9e7d85d947) | ![image](https://github.com/user-attachments/assets/1ee28c42-01f3-44c4-8a39-d85b714d0803) |
+| Bully | TODO | <img width="256" height="236" alt="image" src="https://github.com/user-attachments/assets/dedd94a9-4585-456f-acc5-5a5e311e834c" /> |
 | Brawny | ![image](https://github.com/user-attachments/assets/6c35e590-64e0-43f8-818d-327e34926757) | ![image](https://github.com/user-attachments/assets/1d4db1d2-22e7-4a64-8791-0fc138a0bbfa) |
 | Bulwark | ![image](https://github.com/user-attachments/assets/fcd3e4cf-ff74-4146-8005-97cded50db07) | ![image](https://github.com/user-attachments/assets/e0b4e1a4-2f76-445a-a9b2-8e2d79df5f11) |
 | Cleaver Mastery | <img width="253" height="366" alt="image" src="https://github.com/user-attachments/assets/1c0bef60-ce1e-4b14-8a2c-c72a074aa277" /> | ![image](https://github.com/user-attachments/assets/8801762d-345c-4863-a19e-e66298ac6759) |
