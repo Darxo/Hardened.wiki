@@ -34,7 +34,7 @@ These mods should be in anyones modlist when playing an overhaul mod
 
 # Recommended 
 
-These are many of the mods that I personally play with and suggest you to
+These are many of the mods that I personally play with and suggest you to too
 
 ## Gameplay impacting
 
