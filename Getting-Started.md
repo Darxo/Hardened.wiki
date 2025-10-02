@@ -20,7 +20,7 @@
 
 # Minimal Setup
 
-- [Install Reforged with all its requirements](https://github.com/Battle-Modders/mod-reforged/wiki/Installation-Guide)
+- [Install Reforged with all its Requirements](https://github.com/Battle-Modders/mod-reforged/wiki/Installation-Guide)
 - Download the .zip file from the [latest Hardene Release](https://github.com/Darxo/Hardened/releases/latest)﻿ and move it into your data folder
 
 # Highly Recommended Mods
