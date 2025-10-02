@@ -59,8 +59,9 @@ These are non-gameplay impacting mods that I use and also recommend, but which a
 - [Vision Radius](https://www.nexusmods.com/battlebrothers/mods/487)
 - [Weapon Math](https://www.nexusmods.com/battlebrothers/mods/559)
 
-## Notable Mentions
+# Notable Mentions
 
+## Other Mods I use
 These are mods that I use myself but which I do not recommend as much as the ones above
 - [End's Inventory Management Overhaul](https://www.nexusmods.com/battlebrothers/mods/239) is useful for the smart loot. But the auto-repair feature is not useful
 - [Player Hideout](https://www.nexusmods.com/battlebrothers/mods/624) is a low-power alternative to **Stronghold** but it still may be considered too cheesy or not in the spirit of the game for some people
@@ -69,7 +70,7 @@ These are mods that I use myself but which I do not recommend as much as the one
 
 ## Not my taste
 I don't use these mods as they are not up my taste and warp the balance of Hardened too much. 
-But want to still mention them as they are fan-favorites and might be up to someone else's taste:
+But want to still mention them as they are fan-favorites and someone else might like them or need them to make Hardened digestible.
 - [Stronghold](https://www.nexusmods.com/battlebrothers/mods/324)
 - [Bro Studio](https://www.nexusmods.com/battlebrothers/mods/677) allows you to bring back veteran perks as desired
 - [Clever Recruiter](https://www.nexusmods.com/battlebrothers/mods/549)
