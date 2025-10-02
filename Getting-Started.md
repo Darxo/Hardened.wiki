@@ -1,0 +1,63 @@
+# Getting Started 
+
+## What you need to know
+
+- This is a Submod of Reforged, so you need to [install Reforged](https://github.com/Battle-Modders/mod-reforged/wiki/Installation-Guide) first
+- This mod is primarily available [here on Github](https://github.com/Darxo/Hardened)﻿
+  - This allows me to deliver updates and fixes quicker
+  - Once downloaded you will be able to keep up-to-date via the MSU update notifications ingame
+    - You can also book-mark the [releases/latest page](https://github.com/Darxo/Hardened/releases/latest)﻿, as it will always point to the latest release
+- You can add or remove Hardened at any time on existing savegames 
+  - This is useful, when comparing changes or debugging an issue you are encountering (which mod is causing it)
+  - The severe changes to perks may result in bricked builds (until you switch back)
+    - Also Perk Groups can't be identified correctly anymore on already generated characters (until you switch back)
+- You will potentially encounter more bugs and mod incompatibilities than with regular Reforged
+  - That is because this is a solo-project, there are less eyes reviewing and discussing implementations
+- This mod is roughly 50% harder than Reforged
+  - Don't expect to cruise through it on the same difficulty settings you use in base Reforged
+- If you come from Vanilla and are interested in this mod I recommend starting directly with it
+  - That way you don't have to re-learn most mechanics and perks
+  - Also the mechanics and perks in this mod should be easier to learn in the first place
+  - Unfortunately there is no complete documentation of every change, when jumping Vanilla -> Hardened. Instead you need to refer to [Reforged Playerhandbook](https://docs.google.com/spreadsheets/d/1wEC4dwwHwStwMFcYDN5xDkaCJiOBZf43kf-_gGHMZOY)﻿ and then the [Hardened Changelist](https://github.com/Darxo/Hardened/blob/develop/README.md)
+
+## Minimal Setup
+
+- 1. [Install Reforged with all its requirements](https://github.com/Battle-Modders/mod-reforged/wiki/Installation-Guide)
+- 2. Download the .zip file from the [latest Hardene Release](https://github.com/Darxo/Hardened/releases/latest)﻿ and move it into your data folder
+
+## Highly Recommended Mods
+
+These mods should be in anyones modlist when playing an overhaul mod
+- [Swifter](https://www.nexusmods.com/battlebrothers/mods/542)
+- [Configurable Pause](https://www.nexusmods.com/battlebrothers/mods/731)
+- [Extra Keybinds](https://www.nexusmods.com/battlebrothers/mods/550)
+- [Plan your perks](https://www.nexusmods.com/battlebrothers/mods/452)
+- [More Autosave Slots](https://www.nexusmods.com/battlebrothers/mods/389)
+
+## Recommended 
+
+These are many of the mods that I personally play with and suggest you to
+
+### Gameplay impacting
+
+These mods add content or impact the gameplay otherwise. According to my taste and vision they should be installed alongside Hardened as Hardened is designed and balanced around those mods
+
+- [Line of Sight Fix](https://www.nexusmods.com/battlebrothers/mods/796)
+- [Prepare for Battle](https://www.nexusmods.com/battlebrothers/mods/557)
+- [Crock Pot](https://github.com/Darxo/Crock_Pot)
+- [Poise System](https://github.com/Battle-Modders/Poise-System)
+- [Turn it in](https://www.nexusmods.com/battlebrothers/mods/347)
+
+### Quality of Life
+
+These are non-gameplay impacting mods that I use and also recommend, but which are not as essential as the five highly recommended mods 
+- [Contract Colors](https://www.nexusmods.com/battlebrothers/mods/619)
+- [End's colored Rumors](https://www.nexusmods.com/battlebrothers/mods/373)
+- [Mirrored Items](https://github.com/Darxo/Mirrored-Items)
+- [Morale Check Log](https://www.nexusmods.com/battlebrothers/mods/663)
+- [Smaller Item Slots](https://www.nexusmods.com/battlebrothers/mods/605)
+- [Unrecognized UI](https://www.nexusmods.com/battlebrothers/mods/608)
+- [Vision Radius](https://www.nexusmods.com/battlebrothers/mods/487)
+- [Weapon Math](https://www.nexusmods.com/battlebrothers/mods/559)
+
+### Notable Mentions
