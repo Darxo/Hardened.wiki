@@ -95,7 +95,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Underdog | ![image](https://github.com/user-attachments/assets/335655cf-cfa3-43ac-8b6b-57cc74268d95) | ![image](https://github.com/user-attachments/assets/0a7b8e7d-78c2-4144-9bc1-8b8c96336fe1) |
 | Unstoppable | ![image](https://github.com/user-attachments/assets/a83ee151-7541-45be-8d0f-6470fe80153d) | ![image](https://github.com/user-attachments/assets/48b3f4c5-195e-4a9a-8c41-7faa10120a28) |
 | Vanquisher | ![image](https://github.com/user-attachments/assets/d848243d-31f1-458f-bb55-7677686ef58f) | ![image](https://github.com/user-attachments/assets/cc98e50b-5465-4082-ac04-fdec281a312f) |
-| Vigorous Assault | ![image](https://github.com/user-attachments/assets/2ba22b9d-9278-4fa4-b255-b9ff64e74f4e) | ![image](https://github.com/user-attachments/assets/fdf5ce9a-92c4-4045-afa4-d3e24faf6d84) |
+| Vigorous Assault | ![image](https://github.com/user-attachments/assets/2ba22b9d-9278-4fa4-b255-b9ff64e74f4e) | <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/97cbbcc4-dc16-4c8f-bff1-60c2538de020" /> |
 | Weapon Master | ![image](https://github.com/user-attachments/assets/242eaa8b-fc3a-4070-b5d0-e2337815d831) | ![image](https://github.com/user-attachments/assets/ec2a27f6-17f1-4fb2-aba3-cfe392f1c990) |
 | Wears It Well | ![image](https://github.com/user-attachments/assets/53b64b30-1508-42df-afcc-7b2cdc7f5423) | ![image](https://github.com/user-attachments/assets/d2a0efde-544a-44aa-bfe3-adaec84ee5d8) |
 | Wears Them Down (Enemy Only) | ![image](https://github.com/user-attachments/assets/2086c2ff-8b73-4323-adb4-4388b4012083) | ![image](https://github.com/user-attachments/assets/f9555dce-2039-4e39-bd94-55d1ae222b31) |
