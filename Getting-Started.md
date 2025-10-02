@@ -1,6 +1,4 @@
-# Getting Started 
-
-## What you need to know
+# What you need to know
 
 - This is a Submod of Reforged, so you need to [install Reforged](https://github.com/Battle-Modders/mod-reforged/wiki/Installation-Guide) first
 - This mod is primarily available [here on Github](https://github.com/Darxo/Hardened)﻿
@@ -20,12 +18,12 @@
   - Also the mechanics and perks in this mod should be easier to learn in the first place
   - Unfortunately there is no complete documentation of every change, when jumping Vanilla -> Hardened. Instead you need to refer to [Reforged Playerhandbook](https://docs.google.com/spreadsheets/d/1wEC4dwwHwStwMFcYDN5xDkaCJiOBZf43kf-_gGHMZOY)﻿ and then the [Hardened Changelist](https://github.com/Darxo/Hardened/blob/develop/README.md)
 
-## Minimal Setup
+# Minimal Setup
 
 - 1. [Install Reforged with all its requirements](https://github.com/Battle-Modders/mod-reforged/wiki/Installation-Guide)
 - 2. Download the .zip file from the [latest Hardene Release](https://github.com/Darxo/Hardened/releases/latest)﻿ and move it into your data folder
 
-## Highly Recommended Mods
+# Highly Recommended Mods
 
 These mods should be in anyones modlist when playing an overhaul mod
 - [Swifter](https://www.nexusmods.com/battlebrothers/mods/542)
@@ -34,11 +32,11 @@ These mods should be in anyones modlist when playing an overhaul mod
 - [Plan your perks](https://www.nexusmods.com/battlebrothers/mods/452)
 - [More Autosave Slots](https://www.nexusmods.com/battlebrothers/mods/389)
 
-## Recommended 
+# Recommended 
 
 These are many of the mods that I personally play with and suggest you to
 
-### Gameplay impacting
+## Gameplay impacting
 
 These mods add content or impact the gameplay otherwise. According to my taste and vision they should be installed alongside Hardened as Hardened is designed and balanced around those mods
 
@@ -48,11 +46,12 @@ These mods add content or impact the gameplay otherwise. According to my taste a
 - [Poise System](https://github.com/Battle-Modders/Poise-System)
 - [Turn it in](https://www.nexusmods.com/battlebrothers/mods/347)
 
-### Quality of Life
+## Quality of Life
 
 These are non-gameplay impacting mods that I use and also recommend, but which are not as essential as the five highly recommended mods 
 - [Contract Colors](https://www.nexusmods.com/battlebrothers/mods/619)
 - [End's colored Rumors](https://www.nexusmods.com/battlebrothers/mods/373)
+- [Location Browser](https://www.nexusmods.com/battlebrothers/mods/706)
 - [Mirrored Items](https://github.com/Darxo/Mirrored-Items)
 - [Morale Check Log](https://www.nexusmods.com/battlebrothers/mods/663)
 - [Smaller Item Slots](https://www.nexusmods.com/battlebrothers/mods/605)
@@ -60,4 +59,17 @@ These are non-gameplay impacting mods that I use and also recommend, but which a
 - [Vision Radius](https://www.nexusmods.com/battlebrothers/mods/487)
 - [Weapon Math](https://www.nexusmods.com/battlebrothers/mods/559)
 
-### Notable Mentions
+## Notable Mentions
+
+These are mods that I use myself but which I do not recommend as much as the ones above
+- [End's Inventory Management Overhaul](https://www.nexusmods.com/battlebrothers/mods/239) is useful for the smart loot. But the auto-repair feature is not useful
+- [Player Hideout](https://www.nexusmods.com/battlebrothers/mods/624) is a low-power alternative to **Stronghold** but it still may be considered too cheesy or not in the spirit of the game for some people
+- [Dev Console](https://www.nexusmods.com/battlebrothers/mods/380) allows enabling of debug mod and entering of any code for quick testing or for unbricking yourself, if you know what you are doing
+- [BIG FONTS MOD](https://www.nexusmods.com/battlebrothers/mods/182) replaces some/most text font in the game with a bigger, supposedly easier to read, font
+
+## Not my taste
+I don't use these mods as they are not up my taste and warp the balance of Hardened too much. 
+But want to still mention them as they are fan-favorites and might be up to someone else's taste:
+- [Stronghold](https://www.nexusmods.com/battlebrothers/mods/324)
+- [Bro Studio](https://www.nexusmods.com/battlebrothers/mods/677) allows you to bring back veteran perks as desired
+- [Clever Recruiter](https://www.nexusmods.com/battlebrothers/mods/549)
