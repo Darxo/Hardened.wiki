@@ -38,7 +38,8 @@ These are many of the mods that I personally play with and suggest you to
 
 ## Gameplay impacting
 
-These mods add content or impact the gameplay otherwise. According to my taste and vision they should be installed alongside Hardened as Hardened is designed and balanced around those mods
+These optional mods add content or impact the gameplay otherwise and make Hardened more complete, as I passively design and balance Hardened around their existence.
+They might eventually become requirements of Hardened or their feature-set will be integrated.
 
 - [Line of Sight Fix](https://www.nexusmods.com/battlebrothers/mods/796)
 - [Prepare for Battle](https://www.nexusmods.com/battlebrothers/mods/557)
@@ -48,7 +49,7 @@ These mods add content or impact the gameplay otherwise. According to my taste a
 
 ## Quality of Life
 
-These are non-gameplay impacting mods that I use and also recommend, but which are not as essential as the five highly recommended mods 
+These are non-gameplay impacting mods that I use and also recommend, but which are not as essential as the five highly recommended mods above:
 - [Contract Colors](https://www.nexusmods.com/battlebrothers/mods/619)
 - [End's colored Rumors](https://www.nexusmods.com/battlebrothers/mods/373)
 - [Location Browser](https://www.nexusmods.com/battlebrothers/mods/706)
@@ -63,14 +64,14 @@ These are non-gameplay impacting mods that I use and also recommend, but which a
 
 ## Other Mods I use
 These are mods that I use myself but which I do not recommend as much as the ones above
-- [End's Inventory Management Overhaul](https://www.nexusmods.com/battlebrothers/mods/239) is useful for the smart loot. But the auto-repair feature is not useful
+- [End's Inventory Management Overhaul](https://www.nexusmods.com/battlebrothers/mods/239) is useful for the smart loot. But the auto-repair feature is counter-productive because of the repair-nerf in Hardened
 - [Player Hideout](https://www.nexusmods.com/battlebrothers/mods/624) is a low-power alternative to **Stronghold** but it still may be considered too cheesy or not in the spirit of the game for some people
 - [Dev Console](https://www.nexusmods.com/battlebrothers/mods/380) allows enabling of debug mod and entering of any code for quick testing or for unbricking yourself, if you know what you are doing
-- [BIG FONTS MOD](https://www.nexusmods.com/battlebrothers/mods/182) replaces some/most text font in the game with a bigger, supposedly easier to read, font
+- [BIG FONTS MOD](https://www.nexusmods.com/battlebrothers/mods/182) replaces some/most text font in the game with a bigger, easier to read font
 
 ## Not my taste
 I don't use these mods as they are not up my taste and warp the balance of Hardened too much. 
-But want to still mention them as they are fan-favorites and someone else might like them or need them to make Hardened digestible.
+But I want to still mention them as they are fan-favorites and someone else might like them or need them to make Hardened digestible.
 - [Stronghold](https://www.nexusmods.com/battlebrothers/mods/324)
 - [Bro Studio](https://www.nexusmods.com/battlebrothers/mods/677) allows you to bring back veteran perks as desired
 - [Clever Recruiter](https://www.nexusmods.com/battlebrothers/mods/549)
