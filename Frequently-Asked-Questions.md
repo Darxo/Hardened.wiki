@@ -1,0 +1,13 @@
+# How exactly is Hardened harder than Reforged?
+- The majority of perks are nerfed
+- No more veteran perks
+- Many cheese tactics are removed
+- Reduced vision from helmets and night effect hurts player more
+- Destructable Shields hurt players more than enemies
+- Tryout is twice as expensive
+- Loot progression from enemies is slowed down (good shields/weapons come later + no attachements)
+- No more free dagger swap makes daggering more risky
+- Allies cause Crowded
+- Expert Combat difficulty has 120% resources (up from 115%). Expert Economic Difficulty reduces Contract pay by -20% (down from -10%
+- Twice as much medicine is used to treat injuries
+- World parties no longer show exact party size
