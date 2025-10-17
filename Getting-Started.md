@@ -26,6 +26,7 @@
 # Highly Recommended Mods
 
 These mods should be in anyones modlist when playing an overhaul mod
+- [Modding Script Hooks](https://www.nexusmods.com/battlebrothers/mods/42) (not the same as Modern Hooks) is still required for many current and older mods
 - [Swifter](https://www.nexusmods.com/battlebrothers/mods/542)
 - [Configurable Pause](https://www.nexusmods.com/battlebrothers/mods/731)
 - [Extra Keybinds](https://www.nexusmods.com/battlebrothers/mods/550)
