@@ -11,3 +11,4 @@ Welcome to the Hardened wiki!
 - [Armor Changed](https://github.com/Darxo/Hardened/wiki/Vanilla-Hardened-Armor-Changes)
 - [Patched Vanilla Cheese & Exploits](https://github.com/Darxo/Hardened/wiki/Patched-Vanilla-Cheese-&-Exploits)
 
+# [Frequently Asked Questions](https://github.com/Darxo/Hardened/wiki/Frequently-Asked-Questions)
