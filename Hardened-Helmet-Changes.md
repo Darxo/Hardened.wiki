@@ -50,7 +50,7 @@ Leather Helmet | 105 | 6 | -1 | 320 | 100 | 7 | -1 | 200
 Heavy Mail Coif | 110 | 5 | 0 | 375 | 120 | 7 | -1 | 600
 Padded Dented Nasal Helmet | 110 | 7 | -1 | 350 | 120 | 7 | -2 | 350
 Kettle hat | 115 | 6 | -1 | 450 | 130 | 8 | -1 | 500
-Sallet Helmet | 120 | 5 | 0 | 1200 | 120 | 7 | 0 | 1200
+Sallet Helmet | 120 | 5 | 0 | 1200 | 120 | 7 | 0 | 2000
 Masked Kettle Helmet | 120 | 6 | -2 | 550 | 140 | 8 | -3 | 500
 Flat Top Helmet | 125 | 7 | -1 | 500 | 160 | 10 | -2 | 800
 Nomad Reinforced Helmet | 125 | 8 | -1 | 450 | 130 | 8 | -1 | 500
