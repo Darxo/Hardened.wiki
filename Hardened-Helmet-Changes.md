@@ -4,7 +4,7 @@ This page provides a comparison of the **Condition**, **Weight**, **Vision** and
 
 # Comparison of Vanilla Helmet Stats
 - **Vanilla Version:** 1.5.1.7
-- **Hardened Version:** 0.50.0
+- **Hardened Version:** 1.3.0
 
 | Name  | Old Condition | Old Weight | Old Vision | Old Value | New Condition | New Weight | New Vision | New Value |
 |-------|----------:|-------:|-------:|------:|----------:|-------:|-------:|------:|
@@ -100,7 +100,7 @@ Decorated Full Helm | 320 | 21 | -3 | 4000 | 300 | 23 | -3 | 5000
 # Comparison Reforged Helmet Stats
 
 - **Reforged Version:** 0.7.15
-- **Hardened Version:** 0.50.0
+- **Hardened Version:** 1.3.0
 
 | Name  | Old Condition | Old Weight | Old Vision | Old Value | New Condition | New Weight | New Vision | New Value |
 |-------|----------:|-------:|-------:|------:|----------:|-------:|-------:|------:|
