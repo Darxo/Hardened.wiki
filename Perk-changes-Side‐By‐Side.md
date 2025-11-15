@@ -2,7 +2,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 - Only the visuals of changed perks are shown, so some context or description changes may be missing. 
 - The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
 
-| Name       | Reforged (0.7.16) | Hardened (1.0.0) |
+| Name       | Reforged (0.7.16) | Hardened (1.4.0) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Angler | ![image](https://github.com/user-attachments/assets/54dca92a-0c7f-42c9-b3e7-61b30a6d5412) | ![image](https://github.com/user-attachments/assets/f7c574f2-5437-4337-ae0a-65a8681a16d5) |
 | Anticipation | ![image](https://github.com/user-attachments/assets/b19b6bec-924f-486a-902d-22115981719f) | ![image](https://github.com/user-attachments/assets/c9c7d6ff-681c-4409-bcac-40f1b693158b) |
@@ -18,7 +18,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Bolster | ![image](https://github.com/user-attachments/assets/351c71dc-978e-43bd-a209-fa9130aee3b1) | ![image](https://github.com/user-attachments/assets/ab0fc61e-a47c-4ba2-94c1-108676af4717) |
 | Bone Breaker | ![image](https://github.com/user-attachments/assets/977b2eca-e462-4b19-97fd-fce14655bfc0) | ![image](https://github.com/user-attachments/assets/bccb6c28-8478-469c-bd9d-1656c2ef90fb) |
 | Bow Mastery | ![image](https://github.com/user-attachments/assets/02afaceb-1ccb-4abc-a59a-313733bf65eb) | ![image](https://github.com/user-attachments/assets/08c97dc9-5d57-4278-a218-c1931ccaf573) |
-| Bullseye | ![image](https://github.com/user-attachments/assets/5f2ed637-3033-4121-b9d5-ee9e7d85d947) | ![image](https://github.com/user-attachments/assets/1ee28c42-01f3-44c4-8a39-d85b714d0803) |
+| Bullseye | ![image](https://github.com/user-attachments/assets/5f2ed637-3033-4121-b9d5-ee9e7d85d947) | <img width="255" height="183" alt="image" src="https://github.com/user-attachments/assets/6afb9319-495f-4d60-955e-5b21a117696f" /> |
 | Bully | <img width="257" height="221" alt="image" src="https://github.com/user-attachments/assets/5478a6fe-2fa4-436d-b19c-7b66908d1252" /> | <img width="256" height="236" alt="image" src="https://github.com/user-attachments/assets/dedd94a9-4585-456f-acc5-5a5e311e834c" /> |
 | Brawny | ![image](https://github.com/user-attachments/assets/6c35e590-64e0-43f8-818d-327e34926757) | ![image](https://github.com/user-attachments/assets/1d4db1d2-22e7-4a64-8791-0fc138a0bbfa) |
 | Bulwark | ![image](https://github.com/user-attachments/assets/fcd3e4cf-ff74-4146-8005-97cded50db07) | ![image](https://github.com/user-attachments/assets/e0b4e1a4-2f76-445a-a9b2-8e2d79df5f11) |
@@ -98,7 +98,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Unstoppable | ![image](https://github.com/user-attachments/assets/a83ee151-7541-45be-8d0f-6470fe80153d) | ![image](https://github.com/user-attachments/assets/48b3f4c5-195e-4a9a-8c41-7faa10120a28) |
 | Vanquisher | ![image](https://github.com/user-attachments/assets/d848243d-31f1-458f-bb55-7677686ef58f) | ![image](https://github.com/user-attachments/assets/cc98e50b-5465-4082-ac04-fdec281a312f) |
 | Vigorous Assault | ![image](https://github.com/user-attachments/assets/2ba22b9d-9278-4fa4-b255-b9ff64e74f4e) | <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/97cbbcc4-dc16-4c8f-bff1-60c2538de020" /> |
-| Weapon Master | <img width="256" height="344" alt="image" src="https://github.com/user-attachments/assets/3d3089e6-b0dd-4318-9079-4c10a8b93cc7" /> | ![image](https://github.com/user-attachments/assets/ec2a27f6-17f1-4fb2-aba3-cfe392f1c990) |
+| Weapon Master | <img width="256" height="344" alt="image" src="https://github.com/user-attachments/assets/3d3089e6-b0dd-4318-9079-4c10a8b93cc7" /> | <img width="255" height="309" alt="image" src="https://github.com/user-attachments/assets/396c6dc2-71b0-4a1b-90b1-f7d967979248" /> |
 | Wears It Well | ![image](https://github.com/user-attachments/assets/53b64b30-1508-42df-afcc-7b2cdc7f5423) | ![image](https://github.com/user-attachments/assets/d2a0efde-544a-44aa-bfe3-adaec84ee5d8) |
 | Wears Them Down (Enemy Only) | ![image](https://github.com/user-attachments/assets/2086c2ff-8b73-4323-adb4-4388b4012083) | ![image](https://github.com/user-attachments/assets/f9555dce-2039-4e39-bd94-55d1ae222b31) |
 | Whirling Death | ![image](https://github.com/user-attachments/assets/b8b4a1b0-9057-4278-afc6-6e66547b2704) | ![WhirlingDeath](https://github.com/user-attachments/assets/cf9d5d22-bc57-46a7-80dc-041ee4c90c37) |
