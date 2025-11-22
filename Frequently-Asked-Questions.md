@@ -2,7 +2,6 @@
 - The majority of perks are nerfed
 - No more veteran perks
 - Many cheese tactics are removed
-- Reduced vision from helmets and night effect hurts player more
 - Destructable Shields hurt players more than enemies
 - Tryout is twice as expensive
 - Loot progression from enemies is slowed down (good shields/weapons come later + no attachements)
