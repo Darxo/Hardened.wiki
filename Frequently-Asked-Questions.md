@@ -10,3 +10,11 @@
 - Expert Combat difficulty has 120% resources (up from 115%). Expert Economic Difficulty reduces Contract pay by -20% (down from -10%)
 - Twice as much medicine is used to treat injuries
 - World parties no longer show exact party size
+
+# How does Hardened deal with "Chain Routing"?
+Reforged addresses the morale check from deaths (chain routing) the following ways:
+- When an ally starts fleeing, and you get morale checked, you gain +1 Resolve for each ally on the battlefield, during that check
+Hardened disables that Reforged mechanic and employs these changes to combat chain routing (among other things)
+- You can only receive 1 negative morale check per turn from allies going fleeing
+- You only receive negative morale checks from fleeing allies if you can see them
+- Negative morale no longer reduces Resolve
