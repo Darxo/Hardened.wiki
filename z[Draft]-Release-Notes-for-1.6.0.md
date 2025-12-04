@@ -23,7 +23,7 @@
 
 ## Settlement Spawn Rework
 - Large Forts and Large Settlements now need a distance of 22 Tiles between each other (up from 12)
-- Medium Forts and Medium Settlements and Small Forts now need a distance of 14 Tiles between each other (up from 12)
+- Medium Forts, Medium Settlements and Small Forts now need a distance of 14 Tiles between each other (up from 12)
 - Small Settlements now need a distance of 10 Tiles between each other (down from 12)
 - During Map Generation: City States are now placed first, followed by Large Forts and Large Settlements, followed by Medium Forts and Medium Settlements, followed by Small Forts and Small Settlements, followed by any other settlements. As a result, larger settlements are more evenly spread out across the map, while smaller settlements fill the gaps
 
