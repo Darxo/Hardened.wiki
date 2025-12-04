@@ -29,32 +29,33 @@
 
 ## Other Locations
 - Unique Locations that are not invisible now always have a VisibilityMult of 1.0, no matter what tile they are standing on, causing you to always discover them when they enter your field of view
-- The attached locations **Barracks**, **Militia Barracks**, **Southern Militia Barracks**, **Wooden Watchtower**, **Stone Watchtower** and **Southern Stone Watchtower** are now attackable. They drop supplies and may also contain named items
-- Bandit Hideouts now have 100 Resources (up from 80)
-- Bandit Camps now have 200 Resources (up from 180)
-- Bandit Forts now have 250 Resources (down from 300)
-- Barbarian Shelters now have 120 Resources (up from 80)
-- Barbarian Camps now have 240 Resources (up from 200)
-- Barbarian Sancutaries now have 300 Resources (down from 325)
-- Goblin Hideouts now have 120 Resources (up from 80)
-- Goblin Camps now have 180 Resources (up from 150)
-- Goblin Outposts now have 240 Resources (up from 200)
-- Goblin Ruins now have 180 Resources (up from 150)
-- Goblin Settlements now have 300 Resources (down from 350)
-- Nomad Tents now have 100 Resources (up from 70)
-- Nomad Hidden Camps now have 200 Resources (up from 180)
-- Nomad Tent Cities now have 250 Resources (down from 300)
-- Orc Hideouts now have 140 Resources (up from 120)
-- Orc Caves now have 210 Resources (up from 150)
-- Orc Ruins now have 210 Resources (up from 150)
-- Orc Camps now have 280 Resources (up from 225)
-- Orc Camps now have 280 Resources (up from 225)
-- Undead Mass Graves now have 240 Resources (up from 200)
-- Undead Buried Castles now have 300 Resources (down from 350). They can now spawn up to 15 tiles from the nearest settlement (down from 20) and can spawn now also spawn on steppe and desert
-- Undead Ruins spawning in the Desert now have 180 Resources (up from 150)
-- Undead Hideouts now have 100 Resources (up from 80)
-- Undead Graveyards now have 150 Resources (down from 120)
-- Undead Necromancer Lairs now have 200 Resources (down from 120)
+- The attached locations **Barracks** (350 Resources), **Militia Barracks** (200 Resources), **Southern Militia Barracks** (350 Resources), **Wooden Watchtower** (210 Resources), **Stone Watchtower** (280 Resources) and **Southern Stone Watchtower** (280 Resources) are now attackable. They drop supplies and may also contain named items
+- All randomly spawned locations now have standardized resources, which are then multiplied with a faction difficulty multiplier as defined in `::Hardened.Global.FactionDifficulty`. The following resources already include this difficulty multiplier:
+  - Bandit Hideouts now have 100 Resources (up from 80)
+  - Bandit Camps now have 200 Resources (up from 180)
+  - Bandit Forts now have 250 Resources (down from 300)
+  - Barbarian Shelters now have 120 Resources (up from 80)
+  - Barbarian Camps now have 240 Resources (up from 200)
+  - Barbarian Sancutaries now have 300 Resources (down from 325)
+  - Goblin Hideouts now have 120 Resources (up from 80)
+  - Goblin Camps now have 180 Resources (up from 150)
+  - Goblin Outposts now have 240 Resources (up from 200)
+  - Goblin Ruins now have 180 Resources (up from 150)
+  - Goblin Settlements now have 300 Resources (down from 350)
+  - Nomad Tents now have 100 Resources (up from 70)
+  - Nomad Hidden Camps now have 200 Resources (up from 180)
+  - Nomad Tent Cities now have 250 Resources (down from 300)
+  - Orc Hideouts now have 140 Resources (up from 120)
+  - Orc Caves now have 210 Resources (up from 150)
+  - Orc Ruins now have 210 Resources (up from 150)
+  - Orc Camps now have 280 Resources (up from 225)
+  - Orc Camps now have 280 Resources (up from 225)
+  - Undead Mass Graves now have 240 Resources (up from 200)
+  - Undead Buried Castles now have 300 Resources (down from 350). They can now spawn up to 15 tiles from the nearest settlement (down from 20) and can spawn now also spawn on steppe and desert
+  - Undead Ruins spawning in the Desert now have 180 Resources (up from 150)
+  - Undead Hideouts now have 100 Resources (up from 80)
+  - Undead Graveyards now have 150 Resources (down from 120)
+  - Undead Necromancer Lairs now have 200 Resources (down from 120)
 
 ## Enemies
 - **Noble Halberdier** now always gain **Crippling Strikes** no matter the equipped weapon. Those spawning with a **Halberd** lose **Polearm Mastery**, **Long Reach** and **Leverage** and gain **Axe Mastery** and **Dismemberment**. Those spawning with a **Polehammer** lose **Breakthrough** and gain **Full Force**
