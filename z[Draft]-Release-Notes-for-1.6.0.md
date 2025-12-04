@@ -49,7 +49,6 @@
   - Orc Caves now have 210 Resources (up from 150)
   - Orc Ruins now have 210 Resources (up from 150)
   - Orc Camps now have 280 Resources (up from 225)
-  - Orc Camps now have 280 Resources (up from 225)
   - Undead Mass Graves now have 240 Resources (up from 200)
   - Undead Buried Castles now have 300 Resources (down from 350). They can now spawn up to 15 tiles from the nearest settlement (down from 20) and can spawn now also spawn on steppe and desert
   - Undead Ruins spawning in the Desert now have 180 Resources (up from 150)
