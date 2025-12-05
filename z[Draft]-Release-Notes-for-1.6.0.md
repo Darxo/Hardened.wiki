@@ -55,6 +55,7 @@
   - Undead Hideouts now have 100 Resources (up from 80)
   - Undead Graveyards now have 150 Resources (down from 120)
   - Undead Necromancer Lairs now have 200 Resources (down from 120)
+- Increase the BuildCampTries to 3 (up from 1) increasing the odds of camps with stricter placement to be built
 
 ## Enemies
 - **Noble Halberdier** now always gain **Crippling Strikes** no matter the equipped weapon. Those spawning with a **Halberd** lose **Polearm Mastery**, **Long Reach** and **Leverage** and gain **Axe Mastery** and **Dismemberment**. Those spawning with a **Polehammer** lose **Breakthrough** and gain **Full Force**
@@ -73,7 +74,6 @@
 - Display reason when the owner of a faction loses relation with you, because you lose relation with that faction
 - Increase the duration for which the deathskull animation over a slain brother stays up
 - Improve **Turn** concept
-- Increase the BuildCampTries to 3 (up from 1) causing harder to place camps to have better odds of still appearing
 - Shorten **Reach** tooltip line on weapons
 - Improve description of Nine Lives Perk and Effect Tooltip
 - Update attached location relation color whenever settlement relation with player updates
