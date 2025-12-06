@@ -30,7 +30,7 @@
 ## Other Locations
 - Unique Locations that are not invisible now always have a VisibilityMult of 1.0, no matter what tile they are standing on, causing you to always discover them when they enter your field of view
 - The attached locations **Barracks** (350 Resources), **Militia Barracks** (200 Resources), **Southern Militia Barracks** (350 Resources), **Wooden Watchtower** (210 Resources), **Stone Watchtower** (280 Resources) and **Southern Stone Watchtower** (280 Resources) are now attackable. They drop supplies and may also contain named items
-- All randomly spawned locations now have standardized resources, which are then multiplied with a [faction difficulty multiplier](](https://docs.google.com/spreadsheets/d/1fOc6TcgiVm9P_iOyVoqwYNoXETsnuc9I_4YbblBHV18/edit?gid=1093362313#gid=1093362313)) as defined in `::Hardened.Global.FactionDifficulty`. [Visual Overview Here](https://docs.google.com/spreadsheets/d/1fOc6TcgiVm9P_iOyVoqwYNoXETsnuc9I_4YbblBHV18/edit?gid=2122483876#gid=2122483876). The following resources already include these difficulty multiplier:
+- All randomly spawned locations now have standardized resources, which are then multiplied with a [faction difficulty multiplier](https://docs.google.com/spreadsheets/d/1fOc6TcgiVm9P_iOyVoqwYNoXETsnuc9I_4YbblBHV18/edit?gid=1093362313#gid=1093362313) as defined in `::Hardened.Global.FactionDifficulty`. [Visual Overview Here](https://docs.google.com/spreadsheets/d/1fOc6TcgiVm9P_iOyVoqwYNoXETsnuc9I_4YbblBHV18/edit?gid=2122483876#gid=2122483876). The following resources already include these difficulty multiplier:
   - Bandit Hideouts now have 100 Resources (up from 80)
   - Bandit Camps now have 200 Resources (up from 180)
   - Bandit Forts now have 250 Resources (down from 300)
