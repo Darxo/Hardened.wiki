@@ -53,8 +53,7 @@
   - Undead Buried Castles now have 300 Resources (down from 350). They can now spawn up to 15 tiles from the nearest settlement (down from 20) and can now also spawn on steppe and desert
   - Undead Ruins spawning in the Desert now have 180 Resources (up from 150)
   - Undead Hideouts now have 100 Resources (up from 80)
-  - Undead Graveyards now have 150 Resources (down from 120)
-  - Undead Necromancer Lairs now have 200 Resources (down from 120)
+  - Undead Graveyards now have 150 Resources (up from 120)
 - Increase the BuildCampTries to 3 (up from 1) increasing the odds of camps with stricter placement to be built
 
 ## Enemies
