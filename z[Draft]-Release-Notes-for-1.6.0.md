@@ -61,7 +61,7 @@
 - **Orc Warriors** now cost 60 Resources (up from 55)
 
 ## AI
-- Orc Berserker now have a `EngageMultipleOpponentsMult` of 0.5, (up from -1.0) making them less likely to engage multiple enemies at a time
+- Orc Berserker now have a `EngageMultipleOpponentsMult` of 0.5, (up from -1.0) making them less likely to engage multiple enemies at a time. This might also fix some undefined choices caused by the use of a negative value
 - Improve performance of `ai_attack_bow` script
 - NPCs no longer care, if an obstacle obstructs clear line of Sight. This is already implicitely handled by the calculated hitchance anyways
 
