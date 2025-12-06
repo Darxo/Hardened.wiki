@@ -6,6 +6,7 @@
 
 ## Perks and Skills
 - **Death Dealer** now also removes all rooted effects from you, whenever you use an AoE Attack
+- Each attack with **Bolster** can now only make at most one ally confident
 - **Full Force** now also increases your Shield Damage by the same percentage
 - **Deathblow** now costs 15 Fatigue (up from 10)
 - **Demolish Armor** now deals 60% more Armor Damage (up from 45% more)
