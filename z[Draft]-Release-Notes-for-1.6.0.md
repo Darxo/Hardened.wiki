@@ -5,6 +5,7 @@
 - Base Vision for the player and all world parties is now 450 (down from 500)
 
 ## Perks and Skills
+- **Death Dealer** now also removes all rooted effects from you, whenever you use an AoE Attack
 - **Full Force** now also increases your Shield Damage by the same percentage
 - **Deathblow** now costs 15 Fatigue (up from 10)
 - **Demolish Armor** now deals 60% more Armor Damage (up from 45% more)
