@@ -22,6 +22,8 @@
 - **Thief Background** can now roll a maximum Ranged Defense of 10 (down from 13)
 
 ## Settlement Spawn Rework
+- Vastly improve likelyhood of successuly placing settlements by having each settlement consider every valid tile, instead of just 3000 random ones
+- Settlements which would spawn exactly 1 tile from a coast or ocean will now instead spawn directly next to that coast or ocean
 - Large Forts and Large Settlements now need a distance of 22 Tiles between each other (up from 12)
 - Medium Forts, Medium Settlements and Small Forts now need a distance of 14 Tiles between each other (up from 12)
 - Small Settlements now need a distance of 10 Tiles between each other (down from 12)
