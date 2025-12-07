@@ -33,8 +33,9 @@
 - Small Settlements now need a distance of 10 Tiles between each other (down from 12)
 - During Map Generation: City States are now placed first, followed by Large Forts and Large Settlements, followed by Medium Forts and Medium Settlements, followed by Small Forts and Small Settlements, followed by any other settlements. As a result, larger settlements are more evenly spread out across the map, while smaller settlements fill the gaps
 
-## Other Locations
+## Locations General
 - Unique Locations that are not invisible now always have a VisibilityMult of 1.0, no matter what tile they are standing on, causing you to always discover them when they enter your field of view
+- Resources of Settlements now scale 100% with the WorldDifficulty (up from 50% of it)
 - The attached locations **Barracks** (350 Resources), **Militia Barracks** (200 Resources), **Southern Militia Barracks** (350 Resources), **Wooden Watchtower** (210 Resources), **Stone Watchtower** (280 Resources) and **Southern Stone Watchtower** (280 Resources) are now attackable. They drop supplies and may also contain named items
 - All randomly spawned locations now have standardized resources, which are then multiplied with a [faction difficulty multiplier](https://docs.google.com/spreadsheets/d/1fOc6TcgiVm9P_iOyVoqwYNoXETsnuc9I_4YbblBHV18/edit?gid=1093362313#gid=1093362313) as defined in `::Hardened.Global.FactionDifficulty`. [Visual Overview Here](https://docs.google.com/spreadsheets/d/1fOc6TcgiVm9P_iOyVoqwYNoXETsnuc9I_4YbblBHV18/edit?gid=2122483876#gid=2122483876). The following resources already include these difficulty multiplier:
   - Bandit Hideouts now have 100 Resources (up from 80)
@@ -63,8 +64,12 @@
 - Increase the BuildCampTries to 3 (up from 1) increasing the odds of camps with stricter placement to be built
 
 ## Enemies
+- **Oathbringer** NPCs are now redesigned with Hardened perks in mind
 - **Noble Halberdier** now always gain **Crippling Strikes** no matter the equipped weapon. Those spawning with a **Halberd** lose **Polearm Mastery**, **Long Reach** and **Leverage** and gain **Axe Mastery** and **Dismemberment**. Those spawning with a **Polehammer** lose **Breakthrough** and gain **Full Force**
 - **Orc Warriors** now cost 60 Resources (up from 55)
+- **Noble Squire** now costs 35 Resources (up from 30)
+- **Militia Captain** now has 70 Melee Skill (down from 75) and 15 Melee Defense (down from 20)
+- Reanimated Humans how have 120 Hitpoints (down from 130) and 200 Stamina (up from 100)
 
 ## AI
 - Orc Berserker now have a `EngageMultipleOpponentsMult` of 0.5, (up from -1.0) making them less likely to engage multiple enemies at a time. This might also fix some undefined choices caused by the use of a negative value
