@@ -22,6 +22,9 @@
 - **Battle Axe** now deals 60-80 Damage (up from 50-70), 32 Shield Damage (up from 26), has 10 Weight (down from 14), 140% Armor Damage (up from 125%), 0% Headshot Chance (down from 5%) and costs 1200 Crowns (down from 1950). It now has the skills **Split Man**, **Round Swing** and **Split Shield** with no discount. Named **Battle Axes** will no longer appear
 - **Halberd** loses the **Polearm** weapon type, has 14 Weight (down from 16) and costs 1600 Crowns (down from 2500). It now has the skills **Strike** (same skill as **Long Axe**) and **Demolish Armor**
 - **Poleaxe** and its named versions can no longer be bought or found
+- **Pickaxe** now has 12 Weight (up from 10)
+- **Military Pick** now has 10 Weight (up from 8)
+- **Warhammer** now has 12 Weight (up from 8)
 
 ## Backgrounds
 - **Thief Background** can now roll a maximum Ranged Defense of 10 (down from 13)
@@ -69,8 +72,17 @@
 - **Noble Halberdier** now always gain **Crippling Strikes** no matter the equipped weapon. Those spawning with a **Halberd** lose **Polearm Mastery**, **Long Reach** and **Leverage** and gain **Axe Mastery** and **Dismemberment**. Those spawning with a **Polehammer** lose **Breakthrough** and gain **Full Force**
 - **Orc Warriors** now cost 60 Resources (up from 55)
 - **Noble Squire** now costs 35 Resources (up from 30)
+- **Noble Knight** now costs 70 Resources (up from 60)
+- **Anointed Knight** now costs 100 Resources (up from 80)
 - **Militia Captain** now has 70 Melee Skill (down from 75) and 15 Melee Defense (down from 20)
+- **Nomad Executioner** now has 120 Hitpoints (down from 150)
+- **Brigand Killer** now has 140 Initiative (up from 120)
 - Reanimated Humans how have 120 Hitpoints (down from 130) and 200 Stamina (up from 100)
+
+## World
+
+- Noble, Citystate and Militia World Parties now scale with the FactionDifficultyMultiplier
+- Settlement Resources are now scaled by the respective FactionDifficultyMultiplier
 
 ## AI
 - Orc Berserker now have a `EngageMultipleOpponentsMult` of 0.5, (up from -1.0) making them less likely to engage multiple enemies at a time. This might also fix some undefined choices caused by the use of a negative value
@@ -78,6 +90,12 @@
 - NPCs no longer care, if an obstacle obstructs clear line of Sight. This is already implicitely handled by the calculated hitchance anyways
 - NPCs no longer consider Rebuke twice in their decision making
 - NPCs are now 40% less likely to attack into an active Rebuke (down from 50% less). They will now ignore this penalty, if their attack could not trigger a rebuke attack
+
+## Crock Pot (only relevant, if you use that mod)
+
+- Regular Caves now have 180 Resources (up from 140)
+- Caves with larger beasts (Lindwurms, Unholds) now have 240 Resources (up from 210)
+- Witch Huts now have 280 Resources (up from 210)
 
 ## Quality of Life
 - Improve World Figures and Orientation Icons of Brigand Scoundrel, Brigand Thug, Brigand Vandal, Brigand Pillager, Brigand Outlaw and Brigand Marauder to match better with the new appearance they have
@@ -92,16 +110,20 @@
 - Shorten **Reach** tooltip line on weapons
 - Improve description of Nine Lives Perk and Effect Tooltip
 - Update attached location relation color whenever settlement relation with player updates
+- Move all commas out of hyperlinks in descriptions
 
 ## Fixes
 - Fix infinite money exploit when buying back loot items after leaving and re-entering a town
 - Fix resurrected entities rarely not gaining weapon skills and being unable to attack
+- Fix **Metzger** not mentioning, that it does not work with a Fencing Sword
 - Fix(Vanilla) noble troops spawning for a settlement faction, failing to spawn tabards during combat and glitching out
 - Fix(Vanilla) contracts rarely triggering start function multiple times
 - Fix(Vanilla) undead faction spawning zombie locations (it is the job of the zombie faction to spawn their locations)
 
 ## For Modder
+- Automatically include `_config.nut` file, if it exists in the data folder for quickly applying personalized squirrel changes
 - Add `::Hardened.Global.FactionDifficulty` table with resource multipliers for all notable factions in the game, which can be modified
+- `ContractScalingBase = 1.0` and `WorldScalingBase = 1.0` are now multiplicatively with Day/Renown scaling (instead of additively)
 - Reroll named loot whenever an attached location is repaired again
 - Add `attached_location.m.IsRaidable` which makes the attached location attackable, causes it to spawn defenders and makes it spawn a defender tooltip
 - Add `skill.m.HD_IsUnique = false`, which can be flipped to `true` to prevent skills from being added to an entity, if the same skill is already present
