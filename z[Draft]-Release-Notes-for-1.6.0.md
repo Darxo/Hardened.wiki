@@ -81,6 +81,8 @@
 ## Quality of Life
 - Improve World Figures and Orientation Icons of Brigand Scoundrel, Brigand Thug, Brigand Vandal, Brigand Pillager, Brigand Outlaw and Brigand Marauder to match better with the new appearance they have
 - Play bleed animation whenever a bleeding character takes damage from bleeding. The animation scales with the number of bleed stacks
+- Play new sound effect, when discovering a unique location on the world map
+- Play unique sound effect, when crafting potions, elixirs, oils or antidote in the taxidermist
 - Add setting (on) for showing your uncapped hitchance during combat, when it would exceed the maximum possible hitchance
 - **Undead Hideouts** now show their banner
 - Display reason when the owner of a faction loses relation with you, because you lose relation with that faction
