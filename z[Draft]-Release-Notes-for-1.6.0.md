@@ -77,7 +77,7 @@
 - Improve performance of `ai_attack_bow` script
 - NPCs no longer care, if an obstacle obstructs clear line of Sight. This is already implicitely handled by the calculated hitchance anyways
 - NPCs no longer consider Rebuke twice in their decision making
-- NPCs are now 40% less likely to attack into an active Rebuke (down from 50% less). They will now longer ignore this penalty, if their attack could not trigger a rebuke attack
+- NPCs are now 40% less likely to attack into an active Rebuke (down from 50% less). They will now ignore this penalty, if their attack could not trigger a rebuke attack
 
 ## Quality of Life
 - Improve World Figures and Orientation Icons of Brigand Scoundrel, Brigand Thug, Brigand Vandal, Brigand Pillager, Brigand Outlaw and Brigand Marauder to match better with the new appearance they have
