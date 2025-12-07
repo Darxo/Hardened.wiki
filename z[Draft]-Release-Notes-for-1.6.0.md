@@ -1,5 +1,6 @@
 ## Major Changes
-- World Difficulty now increases by 1,2% per day (up from 1%)
+- World Difficulty now increases by 1,3% per day (up from 1%) up to maximum of 400% more (up from 300% more)
+- Locations now generate their defender with 75%-100% (at random) of their available resources (just like in Vanilla), instead of always using 100% of their resources
 - Player Characters now gain 100% XP from combat (up from 85%)
 - XP Requirements for levels 7, 8, 9, 10 and 11 are increased so that you reach level 11 slightly later than before
 - Base Vision for the player and all world parties is now 450 (down from 500)
