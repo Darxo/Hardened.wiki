@@ -8,6 +8,8 @@
 - **Death Dealer** now also removes all rooted effects from you, whenever you use an AoE Attack
 - Each attack with **Bolster** can now only make at most one ally confident
 - **Full Force** now also increases your Shield Damage by the same percentage
+- **Combo** no longer counts skills you use, while it is not your turn (e.g. riposte/rebuke attacks)
+- **Unstoppable** now only grants stacks when you hit an enemy during your turn
 - **Deathblow** now costs 15 Fatigue (up from 10)
 - **Demolish Armor** now deals 60% more Armor Damage (up from 45% more)
 - **Throw Fire Bomb** now only marks tiles for impact, if they would be affected by its fire damage. You can no longer throw it on a tile, if no tiles in the impact zone would be affected
@@ -68,7 +70,8 @@
 - Orc Berserker now have a `EngageMultipleOpponentsMult` of 0.5, (up from -1.0) making them less likely to engage multiple enemies at a time. This might also fix some undefined choices caused by the use of a negative value
 - Improve performance of `ai_attack_bow` script
 - NPCs no longer care, if an obstacle obstructs clear line of Sight. This is already implicitely handled by the calculated hitchance anyways
-- NPCs are now 40% less likely to attack into an active Rebuke (down from 50% less). They will now longer ignore this penalty, if their attack could not trigger a rebuke attack.
+- NPCs no longer consider Rebuke twice in their decision making
+- NPCs are now 40% less likely to attack into an active Rebuke (down from 50% less). They will now longer ignore this penalty, if their attack could not trigger a rebuke attack
 
 ## Quality of Life
 - Improve World Figures and Orientation Icons of Brigand Scoundrel, Brigand Thug, Brigand Vandal, Brigand Pillager, Brigand Outlaw and Brigand Marauder to match better with the new appearance they have
@@ -84,6 +87,7 @@
 
 ## Fixes
 - Fix infinite money exploit when buying back loot items after leaving and re-entering a town
+- Fix resurrected entities rarely not gaining weapon skills and being unable to attack
 - Fix(Vanilla) noble troops spawning for a settlement faction, failing to spawn tabards during combat and glitching out
 - Fix(Vanilla) contracts rarely triggering start function multiple times
 - Fix(Vanilla) undead faction spawning zombie locations (it is the job of the zombie faction to spawn their locations)
@@ -92,4 +96,5 @@
 - Add `::Hardened.Global.FactionDifficulty` table with resource multipliers for all notable factions in the game, which can be modified
 - Reroll named loot whenever an attached location is repaired again
 - Add `attached_location.m.IsRaidable` which makes the attached location attackable, causes it to spawn defenders and makes it spawn a defender tooltip
+- Add `skill.m.HD_IsUnique = false`, which can be flipped to `true` to prevent skills from being added to an entity, if the same skill is already present
 - Trigger `onSpawned` for `attached_location` whenever it is assigned to a settlement
