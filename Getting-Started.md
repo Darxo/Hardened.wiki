@@ -24,9 +24,13 @@
 - [Install Reforged with all its Requirements](https://github.com/Battle-Modders/mod-reforged/wiki/Installation-Guide)
 - Download the .zip file from the [latest Hardene Release](https://github.com/Darxo/Hardened/releases/latest)﻿ and move it into your data folder
 
-# Highly Recommended Mods
+# Highly Recommended Content Mod
 
-These mods should be in anyones modlist when playing an overhaul mod
+- [Crock Pot](https://github.com/Darxo/Crock_Pot) is my Content mod for Reforged/Hardened. It contains all the content that I couldn't put into Hardened.
+
+# Highly Recommended QoL Mods
+
+These mods should be in anyones modlist when playing any overhaul mod
 - [Modding Script Hooks](https://www.nexusmods.com/battlebrothers/mods/42) (not the same as Modern Hooks) is still required for many current and older mods
 - [Swifter](https://www.nexusmods.com/battlebrothers/mods/542)
 - [Configurable Pause](https://www.nexusmods.com/battlebrothers/mods/731)
@@ -34,9 +38,9 @@ These mods should be in anyones modlist when playing an overhaul mod
 - [Plan your perks](https://www.nexusmods.com/battlebrothers/mods/452)
 - [More Autosave Slots](https://www.nexusmods.com/battlebrothers/mods/389)
 
-# Recommended 
+# Recommended
 
-These are many of the mods that I personally play with and suggest you to too
+These are many of the mods that I personally play with and suggest you to at least check out
 
 ## Gameplay impacting
 
@@ -45,7 +49,6 @@ They might eventually become requirements of Hardened or their feature-set will 
 
 - [Line of Sight Fix](https://www.nexusmods.com/battlebrothers/mods/796)
 - [Prepare for Battle](https://www.nexusmods.com/battlebrothers/mods/557)
-- [Crock Pot](https://github.com/Darxo/Crock_Pot)
 - [Turn it in](https://www.nexusmods.com/battlebrothers/mods/347)
 
 ## Quality of Life
