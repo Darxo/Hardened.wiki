@@ -1,9 +1,14 @@
 ## Major Changes
-- World Difficulty now increases by 1,3% per day (up from 1%) up to maximum of 400% more (up from 300% more)
-- Locations now generate their defender with 75%-100% (at random) of their available resources (just like in Vanilla), instead of always using 100% of their resources
+- Locations now only use randomly between 75% and 100% of their available resources to spawn defenders (just like in Vanilla), instead of always using 100% of their resources
 - Player Characters now gain 100% XP from combat (up from 85%)
 - XP Requirements for levels 7, 8, 9, 10 and 11 are increased so that you reach level 11 slightly later than before
 - Base Vision for the player and all world parties is now 450 (down from 500)
+
+## Difficulty Scaling
+
+- World Difficulty now increases by 1,3% per day (up from 1%) up to maximum of 400% more (up from 300% more)
+- All major factions now have a global difficulty multiplier, which scales their available resources and therefor decides how strong they are compared to each other
+  - These difficulty multiplier now influence the resources those factions have available for generating defenders in their locations and sending out world parties
 
 ## Perks and Skills
 - **Death Dealer** now also removes all rooted effects from you, whenever you use an AoE Attack
@@ -20,10 +25,13 @@
 ## Items
 - Helmets which have both a cloth and a padded variant have their cloth variant no longer spawn (instead those spawn as padded variants)
 - **Battle Axe** now deals 60-80 Damage (up from 50-70), 32 Shield Damage (up from 26), has 10 Weight (down from 14), 140% Armor Damage (up from 125%), 0% Headshot Chance (down from 5%) and costs 1200 Crowns (down from 1950). It now has the skills **Split Man**, **Round Swing** and **Split Shield** with no discount. Named **Battle Axes** will no longer appear
+- **Berserk Chain** now dealts 65-100 Damage (up from 50-100)
 - **Halberd** loses the **Polearm** weapon type, has 14 Weight (down from 16) and costs 1600 Crowns (down from 2500). It now has the skills **Strike** (same skill as **Long Axe**) and **Demolish Armor**
+- **Military Pick** now has 10 Weight (up from 8)
 - **Poleaxe** and its named versions can no longer be bought or found
 - **Pickaxe** now has 12 Weight (up from 10)
-- **Military Pick** now has 10 Weight (up from 8)
+- **Two-Handed Flail** now deals 55-90 Damage (up from 45-90) and costs 1800 Crowns (up from 1400)
+- **Two-Handed Wooden Flail** now deals 35-65 Damage (up from 30-60) and costs 600 Crowns (up from 500)
 - **Warhammer** now has 12 Weight (up from 8)
 
 ## Backgrounds
@@ -41,7 +49,7 @@
 - Unique Locations that are not invisible now always have a VisibilityMult of 1.0, no matter what tile they are standing on, causing you to always discover them when they enter your field of view
 - Resources of Settlements now scale 100% with the WorldDifficulty (up from 50% of it)
 - The attached locations **Barracks** (350 Resources), **Militia Barracks** (200 Resources), **Southern Militia Barracks** (350 Resources), **Wooden Watchtower** (210 Resources), **Stone Watchtower** (280 Resources) and **Southern Stone Watchtower** (280 Resources) are now attackable. They drop supplies and may also contain named items
-- All randomly spawned locations now have standardized resources, which are then multiplied with a [faction difficulty multiplier](https://docs.google.com/spreadsheets/d/1fOc6TcgiVm9P_iOyVoqwYNoXETsnuc9I_4YbblBHV18/edit?gid=1093362313#gid=1093362313) as defined in `::Hardened.Global.FactionDifficulty`. [Visual Overview Here](https://docs.google.com/spreadsheets/d/1fOc6TcgiVm9P_iOyVoqwYNoXETsnuc9I_4YbblBHV18/edit?gid=2122483876#gid=2122483876). The following resources already include these difficulty multiplier:
+- All non-unique world locations now have standardized resources, influenced by the aforementioned faction difficulty multipliers. [Visual Overview Here](https://docs.google.com/spreadsheets/d/1fOc6TcgiVm9P_iOyVoqwYNoXETsnuc9I_4YbblBHV18/edit?gid=2122483876#gid=2122483876). The following resources already include these difficulty multiplier:
   - Bandit Hideouts now have 100 Resources (up from 80)
   - Bandit Camps now have 200 Resources (up from 180)
   - Bandit Forts now have 250 Resources (down from 300)
@@ -68,21 +76,18 @@
 - Increase the BuildCampTries to 3 (up from 1) increasing the odds of camps with stricter placement to be built
 
 ## Enemies
-- **Oathbringer** NPCs are now redesigned with Hardened perks in mind
-- **Noble Halberdier** now always gain **Crippling Strikes** no matter the equipped weapon. Those spawning with a **Halberd** lose **Polearm Mastery**, **Long Reach** and **Leverage** and gain **Axe Mastery** and **Dismemberment**. Those spawning with a **Polehammer** lose **Breakthrough** and gain **Full Force**
-- **Orc Warriors** now cost 60 Resources (up from 55)
-- **Noble Squire** now costs 35 Resources (up from 30)
-- **Noble Knight** now costs 70 Resources (up from 60)
-- **Anointed Knight** now costs 100 Resources (up from 80)
-- **Militia Captain** now has 70 Melee Skill (down from 75) and 15 Melee Defense (down from 20)
-- **Nomad Executioner** now has 120 Hitpoints (down from 150)
 - **Brigand Killer** now has 140 Initiative (up from 120)
+- **Brigand Outlaw** can now spawn with **Two-Handed Wooden Flail**
+- **Brigand Pillager** no longer spawn with **Two-Handed Wooden Flail**
+- **Militia Captain** now has 70 Melee Skill (down from 75) and 15 Melee Defense (down from 20)
+- **Noble Anointed Knight** now costs 100 Resources (up from 80)
+- **Noble Halberdier** now always gain **Crippling Strikes** no matter the equipped weapon. Those spawning with a **Halberd** lose **Polearm Mastery**, **Long Reach** and **Leverage** and gain **Axe Mastery** and **Dismemberment**. Those spawning with a **Polehammer** lose **Breakthrough** and gain **Full Force**
+- **Noble Knight** now costs 70 Resources (up from 60)
+- **Noble Squire** now costs 35 Resources (up from 30)
+- **Nomad Executioner** now have120 Hitpoints (down from 150)
+- **Oathbringer** NPCs are now redesigned with Hardened perks in mind
+- **Orc Warriors** now have 70 Resolve (down from 80) and cost 60 Resources (up from 55)
 - Reanimated Humans how have 120 Hitpoints (down from 130) and 200 Stamina (up from 100)
-
-## World
-
-- Noble, Citystate and Militia World Parties now scale with the FactionDifficultyMultiplier
-- Settlement Resources are now scaled by the respective FactionDifficultyMultiplier
 
 ## AI
 - Orc Berserker now have a `EngageMultipleOpponentsMult` of 0.5, (up from -1.0) making them less likely to engage multiple enemies at a time. This might also fix some undefined choices caused by the use of a negative value
@@ -115,6 +120,7 @@
 ## Fixes
 - Fix infinite money exploit when buying back loot items after leaving and re-entering a town
 - Fix resurrected entities rarely not gaining weapon skills and being unable to attack
+- Fix potential cause for world NPCs sometimes fighting "invisible enemies" and producing multiple battle sites in the process
 - Fix **Metzger** not mentioning, that it does not work with a Fencing Sword
 - Fix(Vanilla) noble troops spawning for a settlement faction, failing to spawn tabards during combat and glitching out
 - Fix(Vanilla) contracts rarely triggering start function multiple times
