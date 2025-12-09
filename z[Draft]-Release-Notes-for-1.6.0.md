@@ -11,16 +11,17 @@
   - These difficulty multiplier now influence the resources those factions have available for generating defenders in their locations and sending out world parties
 
 ## Perks and Skills
+- **Combo** no longer counts skills you use, while it is not your turn (e.g. riposte/rebuke attacks)
 - **Death Dealer** now also removes all rooted effects from you, whenever you use an AoE Attack
 - Each attack with **Bolster** can now only make at most one ally confident
 - **Full Force** now also increases your Shield Damage by the same percentage
-- **Combo** no longer counts skills you use, while it is not your turn (e.g. riposte/rebuke attacks)
 - **Unstoppable** now only grants stacks when you hit an enemy during your turn
+- **Small Target** now also reduces the chance to take a hit to the head by 10%
+- **Vigorous Perk Group** loses **Decisive** and gains **Exude Confidence**
+- **Soldier Perk Group** loses **Exude Confidence** and gains **Decisive**
 - **Deathblow** now costs 15 Fatigue (up from 10)
 - **Demolish Armor** now deals 60% more Armor Damage (up from 45% more)
 - **Throw Fire Bomb** now only marks tiles for impact, if they would be affected by its fire damage. You can no longer throw it on a tile, if no tiles in the impact zone would be affected
-- **Vigorous Perk Group** loses **Decisive** and gains **Exude Confidence**
-- **Soldier Perk Group** loses **Exude Confidence** and gains **Decisive**
 
 ## Items
 - Helmets which have both a cloth and a padded variant have their cloth variant no longer spawn (instead those spawn as padded variants)
