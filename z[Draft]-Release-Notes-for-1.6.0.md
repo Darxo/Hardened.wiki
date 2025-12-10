@@ -36,9 +36,6 @@
 - **Two-Handed Wooden Flail** now deals 35-65 Damage (up from 30-60) and costs 600 Crowns (up from 500)
 - **Warhammer** now has 12 Weight (up from 8)
 
-## Backgrounds
-- **Thief Background** can now roll a maximum Ranged Defense of 10 (down from 13)
-
 ## Settlement Spawn Rework
 - Vastly improve likelyhood of successuly placing settlements by having each settlement consider every valid tile, instead of just 3000 random ones
 - Settlements which would spawn exactly 1 tile from a coast or ocean will now instead spawn directly next to that coast or ocean
@@ -106,8 +103,9 @@
 
 ## Misc Changes
 
-- **Surgeon Follower** no longer lowers the duration of injuries on your brothers and now costs 3000 Crowns (down from 3500)
 - **Phylacteries** (Sunken Library Fight) now remain visible after you discovered them once
+- **Surgeon Follower** no longer lowers the duration of injuries on your brothers and now costs 3000 Crowns (down from 3500)
+- **Thief Background** can now roll a maximum Ranged Defense of 10 (down from 13)
 
 ## Crock Pot (only relevant, if you use that mod)
 
