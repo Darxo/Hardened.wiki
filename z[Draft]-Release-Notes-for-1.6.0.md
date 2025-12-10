@@ -16,6 +16,7 @@
 - Each attack with **Bolster** can now only make at most one ally confident
 - **Full Force** now also increases your Shield Damage by the same percentage
 - **Unstoppable** now only grants stacks when you hit an enemy during your turn
+- **Throwing Mastery** now allows swapping any items for free, oncer per round, but only after you used a Throwing Attack
 - **Small Target** now also reduces the chance to take a hit to the head by 10%
 - **Vigorous Perk Group** loses **Decisive** and gains **Exude Confidence**
 - **Soldier Perk Group** loses **Exude Confidence** and gains **Decisive**
@@ -75,18 +76,24 @@
   - Undead Hideouts now have 100 Resources (up from 80)
   - Undead Graveyards now have 150 Resources (up from 120)
 - Increase the BuildCampTries to 3 (up from 1) increasing the odds of camps with stricter placement to be built
+- **Undead Faction** (skeletons + vampires) now builds up to 12 settlements by default (down from 15) and up to 17 during the undead crisis (down from 23)
 
 ## Enemies
+- **Ancient Praetorians** now spawn with a **Ancient Legionary Helmet** instead of a **Ancient Honor Guard Helmet**
 - **Brigand Killer** now has 140 Initiative (up from 120)
 - **Brigand Outlaw** can now spawn with **Two-Handed Wooden Flail**
 - **Brigand Pillager** no longer spawn with **Two-Handed Wooden Flail**
+- **Lindwurms** now cost 150 Resources (up from 120)
 - **Militia Captain** now has 70 Melee Skill (down from 75) and 15 Melee Defense (down from 20)
 - **Noble Anointed Knight** now costs 100 Resources (up from 80)
 - **Noble Halberdier** now always gain **Crippling Strikes** no matter the equipped weapon. Those spawning with a **Halberd** lose **Polearm Mastery**, **Long Reach** and **Leverage** and gain **Axe Mastery** and **Dismemberment**. Those spawning with a **Polehammer** lose **Breakthrough** and gain **Full Force**
-- **Noble Knight** now costs 70 Resources (up from 60)
-- **Noble Squire** now costs 35 Resources (up from 30)
+- **Noble Knights** now cost 70 Resources (up from 60)
+- **Noble Marshalls** lose **Crippling Strikes** and gain **Small Target**
+- **Noble Sergeants** lose **Crippling Strikes** and gain **Small Target**
+- **Noble Squires** now cost 35 Resources (up from 30)
 - **Nomad Executioner** now have120 Hitpoints (down from 150)
 - **Oathbringer** NPCs are now redesigned with Hardened perks in mind
+- **Orc Warlords** cost 100 Resources (up from 90)
 - **Orc Warriors** now have 70 Resolve (down from 80) and cost 60 Resources (up from 55)
 - Reanimated Humans how have 120 Hitpoints (down from 130) and 200 Stamina (up from 100)
 
@@ -96,6 +103,11 @@
 - NPCs no longer care, if an obstacle obstructs clear line of Sight. This is already implicitely handled by the calculated hitchance anyways
 - NPCs no longer consider Rebuke twice in their decision making
 - NPCs are now 40% less likely to attack into an active Rebuke (down from 50% less). They will now ignore this penalty, if their attack could not trigger a rebuke attack
+
+## Misc Changes
+
+- **Surgeon Follower** no longer lowers the duration of injuries on your brothers and now costs 3000 Crowns (down from 3500)
+- **Phylacteries** (Sunken Library Fight) now remain visible after you discovered them once
 
 ## Crock Pot (only relevant, if you use that mod)
 
