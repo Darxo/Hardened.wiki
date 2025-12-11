@@ -2,7 +2,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 - Only the visuals of changed perks are shown, so some context or description changes may be missing. 
 - The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
 
-| Name       | Reforged (0.7.16) | Hardened (1.4.0) |
+| Name       | Reforged (0.7.16) | Hardened (1.6.0) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Angler | ![image](https://github.com/user-attachments/assets/54dca92a-0c7f-42c9-b3e7-61b30a6d5412) | ![image](https://github.com/user-attachments/assets/f7c574f2-5437-4337-ae0a-65a8681a16d5) |
 | Anticipation | ![image](https://github.com/user-attachments/assets/b19b6bec-924f-486a-902d-22115981719f) | ![image](https://github.com/user-attachments/assets/c9c7d6ff-681c-4409-bcac-40f1b693158b) |
@@ -15,7 +15,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Bestial Vigor -> Backup Plan | ![image](https://github.com/user-attachments/assets/9deb4fea-b350-4804-b5ae-3e4b704ef8db) | ![image](https://github.com/user-attachments/assets/39e96466-018d-4e9f-a5f0-c27860f1f5c8) |
 | Between The Ribs | ![image](https://github.com/user-attachments/assets/2f0b2f1d-669d-4797-b763-6456011eed14) | <img width="256" height="274" alt="image" src="https://github.com/user-attachments/assets/770b7d25-29d1-4e63-9364-92de51dd38f3" /> |
 | Bloodlust | ![image](https://github.com/user-attachments/assets/d2aaf096-e865-4022-8fb0-a7066ca07f31) | ![image](https://github.com/user-attachments/assets/33867541-b33b-4672-9fc2-fe5517a517b0) |
-| Bolster | ![image](https://github.com/user-attachments/assets/351c71dc-978e-43bd-a209-fa9130aee3b1) | ![image](https://github.com/user-attachments/assets/ab0fc61e-a47c-4ba2-94c1-108676af4717) |
+| Bolster | ![image](https://github.com/user-attachments/assets/351c71dc-978e-43bd-a209-fa9130aee3b1) | <img width="253" height="242" alt="image" src="https://github.com/user-attachments/assets/edc536b2-f213-4d86-bc9c-c223bd708fb7" /> |
 | Bone Breaker | ![image](https://github.com/user-attachments/assets/977b2eca-e462-4b19-97fd-fce14655bfc0) | ![image](https://github.com/user-attachments/assets/bccb6c28-8478-469c-bd9d-1656c2ef90fb) |
 | Bow Mastery | ![image](https://github.com/user-attachments/assets/02afaceb-1ccb-4abc-a59a-313733bf65eb) | ![image](https://github.com/user-attachments/assets/08c97dc9-5d57-4278-a218-c1931ccaf573) |
 | Bullseye | ![image](https://github.com/user-attachments/assets/5f2ed637-3033-4121-b9d5-ee9e7d85d947) | <img width="255" height="183" alt="image" src="https://github.com/user-attachments/assets/6afb9319-495f-4d60-955e-5b21a117696f" /> |
@@ -24,13 +24,13 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Bulwark | ![image](https://github.com/user-attachments/assets/fcd3e4cf-ff74-4146-8005-97cded50db07) | ![image](https://github.com/user-attachments/assets/e0b4e1a4-2f76-445a-a9b2-8e2d79df5f11) |
 | Cleaver Mastery | <img width="253" height="366" alt="image" src="https://github.com/user-attachments/assets/1c0bef60-ce1e-4b14-8a2c-c72a074aa277" /> | <img width="256" height="273" alt="image" src="https://github.com/user-attachments/assets/595d8754-f5d3-4a7e-a99a-35bf96c7809e" /> |
 | Colossus | ![image](https://github.com/user-attachments/assets/a11a90ce-e8c1-4963-80c0-3152e8acc515) | ![image](https://github.com/user-attachments/assets/7f97c8bd-8128-48ff-814d-1beb791f50fc) |
-| Combo | ![image](https://github.com/user-attachments/assets/8d46d424-75af-4d10-b7fe-6c3b4205d23e) | ![image](https://github.com/user-attachments/assets/db161656-4755-4c36-8f06-312c5095c057) |
+| Combo | ![image](https://github.com/user-attachments/assets/8d46d424-75af-4d10-b7fe-6c3b4205d23e) | <img width="255" height="200" alt="image" src="https://github.com/user-attachments/assets/0bbc6ba2-454f-4980-8889-161415647ccf" /> |
 | Concussive Strikes -> Shockwave | ![image](https://github.com/user-attachments/assets/21b15b45-e9fc-458d-b1e7-19a29f9ca4c4) | ![image](https://github.com/user-attachments/assets/97392831-9a56-4bf7-af5a-0db78bc1bdc5) |
 | Crossbow and Firearm Mastery | ![image](https://github.com/user-attachments/assets/9ce1cc76-9e11-4625-9013-a389d273014f) | <img width="253" height="402" alt="image" src="https://github.com/user-attachments/assets/34092543-fdd4-4cf5-a5be-e6aa1d6061a6" /> |
 | Dagger Mastery | ![image](https://github.com/user-attachments/assets/5c671cf1-bb82-400c-ae66-dc44c93530e7) | ![image](https://github.com/user-attachments/assets/0159684e-baa6-4197-b30a-30e4cf9274a5) |
-| Death Dealer | ![image](https://github.com/user-attachments/assets/537cb4f4-6f1d-4099-80ce-99dda7c9bdc2) | ![image](https://github.com/user-attachments/assets/bd8eb360-a5c0-4d47-9204-2be064f19f43) |
+| Death Dealer | ![image](https://github.com/user-attachments/assets/537cb4f4-6f1d-4099-80ce-99dda7c9bdc2) | <img width="256" height="220" alt="image" src="https://github.com/user-attachments/assets/2baf5f1d-e927-4819-b55e-e672b47aa8c0" /> |
 | Deep Impact -> Breakthrough | ![image](https://github.com/user-attachments/assets/34e42dd5-59ba-4f7d-adc6-ad673726196e) | ![image](https://github.com/user-attachments/assets/9facb851-9048-4e91-a950-d2c6e6acc151) |
-| Decisive | ![image](https://github.com/user-attachments/assets/ace37e9f-1f64-454c-a84a-274f3eae29cb) | ![image](https://github.com/user-attachments/assets/1a7aad8c-99f6-47fe-bcf6-e3dfaf937495) |
+| Decisive | ![image](https://github.com/user-attachments/assets/ace37e9f-1f64-454c-a84a-274f3eae29cb) | <img width="254" height="331" alt="image" src="https://github.com/user-attachments/assets/268e4617-d181-4aa4-96b3-4f11b39a6631" /> |
 | Dismantle | ![image](https://github.com/user-attachments/assets/d4fd1fd2-80af-4f41-b026-6ae7aa8131e3) | ![image](https://github.com/user-attachments/assets/654cbab7-50b5-4319-aedd-064c471b801e) |
 | Dismemberment | ![image](https://github.com/user-attachments/assets/3b498216-687c-4734-bd6f-fd94513afef1) | ![image](https://github.com/user-attachments/assets/1e38ce7a-3201-464f-b741-921e03fac3f3) |
 | Dodge | ![image](https://github.com/user-attachments/assets/7dea308b-ec7d-4d77-89c5-5f2e60cfa793) | ![image](https://github.com/user-attachments/assets/4e9b0e46-916a-44d5-a52e-dfc3dc02a31c) |
@@ -73,7 +73,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Polearm Mastery | ![image](https://github.com/user-attachments/assets/5d7eb9db-e831-460d-a069-5c41c3408c57) | ![image](https://github.com/user-attachments/assets/27b6f66f-373d-4dac-9bb8-bb2b342488ce) |
 | Professional | ![image](https://github.com/user-attachments/assets/0802c738-01cc-4273-877c-2bc1af55b0aa) | ![image](https://github.com/user-attachments/assets/059c0a7e-27ea-4625-94a4-8ba122fb253f) |
 | Quick Hands | <img width="252" height="319" alt="image" src="https://github.com/user-attachments/assets/b03bb971-c128-4907-8704-22546451b451" /> | ![image](https://github.com/user-attachments/assets/982b28dc-7550-485a-bb03-031c7058be61) |
-| Rattle -> Full Force | ![image](https://github.com/user-attachments/assets/6380de2b-8a10-499b-b585-62e32712f0e0) | ![image](https://github.com/user-attachments/assets/0e5d3ecd-ddf3-4e0c-ae82-69055b24c131) |
+| Rattle -> Full Force | ![image](https://github.com/user-attachments/assets/6380de2b-8a10-499b-b585-62e32712f0e0) | <img width="255" height="308" alt="image" src="https://github.com/user-attachments/assets/76dc5387-2314-4566-b6cc-19c622341d41" /> |
 | Rebuke | ![image](https://github.com/user-attachments/assets/29dee4c8-5cdf-4360-a2d9-8983221e5b17) | ![image](https://github.com/user-attachments/assets/c2c6c462-fd01-4c58-8b89-dca68958b87a) |
 | Relentless | ![image](https://github.com/user-attachments/assets/04b3c1bf-31c8-4570-8260-6de76495a753) | ![image](https://github.com/user-attachments/assets/0403dd06-5c03-4f63-a7d4-fea53d717a6f) |
 | Rising Star | <img width="256" height="347" alt="image" src="https://github.com/user-attachments/assets/ebc5ce7e-7bb5-46f1-abf7-e2d69cbd3aa2" /> | <img width="256" height="314" alt="image" src="https://github.com/user-attachments/assets/dbbb2938-e7bb-4ddb-a5bc-fa0a0ae7328e" /> |
@@ -82,6 +82,7 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Shield Expert | ![image](https://github.com/user-attachments/assets/bd1b2074-fab9-4659-8594-6ab6e7407269) | ![image](https://github.com/user-attachments/assets/e0970a7c-8b46-4373-8ecf-8e32527a2231) |
 | Shield Sergeant | ![image](https://github.com/user-attachments/assets/db630900-7491-48b2-b787-ef8f5f135551) | ![image](https://github.com/user-attachments/assets/8fc47c30-c509-4b0c-a4bb-6a686a1aa84e) |
 | Skirmisher | ![image](https://github.com/user-attachments/assets/4f0f292e-b041-4a71-b73b-6e59b307aa93) | ![image](https://github.com/user-attachments/assets/83ac25ef-c540-413b-841d-dc87e1b35a7b) |
+| Small Target | TODO | <img width="256" height="181" alt="image" src="https://github.com/user-attachments/assets/4ec15228-90ae-441f-b243-d85fc5f3c3a6" /> |
 | Spear Mastery | ![image](https://github.com/user-attachments/assets/9e5950eb-3e3c-41b6-8e2d-d35dc19fb3c5) | ![SpearMastery](https://github.com/user-attachments/assets/4c1f9196-4624-4322-bbf2-ee58f0f96c03) |
 | Steady Brace -> Ready to Go | <img width="252" height="258" alt="image" src="https://github.com/user-attachments/assets/c5df457e-963e-4c1e-850a-c73f7a23ef7a" /> | <img width="258" height="222" alt="image" src="https://github.com/user-attachments/assets/4a442ff7-838b-42bb-a2bb-1647ddd0d4fd" /> |
 | Student | ![image](https://github.com/user-attachments/assets/98bfdc4a-cb63-4cad-abea-84f00f0f7f35) | ![image](https://github.com/user-attachments/assets/ddedf3db-2f3a-4dd8-87d8-daeb9b2c91c7) |
@@ -92,10 +93,10 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Tempo | ![image](https://github.com/user-attachments/assets/6f8ae07e-80f1-4986-96eb-f17b2f253c88) | ![image](https://github.com/user-attachments/assets/f4b109e5-130b-4335-8260-3b1c7f766b1f) |
 | Target Practice | ![image](https://github.com/user-attachments/assets/3c62193e-56e4-42c4-8bed-ceeb28020cce) | ![image](https://github.com/user-attachments/assets/6d72671e-b8a1-42ee-a0b4-866e120bec2a) |
 | Through The Gaps | ![image](https://github.com/user-attachments/assets/3a790284-1055-43dd-b4fc-dd9f65a1cf9f) | ![image](https://github.com/user-attachments/assets/5fd3245b-7a5d-4903-9f79-f4e48594f6e6) |
-| Throwing Mastery | ![image](https://github.com/user-attachments/assets/310e71f0-3592-4924-9402-c0ee28dbf506) | ![image](https://github.com/user-attachments/assets/b1a2be4a-f5ea-44c7-aa50-da77fc770845) |
+| Throwing Mastery | ![image](https://github.com/user-attachments/assets/310e71f0-3592-4924-9402-c0ee28dbf506) | <img width="257" height="308" alt="image" src="https://github.com/user-attachments/assets/e25b2d2e-3637-4eb2-a82b-c565de3a952c" /> |
 | Trick Shooter | <img width="254" height="165" alt="image" src="https://github.com/user-attachments/assets/3e7e4b01-1b43-4309-aef4-96830c069894" /> | <img width="252" height="257" alt="image" src="https://github.com/user-attachments/assets/5e372063-0ce9-4558-9690-cf7c1a319634" /> |
 | Underdog | ![image](https://github.com/user-attachments/assets/335655cf-cfa3-43ac-8b6b-57cc74268d95) | ![image](https://github.com/user-attachments/assets/0a7b8e7d-78c2-4144-9bc1-8b8c96336fe1) |
-| Unstoppable | ![image](https://github.com/user-attachments/assets/a83ee151-7541-45be-8d0f-6470fe80153d) | ![image](https://github.com/user-attachments/assets/48b3f4c5-195e-4a9a-8c41-7faa10120a28) |
+| Unstoppable | ![image](https://github.com/user-attachments/assets/a83ee151-7541-45be-8d0f-6470fe80153d) | <img width="253" height="361" alt="image" src="https://github.com/user-attachments/assets/9d1da0bb-7d55-4c2f-978a-b84f63535c45" /> |
 | Vanquisher | ![image](https://github.com/user-attachments/assets/d848243d-31f1-458f-bb55-7677686ef58f) | ![image](https://github.com/user-attachments/assets/cc98e50b-5465-4082-ac04-fdec281a312f) |
 | Vigorous Assault | ![image](https://github.com/user-attachments/assets/2ba22b9d-9278-4fa4-b255-b9ff64e74f4e) | <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/97cbbcc4-dc16-4c8f-bff1-60c2538de020" /> |
 | Weapon Master | <img width="256" height="344" alt="image" src="https://github.com/user-attachments/assets/3d3089e6-b0dd-4318-9079-4c10a8b93cc7" /> | <img width="255" height="309" alt="image" src="https://github.com/user-attachments/assets/396c6dc2-71b0-4a1b-90b1-f7d967979248" /> |
