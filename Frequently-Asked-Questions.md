@@ -1,4 +1,6 @@
-# How exactly is Hardened harder than Reforged?
+# General
+
+## How exactly is Hardened harder than Reforged?
 - The majority of perks are nerfed
 - No more veteran perks
 - Many cheese tactics are removed
@@ -11,10 +13,16 @@
 - Twice as much medicine is used to treat injuries
 - World parties no longer show exact party size
 
-# How does Hardened deal with "Chain Routing"?
+# Combat
+
+## How does Hardened deal with "Chain Routing"?
 Reforged addresses the morale check from deaths (chain routing) the following ways:
 - When an ally starts fleeing, and you get morale checked, you gain +1 Resolve for each ally on the battlefield, during that check
 Hardened disables that Reforged mechanic and employs these changes to combat chain routing (among other things)
 - You can only receive 1 negative morale check per turn from allies going fleeing
 - You only receive negative morale checks from fleeing allies if you can see them
 - Negative morale no longer reduces Resolve
+
+## How does the downside of the perk Parry interact with its upside?
+- The **Melee Defense** bonus scales off of a __Base__ **Ranged Defense**, and is therefore unaffected by any modifiers to that Attribute, including this perk's own penalty
+- You can check your **Base Ranged Defense** when hovering over that attributes bar in your character screen
