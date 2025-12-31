@@ -4,7 +4,7 @@ This page provides a comparison of the **Condition**, **Weight**, **Vision** and
 
 # Comparison of Vanilla Helmet Stats
 - **Vanilla Version:** 1.5.1.7
-- **Hardened Version:** 1.3.0
+- **Hardened Version:** 1.7.0
 
 | Name  | Old Condition | Old Weight | Old Vision | Old Value | New Condition | New Weight | New Vision | New Value |
 |-------|----------:|-------:|-------:|------:|----------:|-------:|-------:|------:|
