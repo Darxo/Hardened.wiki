@@ -20,6 +20,7 @@
 ## How does Hardened deal with "Chain Routing"?
 Reforged addresses the morale check from deaths (chain routing) the following ways:
 - When an ally starts fleeing, and you get morale checked, you gain +1 Resolve for each ally on the battlefield, during that check
+
 Hardened disables that Reforged mechanic and employs these changes to combat chain routing (among other things)
 - You can only receive 1 negative morale check per turn from allies going fleeing
 - You only receive negative morale checks from fleeing allies if you can see them
