@@ -2,6 +2,8 @@
 
 ## How exactly is Hardened harder than Reforged?
 - The majority of perks are nerfed
+- Enemy Ranged AI is fixed and actually aims for the best target
+- Enemy AI is improved in many minor ways
 - No more veteran perks
 - Many cheese tactics are removed
 - Destructable Shields hurt players more than enemies
@@ -11,7 +13,7 @@
 - Allies cause Crowded
 - Expert Combat difficulty has 120% resources (up from 115%). Expert Economic Difficulty reduces Contract pay by -20% (down from -10%)
 - Twice as much medicine is used to treat injuries
-- World parties no longer show exact party size
+- World parties no longer show exact party size. Locations no longer show content at night
 
 # Combat
 
