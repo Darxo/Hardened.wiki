@@ -1,7 +1,7 @@
 # What you need to know
 
-- Here is a list of everything that this mod changes: https://github.com/Darxo/Hardened/blob/develop/README.md
 - This is a Submod of Reforged, so you need to [install Reforged](https://github.com/Battle-Modders/mod-reforged/wiki/Installation-Guide) first
+- Here is a list of everything that this mod changes: https://github.com/Darxo/Hardened/blob/develop/README.md
 - This mod is primarily available [here on Github](https://github.com/Darxo/Hardened)﻿
   - This allows me to deliver updates and fixes quicker
   - Once downloaded you will be able to keep up-to-date via the MSU update notifications ingame
