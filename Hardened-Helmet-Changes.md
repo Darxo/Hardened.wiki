@@ -3,8 +3,8 @@ This page provides a comparison of the **Condition**, **Weight**, **Vision** and
 - The Table is sorted by **Old Condition** in ascending order
 
 # Comparison of Vanilla Helmet Stats
-- **Vanilla Version:** 1.5.1.7
-- **Hardened Version:** 1.7.0
+- **Vanilla Version:** 1.5.1.8
+- **Hardened Version:** 1.8.0
 
 | Name  | Old Condition | Old Weight | Old Vision | Old Value | New Condition | New Weight | New Vision | New Value |
 |-------|----------:|-------:|-------:|------:|----------:|-------:|-------:|------:|
@@ -40,12 +40,12 @@ Nomad Leather Cap | 50 | 2 | 0 | 110 | 60 | 6 | -1 | 100
 Cultist Leather Hood | 60 | 3 | -1 | 140 | 80 | 7 | -3 | 90
 Blade Dancer's Head Wrap | 60 | 1 | 0 | 150 | 60 | 1 | -2 | 900
 Nomad Light Helmet | 70 | 3 | 0 | 140 | 60 | 5 | -1 | 120
-Rusty Mail Coif | 70 | 4 | 0 | 150 | 80 | 9 | 0 | 200
+Rusty Mail Coif | 70 | 4 | 0 | 150 | 70 | 8 | 0 | 200
 Duelist's Hat | 70 | 3 | 0 | 200 | 50 | 1 | -1 | 900
 Physician's Mask | 70 | 3 | -1 | 170 | 70 | 5 | -3 | 150
 Mail Coif | 80 | 4 | 0 | 200 | 80 | 6 | 0 | 350
 Closed Mail Coif | 90 | 4 | 0 | 250 | 100 | 6 | -1 | 450
-Ancient Household Helmet | 95 | 8 | -1 | 250 | 100 | 8 | -1 | 250
+Ancient Household Helmet | 95 | 8 | -1 | 250 | 100 | 10 | -1 | 250
 Reinforced Mail Coif | 100 | 5 | -1 | 300 | 120 | 6 | -2 | 600
 Wrapped Southern Helmet | 105 | 5 | -1 | 350 | 100 | 6 | -1 | 450
 Nasal Helmet | 105 | 5 | -1 | 350 | 120 | 7 | -2 | 350
@@ -60,7 +60,7 @@ Nomad Reinforced Helmet | 125 | 8 | -1 | 450 | 130 | 8 | -1 | 500
 Spiked Skull Cap with Mail | 125 | 7 | -1 | 500 | 130 | 8 | -1 | 500
 Nordic Helmet | 125 | 7 | -1 | 500 | 170 | 8 | -3 | 1500
 Padded Nasal Helmet | 130 | 7 | -1 | 550 | 120 | 7 | -2 | 350
-Ancient Legionary Helmet | 130 | 10 | -2 | 600 | 130 | 10 | -2 | 400
+Ancient Legionary Helmet | 130 | 10 | -2 | 600 | 140 | 12 | -2 | 400
 Beastmaster's Headpiece | 130 | 8 | -1 | 350 | 130 | 8 | -1 | 500
 Padded Kettle hat | 140 | 8 | -1 | 650 | 130 | 8 | -1 | 500
 Nasal Helmet With Rusty Mail | 140 | 9 | -2 | 600 | 130 | 10 | -2 | 400
