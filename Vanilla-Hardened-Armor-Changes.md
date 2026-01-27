@@ -2,9 +2,9 @@ This page provides a comparison of the **Condition**, **Weight** and **Value** o
 - If a stat remains unchanged, the corresponding field in the Hardened column will still show its value for completeness.  
 - If all three stats remains unchanged, then all three fields in the Hardened columns will stay empty.  
 
-**Vanilla Version:** 1.5.1.7
+**Vanilla Version:** 1.5.1.8
 
-**Hardened Version:** 0.53.0
+**Hardened Version:** 1.8.0
 
 | Name              | Vanilla Condition | Vanilla Weight | Vanilla Value | Hardened Condition | Hardened Weight | Hardened Value |
 |-------------------|-------------------:|----------------:|----------------:|---------------------:|------------------:|-----------------:|
@@ -56,7 +56,7 @@ Ancient Double Layer Mail | 120 | 16 | 450 |   |   |  
 Ancient Scale Harness | 125 | 20 | 750 |   |   |  
 Robes of Divination | 125 | 9 | 1200 | 135 | 9 | 1200
 Mail Shirt | 130 | 14 | 650 | 150 | 18 | 800
-Mail with Lamellar Plating | 135 | 15 | 750 | 160 | 18 | 850
+Mail with Lamellar Plating | 135 | 15 | 750 | 170 | 17 | 2500
 Ancient Beastplate | 135 | 22 | 900 |   |   |  
 Leather Scale Armor | 140 | 16 | 800 | 140 | 17 | 650
 Rugged Scale Armor | 140 | 18 | 550 |   |   |  
