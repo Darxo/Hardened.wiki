@@ -32,7 +32,7 @@ Rugged Surcoat | 60 | 6 | 100 | 50 | 7 | 90
 Dark Rugged Surcoat | 60 | 4 | 100 | 60 | 7 | 120
 Padded Vest | 60 | 5 | 140 | 60 | 7 | 120
 Wanderer's Coat | 65 | 5 | 180 | 60 | 7 | 120
-Gambedson | 65 | 6 | 150 | 70 | 9 | 150
+Gambeson | 65 | 6 | 150 | 70 | 9 | 150
 Leather Nomad Robe | 65 | 7 | 140 | 70 | 8 | 150
 Reinforced Animal Hide Armor | 65 | 7 | 120 | 70 | 11 | 120
 Blotched Gambedson | 70 | 8 | 160 | 70 | 10 | 130
