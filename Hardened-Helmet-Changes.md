@@ -8,7 +8,7 @@ This page provides a comparison of the **Condition**, **Weight**, **Vision** and
 
 | Name  | Old Condition | Old Weight | Old Vision | Old Value | New Condition | New Weight | New Vision | New Value |
 |-------|----------:|-------:|-------:|------:|----------:|-------:|-------:|------:|
-Occult Eye Mask | 10 | 0 | -3 | 0 | 20 | 1 | -3 | 50
+Occult Eye Mask | 10 | 0 | -3 | 0 | 20 | 0 | -3 | 200
 Temple of Knowledge | 10 | 0 | 0 | 0 | 10 | 3 | -1 | 200
 Mouth Piece | 10 | 0 | 0 | 15 | 20 | 2 | 0 | 20
 Headscarf | 20 | 0 | 0 | 30 | 20 | 2 | 0 | 20
