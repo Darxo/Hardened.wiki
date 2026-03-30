@@ -109,5 +109,6 @@ This page showcases all perks reworked in Hardened by displaying them side-by-si
 | Weapon Master | <img width="256" height="344" alt="image" src="https://github.com/user-attachments/assets/3d3089e6-b0dd-4318-9079-4c10a8b93cc7" /> | <img width="255" height="309" alt="image" src="https://github.com/user-attachments/assets/396c6dc2-71b0-4a1b-90b1-f7d967979248" /> |
 | Wears It Well | ![image](https://github.com/user-attachments/assets/53b64b30-1508-42df-afcc-7b2cdc7f5423) | ![image](https://github.com/user-attachments/assets/d2a0efde-544a-44aa-bfe3-adaec84ee5d8) |
 | Wears Them Down (Enemy Only) | ![image](https://github.com/user-attachments/assets/2086c2ff-8b73-4323-adb4-4388b4012083) | ![image](https://github.com/user-attachments/assets/f9555dce-2039-4e39-bd94-55d1ae222b31) |
-| Whirling Death | ![image](https://github.com/user-attachments/assets/b8b4a1b0-9057-4278-afc6-6e66547b2704) | ![WhirlingDeath](https://github.com/user-attachments/assets/cf9d5d22-bc57-46a7-80dc-041ee4c90c37) |
-| Whirling Death Skill |  | ![image](https://github.com/user-attachments/assets/b9a07b6c-3265-4b66-b310-a14b2fb6e275) |
+| Whirling Death | ![image](https://github.com/user-attachments/assets/b8b4a1b0-9057-4278-afc6-6e66547b2704) | ![WhirlingDeath](https://github.com/user-attachments/assets/cf9d5d22-bc57-46a7-80dc-041ee4c90c37) <br>
+<details> <summary>Whirling Death Skill</summary> 
+<img width="314" height="395" alt="image" src="https://github.com/user-attachments/assets/b9c5e3a5-7ffb-4392-a27b-f16c465e0a61" /> </details>  |
