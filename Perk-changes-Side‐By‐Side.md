@@ -1,6 +1,6 @@
 This page showcases all perks reworked in Hardened by displaying them side-by-side with their original versions as images. 
-- Only the visuals of changed perks are shown, so some context or description changes may be missing. 
-- The version number in the first column indicates the last update, and you can search for perks by their name (new or old).
+- If you notice that anything out of date, please let me know. I do not always remember to update this page
+- The version number in the first column indicates the last update, and you can search for perks by their name (new or old)
 
 | Name       | Reforged (0.7.22) | Hardened (1.8.0) |
 |------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
