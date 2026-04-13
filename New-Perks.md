@@ -1,9 +1,9 @@
 This page showcases all new perks introduced in Hardened. The version number in the first column indicates the last update, and you can search for perks by their name.
 
-| Name       |Icon| Hardened (1.8.0) |
+| Name       |Icon| Hardened (1.13.0) |
 |------------|----|----------------------------------------------------------------------------------------|
 | **Anchor** (Unstoppable - Tier 3) | ![perk_hd_anchor](https://github.com/user-attachments/assets/ea5a4336-d1af-4c1c-b733-e833057b48d3) | <img width="255" height="257" alt="image" src="https://github.com/user-attachments/assets/d331130e-347b-4d9d-8a9b-ac8469a3795b" /> |
-| **Brace for Impact** (Vicious - Tier 3) | <img width="56" height="56" alt="perk_hd_brace_for_impact" src="https://github.com/user-attachments/assets/41c7825b-3701-4cec-bfdf-bd2446249d15" /> | <img width="253" height="235" alt="image" src="https://github.com/user-attachments/assets/51a7ef48-9dc7-4706-a0e5-5c9ab345cd04" /> |
+| **Brace for Impact** (Vicious - Tier 3) | <img width="56" height="56" alt="perk_hd_brace_for_impact" src="https://github.com/user-attachments/assets/41c7825b-3701-4cec-bfdf-bd2446249d15" /> | <img width="253" height="268" alt="image" src="https://github.com/user-attachments/assets/a7d8e03f-f2c2-40e3-b03e-e1035be87712" /> |
 | **Elusive** (Swift - Tier 2) | ![perk_rf_trip_artist](https://github.com/user-attachments/assets/fd7ed574-285f-4046-9546-7c419f5c09b6) | ![image](https://github.com/user-attachments/assets/d3dc9cec-db05-4b38-934f-c58515645114) |
 | **Hybridization** (Ranged - Tier 3) | ![perk_rf_hybridization](https://github.com/user-attachments/assets/e082214c-b6ee-474d-88d7-cfad4b904bf1) | ![image](https://github.com/user-attachments/assets/99a9e03f-75e2-46a2-a140-d316d9b8a7d3) |
 | **One with the Shield** (Shield - Tier 1) | ![perk_02](https://github.com/user-attachments/assets/a82af1a9-1301-4589-9256-0cc2a8371fcd) | <img width="256" height="255" alt="image" src="https://github.com/user-attachments/assets/3ed86b69-19d8-4929-a3a2-505b079d60a8" /> |
