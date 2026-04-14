@@ -1,0 +1,16 @@
+## Overview
+
+Hardened supports maintaining a standalone `_config.nut` script file in your `/data` folder.
+This file can be used to quickly (requires restart) adjust many static values in the game, if you know those values.
+It is an easy way to adjust the mod to your liking, and sharing those changes with other people, without having to create a full mod.
+
+## General
+
+- The complete filename must be `_config.nut`
+- This file must sit in the `/data` folder from your battle brothers installation, where you also put all the other mods
+- The scripting language used for writing such a _config is called [Squirrel](https://developer.electricimp.com/squirrel) and is the same language that Battle Brothers mods are made with
+- This file is loaded only once, when you start your game. If you do changes then you need to restart your game for them to take effect
+
+## Example
+
+- Todo
