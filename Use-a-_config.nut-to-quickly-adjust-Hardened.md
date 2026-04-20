@@ -9,6 +9,7 @@ It is an easy way to adjust the mod to your liking, and sharing those changes wi
 - The complete filename must be `_config.nut`
 - This file must sit in the `/data` folder from your battle brothers installation, where you also put all the other mods
 - The scripting language used for writing such a _config is called [Squirrel](https://developer.electricimp.com/squirrel) and is the same language that Battle Brothers mods are made with
+  - In order to quickly disable a line of code, write `//` in front of it; or remove that from it to enable the line
 - This file is loaded only once, when you start your game. If you do changes then you need to restart your game for them to take effect
 - If the config was created correctly and loaded, you will see the line `Hardened: _config.nut was found and will be loaded now` in your log.html
 
