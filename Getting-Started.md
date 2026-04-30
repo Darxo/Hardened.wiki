@@ -67,8 +67,6 @@ These are non-gameplay impacting mods that I use and also recommend, but which a
 
 ## Other Mods I use
 These are mods that I use myself but which I do not recommend as much as the ones above
-- [Poise System](https://github.com/Battle-Modders/Poise-System) is a prototypical rework of the stun mechanic. It's a bit rough around the edges and has been put on ice for a longer time. But it is functional
-- [End's Inventory Management Overhaul](https://www.nexusmods.com/battlebrothers/mods/239) is useful for the smart loot. But the auto-repair feature is counter-productive because of the repair-nerf in Hardened
 - [Player Hideout](https://www.nexusmods.com/battlebrothers/mods/624) is a low-power alternative to **Stronghold** but it still may be considered too cheesy or not in the spirit of the game for some people
 - [Dev Console](https://www.nexusmods.com/battlebrothers/mods/380) allows enabling of debug mod and entering of any code for quick testing or for unbricking yourself, if you know what you are doing
 - [BIG FONTS MOD](https://www.nexusmods.com/battlebrothers/mods/182) replaces some/most text font in the game with a bigger, easier to read font
