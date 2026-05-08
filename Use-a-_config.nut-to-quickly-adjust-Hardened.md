@@ -23,7 +23,7 @@ It is an easy way to adjust the mod to your liking, and sharing those changes wi
 // ::Hardened.Global.WorldScalingBase = 1.0;
 
 // Each passed day causes the world to be this much more dangerous
-// ::Hardened.Global.WorldScalingPerDay = 1.3;	
+// ::Hardened.Global.WorldScalingPerDay = 0.013;	
 
 // The world will never scale beyond this value
 // ::Hardened.Global.WorldScalingMax = 5.0;
