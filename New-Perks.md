@@ -1,6 +1,6 @@
 This page showcases all new perks introduced in Hardened. The version number in the first column indicates the last update, and you can search for perks by their name.
 
-| Name       |Icon| Hardened (1.13.0) |
+| Name       |Icon| Hardened (1.19.0) |
 |------------|----|----------------------------------------------------------------------------------------|
 | **Anchor** (Unstoppable - Tier 3) | ![perk_hd_anchor](https://github.com/user-attachments/assets/ea5a4336-d1af-4c1c-b733-e833057b48d3) | <img width="255" height="257" alt="image" src="https://github.com/user-attachments/assets/d331130e-347b-4d9d-8a9b-ac8469a3795b" /> |
 | **Brace for Impact** (Vicious - Tier 3) | <img width="56" height="56" alt="perk_hd_brace_for_impact" src="https://github.com/user-attachments/assets/41c7825b-3701-4cec-bfdf-bd2446249d15" /> | <img width="253" height="268" alt="image" src="https://github.com/user-attachments/assets/a7d8e03f-f2c2-40e3-b03e-e1035be87712" /> |
