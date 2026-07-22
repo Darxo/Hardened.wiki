@@ -32,8 +32,7 @@
 
 These mods should be in anyones modlist when playing any overhaul mod
 - [Modding Script Hooks](https://www.nexusmods.com/battlebrothers/mods/42) (not the same as Modern Hooks) is still required for many current and older mods
-- [Swifter](https://www.nexusmods.com/battlebrothers/mods/542)
-- [Configurable Pause](https://www.nexusmods.com/battlebrothers/mods/731)
+- [Time Stone](https://github.com/Darxo/Time-Stone)
 - [Extra Keybinds](https://www.nexusmods.com/battlebrothers/mods/550)
 - [Plan your perks](https://www.nexusmods.com/battlebrothers/mods/452)
 - [More Autosave Slots](https://www.nexusmods.com/battlebrothers/mods/389)
