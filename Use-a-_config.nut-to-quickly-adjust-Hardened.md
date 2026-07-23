@@ -13,9 +13,12 @@ It is an easy way to adjust the mod to your liking, and sharing those changes wi
 - This file is loaded only once, when you start your game. If you do changes then you need to restart your game for them to take effect
 - If the config was created correctly and loaded, you will see the line `Hardened: _config.nut was found and will be loaded now` in your log.html
 
-## Example
+# Frequently Asked for Configurations
 
 ```
+// Each Reputation point causes contracts to be this much more lucrative and dangerous
+// ::Hardened.Global.ContractScalingPerReputation = 0.001;
+
 // Contracts never scale beyond this value
 // ::Hardened.Global.ContractScalingMax = 10.0;
 
