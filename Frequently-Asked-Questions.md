@@ -15,6 +15,16 @@
 - Twice as much medicine is used to treat injuries
 - World parties no longer show exact party size. Locations no longer show content at night
 
+## What purpose do those seemingly unbeatable high-tier locations serve?
+
+- Generating high-level roaming parties
+- World Building, by giving the player the feeling of them just being a small fish in this world
+- Challenging content for 
+  - people on easier difficulties
+  - people who "finished the game"
+  - people who specialized against this one faction
+  - the odd person who is "well above the curve"
+
 # Combat
 
 ## How does Hardened deal with "Chain Routing"?
