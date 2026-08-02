@@ -25,6 +25,12 @@
   - people who specialized against this one faction
   - the odd person who is "well above the curve"
 
+## Would be possible to have a standalone mod containing just Feature X from Hardened?
+
+- Probably Not.
+- Standalone mods create additional maintenance workload, especially if they are expected to be compatible outside of the Reforged ecosystem
+- Many Features in Hardened rely on other infrastructure or fixes that only exists in Hardened. Splitting them up would mean to duplicate that code too
+
 # Combat
 
 ## How does Hardened deal with "Chain Routing"?
