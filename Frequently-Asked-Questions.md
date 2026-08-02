@@ -14,6 +14,7 @@
 - Expert Combat difficulty has 120% resources (up from 115%). Expert Economic Difficulty reduces Contract pay by -20% (down from -10%)
 - Twice as much medicine is used to treat injuries
 - World parties no longer show exact party size. Locations no longer show content at night
+- Lowest Tier Camps are slightly stronger
 
 ## What purpose do those seemingly unbeatable high-tier locations serve?
 
