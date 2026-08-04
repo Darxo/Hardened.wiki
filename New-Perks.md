@@ -14,17 +14,6 @@ This page showcases all new perks introduced in Hardened. The version number in 
 | **Precise** (Swordmaster - Tier 5) | <img width="56" height="56" alt="perk_rf_swordmaster_precise" src="https://github.com/user-attachments/assets/ad3014d5-d4bd-4341-8c00-15143f024e00" /> | <img width="254" height="182" alt="image" src="https://github.com/user-attachments/assets/4ef6bd46-4d00-44ae-bd6e-780e75c3a5f4" /> |
 | **Scout** (Ranged - Tier 1) | ![perk_hd_scout](https://github.com/user-attachments/assets/943eea49-f160-4515-9e8b-026677f08cd5) | <img width="256" height="291" alt="image" src="https://github.com/user-attachments/assets/201ee573-5046-4709-aff1-d866f7fc05b9" /> |
 | **Set Up** (Entertainer - Tier 5) | <img width="56" height="56" alt="perk_hd_set_up" src="https://github.com/user-attachments/assets/22552319-841a-4a6e-bde5-ae027777cd04" /> | <img width="257" height="218" alt="image" src="https://github.com/user-attachments/assets/e6051616-16a5-4fe4-a70b-c79a1dfd351a" /> <img width="314" height="164" alt="image" src="https://github.com/user-attachments/assets/3e4c2fc7-8004-48fc-9743-c3ff5a99f10c" /> |
-
-
-
-
-
-
 | **Warden** (Trained - Tier 5) | <img width="56" height="56" alt="perk_rf_phalanx" src="https://github.com/user-attachments/assets/98fa8126-c0f1-4cef-873b-1362d7b32424" /> | <img width="255" height="303" alt="image" src="https://github.com/user-attachments/assets/d038908f-5b06-46c5-84a0-def669028ef7" /> |
 | **Versatile** (Swordmaster - Tier 7) | <img width="56" height="56" alt="perk_rf_swordmaster_versatile_swordsman" src="https://github.com/user-attachments/assets/4160b2a2-4514-4d5a-9f72-faa2813b9167" /> | <img width="255" height="179" alt="image" src="https://github.com/user-attachments/assets/c20eac1a-3c53-4d23-9b65-0d6f99c230b9" /> |
 | **Zweikampf** (Swordmaster - Tier 3) | <img width="56" height="56" alt="perk_rf_swordmaster_juggernaut" src="https://github.com/user-attachments/assets/9370912c-1fd0-4566-a34b-a70116fe6d8d" /> | <img width="255" height="200" alt="image" src="https://github.com/user-attachments/assets/8c7a37c7-98ec-4cf8-9a10-c673282afa12" /> |
-
-
-
-
-
