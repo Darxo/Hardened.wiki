@@ -24,7 +24,7 @@ Thick Furs | 30 | 1 | 40 | 40 | 7 | 40
 Nomad Robe | 30 | 2 | 50 | 30 | 4 | 50
 Dark Thick Tunic | 35 | 2 | 75 | 40 | 5 | 80
 Thick Tunic | 35 | 3 | 75 | 40 | 6 | 70
-Gladiator Harness | 40 | 4 | 150 |   |   |  
+Gladiator Harness | 40 | 4 | 150 | 60 | 4 | 600
 Animal Hide Armor | 45 | 3 | 80 | 50 | 8 | 80
 Padded Surcoat | 50 | 4 | 90 | 60 | 8 | 100
 Thick Nomad Robe | 50 | 5 | 100 | 50 | 6 | 100
