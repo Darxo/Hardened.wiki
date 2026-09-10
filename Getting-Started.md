@@ -77,3 +77,4 @@ But I want to still mention them as they are fan-favorites and someone else migh
 - [Stronghold](https://www.nexusmods.com/battlebrothers/mods/324)
 - [Bro Studio](https://www.nexusmods.com/battlebrothers/mods/677) allows you to bring back veteran perks as desired
 - [Clever Recruiter](https://www.nexusmods.com/battlebrothers/mods/549)
+- [Expanded Roster (Reforged)](https://github.com/Sile735/mod_reforged_expanded_roster)
